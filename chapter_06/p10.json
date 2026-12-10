@@ -1,0 +1,110 @@
+{
+  "id": "p10",
+  "title": "Das Wichtigste auf einer Seite",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "SUMMARY",
+      "variant": "RECAP",
+      "id": "p10_sum",
+      "title": "Was du kannst",
+      "bullets": [
+        "You can name leisure activities and say which ones you like with gern.",
+        "You can ask and answer yes-or-no questions about hobbies.",
+        "You can understand and say a date with am and an ordinal number.",
+        "You can read an invitation, name the plan in it and answer it.",
+        "You can invite somebody and say what you are bringing, picking up or starting with a separable verb.",
+        "You can order a drink and a meal, ask for the bill and pay together or separately.",
+        "You can say how an evening was with hatte and war."
+      ],
+      "paragraphs": [
+        {
+          "lang": "de",
+          "text": "Was machst du gern? — Ich spiele gern Fußball. · Hörst du gern Musik? — Ja, sehr gern.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wann hast du Geburtstag? — Am dritten März. · Wir feiern am achtzehnten Juli.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wir laden dich ein. · Ich hole dich ab. · Der Tag fängt um zehn Uhr an. · Bringst du den Kuchen mit?\n"
+        },
+        {
+          "lang": "de",
+          "text": "Für mich bitte eine Suppe. · Zusammen oder getrennt? · Das macht 24 Euro. · Stimmt so.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Those four blocks are the chapter in miniature: what you like, when it happens, who organises it, and what it costs. If you can say one sentence from each block without stopping, the lesson has done its job.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Das Essen war lecker. · Wir hatten viel Spaß. · Der Kellner war nett. · Ich hatte keinen Hunger.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The two past forms at the end are the ones you will use most when you tell a friend about the evening. Learn them as words, not as a table: {{de:war}} and {{de:hatte}} carry the whole story.\n"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p10_g1",
+      "ruleHeadline": "Vier Sätze, die die Lektion tragen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Four sentence shapes hold everything you learned here. The first two are about the verb: in a main clause a separable prefix waits at the end, and with a modal verb the whole infinitive waits there instead. The third is about the person behind {{de:für}}, and the fourth is about time.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wir laden Sofia ein. · Wir wollen Sofia abholen. · Das Wasser ist für den Hund. · Ich habe am dritten März Geburtstag.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Read the four aloud in this order once a day for a week. They are not a rule to memorise; they are four rhythms your mouth can learn, and the rules will follow the rhythm.\n"
+        }
+      ],
+      "targetSentenceGerman": "Am Samstag laden wir dich ein und holen dich um zehn Uhr ab.",
+      "targetSentenceEnglish": "On Saturday we are inviting you and picking you up at ten o'clock.",
+      "examples": [
+        {
+          "german": "Wir laden Sofia ein.",
+          "english": "We are inviting Sofia."
+        },
+        {
+          "german": "Wir wollen Sofia abholen.",
+          "english": "We want to pick Sofia up."
+        },
+        {
+          "german": "Ich hole dich um zehn Uhr ab.",
+          "english": "I will pick you up at ten o'clock."
+        },
+        {
+          "german": "Das Wasser ist für den Hund.",
+          "english": "The water is for the dog."
+        },
+        {
+          "german": "Das Geschenk ist für dich.",
+          "english": "The gift is for you."
+        },
+        {
+          "german": "Ich habe am dritten März Geburtstag.",
+          "english": "My birthday is on 3 March."
+        },
+        {
+          "german": "Das Essen war lecker.",
+          "english": "The food was tasty."
+        },
+        {
+          "german": "Wir hatten viel Spaß.",
+          "english": "We had a lot of fun."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

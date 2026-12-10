@@ -1,0 +1,156 @@
+{
+  "id": "p02",
+  "title": "Hörst du gern Musik?",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "NOTE",
+      "variant": "USAGE",
+      "id": "p02_n1",
+      "title": "gern, oft und manchmal",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Three small words decide how much you like something and how often you do it. {{de:gern}} says you enjoy it, {{de:oft}} says you do it frequently, and {{de:manchmal}} says you do it now and then. They are not interchangeable, and each of them sits in the middle of the sentence, right after the verb.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich höre gern Musik. · Ich höre oft Musik. · Ich höre manchmal Musik.\n"
+        },
+        {
+          "lang": "en",
+          "text": "A yes-or-no question flips the order. The verb moves to the front, the pronoun follows it, and the answer can be as short as one word: {{de:Ja, sehr gern.}} or {{de:Nein, nicht so gern.}} Nobody expects a full sentence in a conversation about hobbies.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The dialogue below shows the other useful move: answer, then ask the same question back with {{de:und du?}}. That little phrase keeps a conversation alive without any new grammar at all.\n"
+        }
+      ]
+    },
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p02_d1",
+      "headline": "Was machst du in deiner Freizeit?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Mira and Jonas share an office and have just discovered that they both have a free Saturday. Read the dialogue once for the activities and once for the short answers. Notice how often a single word does the work of a whole sentence.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Mira und Jonas arbeiten zusammen. Sie sprechen über ihre Freizeit.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Mira",
+          "german": "Was machst du gern in deiner Freizeit?",
+          "english": "What do you like doing in your free time?"
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Ich spiele gern Fußball. Und ich höre viel Musik.",
+          "english": "I like playing football. And I listen to a lot of music."
+        },
+        {
+          "speaker": "Mira",
+          "german": "Wirklich? Ich höre auch gern Musik. Was hörst du?",
+          "english": "Really? I like listening to music too. What do you listen to?"
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Rock und manchmal Jazz. Und du?",
+          "english": "Rock and sometimes jazz. And you?"
+        },
+        {
+          "speaker": "Mira",
+          "german": "Ich singe in einem Chor. Das ist mein Hobby.",
+          "english": "I sing in a choir. That is my hobby."
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Schön! Singst du oft?",
+          "english": "Nice! Do you sing often?"
+        },
+        {
+          "speaker": "Mira",
+          "german": "Ja, jeden Dienstag. Kommst du am Samstag mit?",
+          "english": "Yes, every Tuesday. Are you coming along on Saturday?"
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Gern! Was machen wir?",
+          "english": "Gladly! What are we doing?"
+        },
+        {
+          "speaker": "Mira",
+          "german": "Wir wandern und machen ein Picknick.",
+          "english": "We are hiking and having a picnic."
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "EXAMPLE_BOX",
+      "id": "p02_ex1",
+      "title": "gern, oft und manchmal",
+      "items": [
+        {
+          "german": "Ich höre gern Musik.",
+          "english": "I like listening to music."
+        },
+        {
+          "german": "Ich höre oft Musik.",
+          "english": "I often listen to music."
+        },
+        {
+          "german": "Ich höre manchmal Musik.",
+          "english": "I sometimes listen to music."
+        },
+        {
+          "german": "Ja, sehr gern.",
+          "english": "Yes, very much."
+        },
+        {
+          "german": "Ja, gern.",
+          "english": "Yes, gladly."
+        },
+        {
+          "german": "Nein, nicht so gern.",
+          "english": "No, not really."
+        },
+        {
+          "german": "Manchmal.",
+          "english": "Sometimes."
+        },
+        {
+          "german": "Ich habe keine Zeit.",
+          "english": "I do not have time."
+        },
+        {
+          "german": "Und du? Was machst du gern?",
+          "english": "And you? What do you like doing?"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p02_v1",
+      "title": "Musik und Sport",
+      "wordIds": [
+        "w_musik",
+        "w_singen",
+        "w_film",
+        "w_sport",
+        "w_fussball",
+        "w_freizeit",
+        "w_gern",
+        "w_spielen"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

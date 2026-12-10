@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "id": "p03",
+  "title": "Die Wohnungssuche",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p03_r1",
+      "headline": "Drei Zimmer, ein Balkon, 700 Euro",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Jule and Ben want to move in together. Their message is the best kind of reading practice for adverts, because it says exactly what they need: how many rooms, how big, how much rent, where. Read it once and note the four numbers.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Hallo, wir sind Jule und Ben. Wir möchten zusammen wohnen. Wir suchen eine Wohnung mit drei Zimmern: ein Schlafzimmer, ein Wohnzimmer und ein Arbeitszimmer. Dazu eine Küche und ein Bad. Sie soll ungefähr 75 Quadratmeter haben und maximal 700 Euro Miete kosten. Am liebsten im Zentrum, ruhig und hell. Wir möchten einen Balkon. Bitte ruft uns an oder schreibt uns!\n"
+        },
+        {
+          "lang": "de",
+          "text": "Anzeige 1: Helle 3-Zimmer-Wohnung im Zentrum, 78 qm, 690 Euro Miete. Balkon, Bad, Küche. Ruhige Straße. Telefon 0221 44 18 92.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Anzeige 2: Schöne Wohnung, 95 qm, 620 Euro. Groß und ruhig, aber nicht im Zentrum. Mit Terrasse und Garten.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Anzeige 3: Kleines Apartment für Studenten, 28 qm, 410 Euro. Hell, aber sehr laut. Direkt an der Straße.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Now compare. Advert 1 matches the size, the rent and the location; whether the third room is the study they want, the advert does not say. Advert 2 is cheap and quiet, yet it is not in the centre. Advert 3 is too small and too loud. Real adverts often leave one question open — that is why you call.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "Wir suchen eine Wohnung mit drei Zimmern.",
+          "english": "We are looking for a flat with three rooms."
+        },
+        {
+          "german": "75 Quadratmeter",
+          "english": "75 square metres"
+        },
+        {
+          "german": "maximal 700 Euro Miete",
+          "english": "a maximum of 700 euros rent"
+        },
+        {
+          "german": "im Zentrum, ruhig und hell",
+          "english": "in the centre, quiet and bright"
+        },
+        {
+          "german": "nicht im Zentrum",
+          "english": "not in the centre"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p03_g1",
+      "ruleHeadline": "sein + Adjektiv — wie ist die Wohnung?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "To describe a flat you need only two pieces: the thing and {{de:ist}}. The adjective follows and stays bare. That is the whole pattern behind every advert on this page.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Die Wohnung ist teuer. · Das Bad ist klein. · Der Balkon ist schön. · Die Zimmer sind hell.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Because the adjective stands after {{de:sein}}, it takes no ending. It describes the subject, not a noun behind it, so the bare form is correct every time. That is the only shape you need on this page.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two small words decide how strong the judgement is. {{de:sehr}} means very and is neutral: {{de:Die Wohnung ist sehr ruhig}} is praise. {{de:zu}} means too much, more than you want or can pay: {{de:Die Wohnung ist zu teuer}} is a reason to say no. Adverts use both, and they expect you to hear the difference.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Die Wohnung ist sehr teuer. · Die Wohnung ist zu teuer. · Das Zimmer ist sehr klein. · Das Zimmer ist zu klein.\n"
+        },
+        {
+          "lang": "en",
+          "text": "To deny a quality, put {{de:nicht}} directly before the adjective: {{de:Die Wohnung ist nicht groß}}. Do not reach for {{de:kein}} here — {{de:kein}} belongs to nouns, {{de:nicht}} to adjectives and verbs.\n"
+        }
+      ],
+      "targetSentenceGerman": "Die Wohnung ist sehr hell, aber zu teuer.",
+      "targetSentenceEnglish": "The flat is very bright, but too expensive.",
+      "examples": [
+        {
+          "german": "Die Wohnung ist hell.",
+          "english": "The flat is bright."
+        },
+        {
+          "german": "Die Wohnung ist nicht dunkel.",
+          "english": "The flat is not dark."
+        },
+        {
+          "german": "Das Bad ist klein.",
+          "english": "The bathroom is small."
+        },
+        {
+          "german": "Die Küche ist sehr groß.",
+          "english": "The kitchen is very big."
+        },
+        {
+          "german": "Die Wohnung ist sehr teuer.",
+          "english": "The flat is very expensive."
+        },
+        {
+          "german": "Die Wohnung ist zu teuer.",
+          "english": "The flat is too expensive."
+        },
+        {
+          "german": "Das Zimmer ist zu klein.",
+          "english": "The room is too small."
+        },
+        {
+          "german": "Der Balkon ist schön.",
+          "english": "The balcony is nice."
+        },
+        {
+          "german": "Die Miete ist zu teuer.",
+          "english": "The rent is too expensive."
+        },
+        {
+          "german": "Das Zimmer ist ruhig.",
+          "english": "The room is quiet."
+        },
+        {
+          "german": "Die Wohnung ist zentral.",
+          "english": "The flat is central."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p03_v1",
+      "title": "Wohnungsanzeigen",
+      "wordIds": [
+        "w_miete",
+        "w_quadratmeter",
+        "w_zentral",
+        "w_ruhig",
+        "w_hell",
+        "w_teuer",
+        "w_guenstig",
+        "w_gross",
+        "w_klein"
+      ]
+    }
+  ]
+}

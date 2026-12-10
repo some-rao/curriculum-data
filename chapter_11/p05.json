@@ -1,0 +1,266 @@
+{
+  "id": "p05",
+  "title": "Kann ich Ihnen helfen?",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p05_d1",
+      "headline": "Im Geschäft — Größe, Farbe, Passform",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A normal shopping conversation has four moves: the assistant offers help, you name what you are looking for, you give your size, and then you decide. The grammar that holds it together is small — it is the dative, the case of the person something is done for.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Listen for {{de:Ihnen}}, {{de:mir}} and {{de:dir}} in the dialogue. Each one names a person, not a thing. The pullover, the colour and the size are all nominative or accusative; the customer is dative.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Verkäuferin",
+          "german": "Guten Tag. Kann ich Ihnen helfen?",
+          "english": "Good afternoon. Can I help you?"
+        },
+        {
+          "speaker": "Kunde",
+          "german": "Ja, bitte. Ich suche einen Pullover.",
+          "english": "Yes, please. I am looking for a sweater."
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "Welche Größe brauchen Sie?",
+          "english": "What size do you need?"
+        },
+        {
+          "speaker": "Kunde",
+          "german": "Ich habe meistens L, manchmal auch XL.",
+          "english": "I usually take L, sometimes XL too."
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "Wie gefällt Ihnen dieser Pullover hier?",
+          "english": "How do you like this sweater here?"
+        },
+        {
+          "speaker": "Kunde",
+          "german": "Er gefällt mir gut. Aber Grün steht mir nicht.",
+          "english": "I like it. But green does not suit me."
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "Einen Moment, bitte. Hier ist er in Blau.",
+          "english": "One moment, please. Here it is in blue."
+        },
+        {
+          "speaker": "Kunde",
+          "german": "Danke. Kann ich ihn anprobieren?",
+          "english": "Thank you. Can I try it on?"
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "Natürlich. Dort hinten, bitte.",
+          "english": "Of course. Back there, please."
+        },
+        {
+          "speaker": "Kunde",
+          "german": "Er passt mir nicht. Er ist zu weit.",
+          "english": "It does not fit me. It is too loose."
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "Dann nehmen Sie eine Nummer kleiner. Hier, in M.",
+          "english": "Then take one size smaller. Here, in M."
+        },
+        {
+          "speaker": "Kunde",
+          "german": "Oh ja, der ist gut. Er passt mir. Wie viel kostet er?",
+          "english": "Oh yes, this one is good. It fits me. How much does it cost?"
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "49,90 Euro. Und die Farbe steht Ihnen sehr gut.",
+          "english": "49.90 euros. And the colour suits you very well."
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p05_g1",
+      "ruleHeadline": "Personalpronomen im Dativ — mir, dir, ihm, ihr",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Some sentences are not about a thing but about a person: something pleases me, fits me, suits me, helps me. English uses me for all of these, so you cannot see the case. German changes the pronoun: {{de:mich}} becomes {{de:mir}}, {{de:dich}} becomes {{de:dir}}, and the third person becomes {{de:ihm}} or {{de:ihr}}.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The dative pronouns are short and worth memorising as a ladder: {{de:mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen}}. The last one, {{de:Ihnen}}, is the polite form and always takes a capital letter. The pronoun normally stands right after the verb: {{de:Der Pullover gefällt mir.}}\n"
+        },
+        {
+          "lang": "de",
+          "text": "Der Pullover gefällt mir. · Die Jacke passt dir nicht. · Die Schuhe stehen ihm gut. · Kann ich Ihnen helfen?\n"
+        },
+        {
+          "lang": "en",
+          "text": "The thing stays the subject, so the verb agrees with the thing: {{de:Die Schuhe gefallen mir}}, but {{de:Der Schuh gefällt mir}}. If you begin with the person, the word order changes and the cases do not: {{de:Mir gefällt der Schuh.}}\n"
+        }
+      ],
+      "englishBridge": "English me does not change; German has a separate dative pronoun for every person.",
+      "targetSentenceGerman": "Die Jacke gefällt mir, aber sie passt mir nicht.",
+      "targetSentenceEnglish": "I like the jacket, but it does not fit me.",
+      "examples": [
+        {
+          "german": "Das gefällt mir.",
+          "english": "I like that."
+        },
+        {
+          "german": "Das passt dir.",
+          "english": "That fits you."
+        },
+        {
+          "german": "Das steht ihm gut.",
+          "english": "That suits him."
+        },
+        {
+          "german": "Das gefällt ihr.",
+          "english": "She likes that."
+        },
+        {
+          "german": "Das passt uns.",
+          "english": "That fits us."
+        },
+        {
+          "german": "Das steht euch gut.",
+          "english": "That suits you (plural)."
+        },
+        {
+          "german": "Das gefällt ihnen.",
+          "english": "They like that."
+        },
+        {
+          "german": "Kann ich Ihnen helfen?",
+          "english": "Can I help you (polite)?"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p05_g2",
+      "ruleHeadline": "Verben mit Dativ — gefallen, passen, stehen, helfen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A small group of verbs always takes a dative person. {{de:gefallen}} means to please, {{de:passen}} is about size, {{de:stehen}} is about how something looks on you, and {{de:helfen}} is simply to help.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Because the thing is the subject, the verb follows the thing and not the person: {{de:Die Schuhe gefallen ihm}}, but {{de:Der Hut gefällt ihm}}. This is the most common mistake in the whole chapter — the person feels like the subject to an English speaker, and German disagrees.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Do not translate {{de:stehen}} with to stand in a shop. Here it means to suit, and it is the verb behind most compliments: {{de:Das Kleid steht dir sehr gut.}} The same sentence with {{de:passen}} is about size, not about style — {{de:Das Kleid passt mir}} means it is the right size.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Der Mantel gefällt mir. · Die Hose passt mir nicht, sie ist zu eng. · Das Kleid steht dir gut. · Die Schuhe passen ihm nicht.\n"
+        }
+      ],
+      "englishBridge": "English says it fits me and it suits you with the same pronoun; German keeps the person in the dative.",
+      "targetSentenceGerman": "Das Kleid steht dir sehr gut, und es passt dir auch.",
+      "targetSentenceEnglish": "The dress suits you very well, and it fits you too.",
+      "examples": [
+        {
+          "german": "Der Mantel gefällt mir.",
+          "english": "I like the coat."
+        },
+        {
+          "german": "Die Farbe gefällt ihm nicht.",
+          "english": "He does not like the colour."
+        },
+        {
+          "german": "Die Hose passt mir nicht.",
+          "english": "The trousers do not fit me."
+        },
+        {
+          "german": "Die Schuhe passen ihr.",
+          "english": "The shoes fit her."
+        },
+        {
+          "german": "Das Kleid steht dir gut.",
+          "english": "The dress suits you."
+        },
+        {
+          "german": "Der Hut steht ihm sehr gut.",
+          "english": "The hat suits him very well."
+        },
+        {
+          "german": "Kann ich Ihnen helfen?",
+          "english": "Can I help you?"
+        },
+        {
+          "german": "Die Tasche gefällt uns.",
+          "english": "We like the bag."
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p05_q1",
+      "points": 4,
+      "topic": "Personalpronomen im Dativ",
+      "prompt": "Fill the gap with the dative pronoun for the person in brackets.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The thing in each sentence is the subject, so do not touch the verb. Only the person in brackets changes, and the pronoun goes directly after it.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Der Pullover gefällt ___ sehr gut.",
+          "answers": [
+            "mir"
+          ],
+          "hint": "ich"
+        },
+        {
+          "sentence": "Die Jacke passt ___ nicht, sie ist zu klein.",
+          "answers": [
+            "dir"
+          ],
+          "hint": "du"
+        },
+        {
+          "sentence": "Die Schuhe stehen ___ gut.",
+          "answers": [
+            "ihm"
+          ],
+          "hint": "er"
+        },
+        {
+          "sentence": "Das Kleid gefällt ___ , aber es ist zu teuer.",
+          "answers": [
+            "ihr"
+          ],
+          "hint": "sie (Singular)"
+        },
+        {
+          "sentence": "Kann ich ___ helfen?",
+          "answers": [
+            "Ihnen",
+            "ihnen"
+          ],
+          "hint": "Sie (höflich)"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 2,
+  "id": "p09",
+  "title": "Die WG: Ein stressiger Samstag",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p09_d1",
+      "headline": "Zwei Kinotickets und ein Drucker",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Anna's Saturday has more appointments than hours. She has to go to the bank, go to the post office, collect her grandmother from the station, drink coffee with her and still get to the cinema in the evening. The comic shows the order; the dialogue shows what happens when a printer refuses to help.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Anna muss heute viel machen: zur Bank gehen, zur Post gehen, ihre Oma abholen und mit ihr Kaffee trinken. Am Abend gehen sie zusammen ins Kino.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Listen for the small sequence words. Anna never says everything at once: she says one step, then the next. {{de:Zuerst}} and {{de:dann}} are the joints of her day — and of every process you will describe at work.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "Ihre Oma abholen",
+          "english": "to pick up her grandma"
+        },
+        {
+          "german": "ins Kino gehen",
+          "english": "to go to the cinema"
+        },
+        {
+          "german": "Zuerst gehen wir zur Post.",
+          "english": "First we are going to the post office."
+        },
+        {
+          "german": "einen Kaffee trinken",
+          "english": "to drink a coffee"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Anna",
+          "german": "Max, das ist meine Oma, Inge Blank.",
+          "english": "Max, this is my grandma, Inge Blank."
+        },
+        {
+          "speaker": "Max",
+          "german": "Guten Tag, Frau Blank. Freut mich!",
+          "english": "Good day, Ms Blank. Nice to meet you!"
+        },
+        {
+          "speaker": "Oma",
+          "german": "Hallo, Max!",
+          "english": "Hello, Max!"
+        },
+        {
+          "speaker": "Anna",
+          "german": "Du, Max, hast du einen Drucker?",
+          "english": "Hey, Max, do you have a printer?"
+        },
+        {
+          "speaker": "Max",
+          "german": "Ja, klar. Was möchtest du drucken?",
+          "english": "Yes, of course. What would you like to print?"
+        },
+        {
+          "speaker": "Anna",
+          "german": "Nur zwei Kinotickets. Oma und ich gehen heute Abend ins Kino.",
+          "english": "Only two cinema tickets. Grandma and I are going to the cinema tonight."
+        },
+        {
+          "speaker": "Max",
+          "german": "Kein Problem, das mache ich schnell. Hm — der Drucker ist aus.",
+          "english": "No problem, I'll do that quickly. Hm — the printer is off."
+        },
+        {
+          "speaker": "Anna",
+          "german": "Mach ihn bitte an.",
+          "english": "Please turn it on."
+        },
+        {
+          "speaker": "Max",
+          "german": "Er ist an, aber die Datei ist nicht da. Ah, jetzt. Moment ... Fertig!",
+          "english": "It is on, but the file is not there. Ah, now. One moment ... Done!"
+        },
+        {
+          "speaker": "Oma",
+          "german": "Super. Und jetzt ins Kino?",
+          "english": "Great. And now to the cinema?"
+        },
+        {
+          "speaker": "Anna",
+          "german": "Zuerst gehen wir zur Post, dann ins Kino.",
+          "english": "First we are going to the post office, then to the cinema."
+        },
+        {
+          "speaker": "Oma",
+          "german": "Na gut. Aber danach trinken wir einen Kaffee.",
+          "english": "All right. But afterwards we are having a coffee."
+        }
+      ]
+    },
+    {
+      "type": "PATTERN",
+      "variant": "FORMULA",
+      "id": "p09_pat1",
+      "title": "Zuerst … dann …",
+      "formula": "Zuerst + [Verb] + … . Dann + [Verb] + … .",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A process becomes easy to tell when you give it an order. Put {{de:zuerst}} in front of the first step and {{de:dann}} in front of the second. Both words occupy position one, so the verb comes immediately after them.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Zuerst geht Anna zur Bank. Dann geht sie zur Post.\n"
+        },
+        {
+          "lang": "en",
+          "text": "For a third and fourth step use {{de:danach}} and {{de:zum Schluss}}. You do not need a new sentence every time — a comma and {{de:dann}} are enough to keep the chain moving.\n"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Zuerst geht Anna zur Bank.",
+          "english": "First Anna goes to the bank."
+        },
+        {
+          "german": "Dann geht sie zur Post.",
+          "english": "Then she goes to the post office."
+        },
+        {
+          "german": "Danach holt sie ihre Oma ab.",
+          "english": "After that she picks up her grandma."
+        },
+        {
+          "german": "Zum Schluss trinken sie zusammen Kaffee.",
+          "english": "Finally they have a coffee together."
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "p09_q1",
+      "points": 3,
+      "topic": "Eine Reihenfolge beschreiben",
+      "prompt": "Put the sentence in order.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Anna is explaining her afternoon. Start with the sequence word, keep the verb in second position, and leave the place phrase at the end.\n"
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Zuerst",
+        "solutionWords": [
+          "muss",
+          "Anna",
+          "zur",
+          "Bank",
+          "gehen"
+        ],
+        "wordPool": [
+          "muss",
+          "Anna",
+          "zur",
+          "Bank",
+          "gehen",
+          "dann",
+          "Post",
+          "zum"
+        ]
+      }
+    }
+  ]
+}

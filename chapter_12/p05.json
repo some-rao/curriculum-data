@@ -1,0 +1,199 @@
+{
+  "id": "p05",
+  "title": "Reiseberichte und Fragewörter",
+  "version": 1,
+  "estimatedMin": 11,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p05_r1",
+      "headline": "Zwei Berichte, zwei Pannen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Travel reports are short for a reason: the interesting part is never the museum, it is the thing that went wrong. Read these two and look for four answers — where, when, with whom, and what happened at the end.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Im August waren meine Freundin und ich in München. Wir haben in einer Jugendherberge übernachtet. Am Abend haben wir den Weg nicht mehr gefunden, denn unser Handy war leer. Ein Taxifahrer hat uns geholfen.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Im Herbst sind vier Freunde und ich mit dem Fahrrad an die Ostsee gefahren. Wir haben in kleinen Hotels übernachtet. Nach einer Woche sind wir mit dem Zug nach Hause gefahren. Im Zug haben wir unseren Bahnhof verpasst.\n"
+        },
+        {
+          "lang": "en",
+          "text": "In August my friend and I were in Munich; we stayed in a youth hostel, lost our way in the evening because the phone was dead, and a taxi driver helped us. In autumn four friends and I cycled to the Baltic Sea, stayed in small hotels, took the train home after a week and slept past our station. Notice the frame both reports share: time phrase first, then the story, then the small disaster.\n"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p05_g1",
+      "ruleHeadline": "Fragewörter — Wer, Wen, Wem, Was",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "German question words change with the job a person has in the sentence. {{de:Wer}} asks for the subject, the person doing something. {{de:Wen}} asks for the accusative object, the person something happens to. {{de:Wem}} asks for the dative object, the person who receives or is helped.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wer war in München? — Laura. Wen hat sie gefragt? — Den Taxifahrer. Wem hat er geholfen? — Laura und ihrer Freundin. Was haben sie gemacht? — Sie haben Museen besucht.\n"
+        },
+        {
+          "lang": "en",
+          "text": "For things, {{de:was}} covers both the nominative and the accusative; there is no dative {{de:was}} in everyday use. If the answer would be {{de:dem}}, {{de:der}} or {{de:dem}}, the question is {{de:wem}} — that is why verbs like {{de:helfen}}, {{de:danken}} and {{de:gehören}} almost always bring a {{de:wem}} with them.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The same table has room for place, time and reason: {{de:wo}}, {{de:wohin}}, {{de:woher}}, {{de:wann}}, {{de:wie lange}}, {{de:wie}} and {{de:warum}}. Learn them as three pairs — where from, where to; when, how long; how, why — and the list stops being a list.\n"
+        }
+      ],
+      "englishBridge": "English who and whom are fading out of speech. German keeps wer, wen and wem separate and uses all three every day.",
+      "targetSentenceGerman": "Wem hat der Taxifahrer geholfen?",
+      "targetSentenceEnglish": "Whom did the taxi driver help?",
+      "examples": [
+        {
+          "german": "Wer hat dir geholfen? — Der Taxifahrer.",
+          "english": "Who helped you? — The taxi driver."
+        },
+        {
+          "german": "Wen hast du gefragt? — Den Taxifahrer.",
+          "english": "Whom did you ask? — The taxi driver."
+        },
+        {
+          "german": "Wem hast du gedankt? — Dem Taxifahrer.",
+          "english": "Whom did you thank? — The taxi driver."
+        },
+        {
+          "german": "Was hast du gemacht? — Wir haben Museen besucht.",
+          "english": "What did you do? — We visited museums."
+        },
+        {
+          "german": "Wo warst du? — In Basel.",
+          "english": "Where were you? — In Basel."
+        },
+        {
+          "german": "Wohin fährst du? — Nach Berlin.",
+          "english": "Where are you going? — To Berlin."
+        },
+        {
+          "german": "Woher kommst du? — Aus Köln.",
+          "english": "Where do you come from? — From Cologne."
+        },
+        {
+          "german": "Wann war das? — Im August.",
+          "english": "When was that? — In August."
+        },
+        {
+          "german": "Warum fährst du mit dem Zug? — Das Wetter ist schlecht.",
+          "english": "Why are you taking the train? — The weather is bad."
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p05_q1",
+      "points": 3,
+      "topic": "Fragewörter",
+      "prompt": "Fill the gap with wer, wen, wem or was.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Read the answer first. If it is a person with der, den or dem, the question word has to match that case. If it is a thing, was will do the job in both nominative and accusative.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "___ hat dir in Basel geholfen? — Ein Taxifahrer.",
+          "answers": [
+            "Wer"
+          ],
+          "hint": "die Person, die hilft (Nominativ)"
+        },
+        {
+          "sentence": "___ hast du gefragt? — Den Taxifahrer.",
+          "answers": [
+            "Wen"
+          ],
+          "hint": "die Person, die man fragt (Akkusativ)"
+        },
+        {
+          "sentence": "___ hat der Taxifahrer geholfen? — Meiner Freundin.",
+          "answers": [
+            "Wem"
+          ],
+          "hint": "helfen + Dativ"
+        },
+        {
+          "sentence": "___ habt ihr am Wochenende gemacht? — Wir haben Museen besucht.",
+          "answers": [
+            "Was"
+          ],
+          "hint": "eine Sache"
+        },
+        {
+          "sentence": "___ hat euch die Stadt gezeigt? — Eine Studentin.",
+          "answers": [
+            "Wer"
+          ],
+          "hint": "die Person, die zeigt (Nominativ)"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p05_q2",
+      "points": 2,
+      "topic": "Reisen",
+      "prompt": "Match the German words with their English meanings.",
+      "pairs": [
+        {
+          "german": "die Jugendherberge",
+          "english": "youth hostel"
+        },
+        {
+          "german": "übernachten",
+          "english": "to stay overnight"
+        },
+        {
+          "german": "der Reisebericht",
+          "english": "travel report"
+        },
+        {
+          "german": "der Zug",
+          "english": "train"
+        },
+        {
+          "german": "die Sehenswürdigkeit",
+          "english": "sight"
+        },
+        {
+          "german": "das Gepäck",
+          "english": "luggage"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p05_v1",
+      "title": "Unterwegs und unterwegs fragen",
+      "wordIds": [
+        "w_reisebericht",
+        "w_jugendherberge",
+        "w_uebernachten",
+        "w_wer",
+        "w_wen",
+        "w_wem",
+        "w_was",
+        "w_zug"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

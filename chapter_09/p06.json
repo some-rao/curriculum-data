@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "id": "p06",
+  "title": "Das gefällt mir",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p06_d1",
+      "headline": "Sara sieht die Wohnung",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Sara is visiting for the first time. She likes almost everything; Jule is more critical. Listen for the small words that carry the judgement — {{de:ja}}, {{de:doch}}, {{de:echt}}, {{de:wirklich}} — and for the colour words that keep appearing.\n"
+        },
+        {
+          "lang": "en",
+          "text": "An opinion in German is usually built in two steps: say what you think of the thing, then give the reason. {{de:Die Lampe ist zu gelb}} is an opinion with its reason inside it. You do not need a long sentence to disagree politely.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "Das Wohnzimmer ist ja super!",
+          "english": "The living room is great!"
+        },
+        {
+          "german": "Ich mag die Lampe nicht besonders.",
+          "english": "I don't particularly like the lamp."
+        },
+        {
+          "german": "Rot gefällt mir sehr.",
+          "english": "I really like red."
+        },
+        {
+          "german": "Die Wohnung ist echt gemütlich!",
+          "english": "The flat is really cosy!"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Sara",
+          "german": "Das Wohnzimmer ist ja super!",
+          "english": "The living room is great!"
+        },
+        {
+          "speaker": "Jule",
+          "german": "Ja? Ich finde es auch gemütlich.",
+          "english": "Yes? I think it's cosy too."
+        },
+        {
+          "speaker": "Sara",
+          "german": "Die Lampe ist doch toll. Sie ist nicht langweilig.",
+          "english": "The lamp is lovely. It isn't boring."
+        },
+        {
+          "speaker": "Jule",
+          "german": "Ich mag die Lampe nicht besonders. Sie ist zu gelb.",
+          "english": "I don't particularly like the lamp. It's too yellow."
+        },
+        {
+          "speaker": "Sara",
+          "german": "Aber Gelb ist doch toll!",
+          "english": "But yellow is great!"
+        },
+        {
+          "speaker": "Jule",
+          "german": "Stimmt. Das Sofa ist rot. Rot gefällt mir sehr.",
+          "english": "True. The sofa is red. I really like red."
+        },
+        {
+          "speaker": "Sara",
+          "german": "Und das Bild über dem Sofa?",
+          "english": "And the picture above the sofa?"
+        },
+        {
+          "speaker": "Jule",
+          "german": "Das Bild ist schön. Es ist blau und grün.",
+          "english": "The picture is nice. It's blue and green."
+        },
+        {
+          "speaker": "Sara",
+          "german": "Der Teppich ist auch schön. Aber die Küche ist klein und dunkel.",
+          "english": "The carpet is nice too. But the kitchen is small and dark."
+        },
+        {
+          "speaker": "Jule",
+          "german": "Ich weiß. Aber ich koche gern dort.",
+          "english": "I know. But I like cooking there."
+        },
+        {
+          "speaker": "Sara",
+          "german": "Dann ist alles gut. Die Wohnung ist echt gemütlich!",
+          "english": "Then everything is fine. The flat is really cosy!"
+        },
+        {
+          "speaker": "Jule",
+          "german": "Danke. Komm, wir trinken Kaffee auf dem Balkon.",
+          "english": "Thanks. Come on, let's have coffee on the balcony."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p06_v1",
+      "title": "Farben und Meinungen",
+      "wordIds": [
+        "w_rot",
+        "w_blau",
+        "w_gruen",
+        "w_gelb",
+        "w_schwarz",
+        "w_schoen",
+        "w_gemuetlich",
+        "w_langweilig",
+        "w_haesslich",
+        "w_laut"
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p06_n1",
+      "title": "Langes und kurzes e",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "German e has two lengths, and they are worth hearing early. The spellings {{de:eh}} and {{de:ee}} are always long. A single {{de:e}} can be long or short, so the word itself decides — there is no mark on the letter to help you.\n"
+        },
+        {
+          "lang": "de",
+          "text": "lang: sehr · Tee · geht · Idee\n"
+        },
+        {
+          "lang": "de",
+          "text": "kurz: hell · Bett · Teppich · Zentrum\n"
+        },
+        {
+          "lang": "en",
+          "text": "Say the pairs out loud and hold the long ones for two beats: {{de:sehr}} against {{de:Bett}}, {{de:Tee}} against {{de:Teppich}}. The difference is not a rule you apply before speaking; it is a habit you build by copying the word as you hear it.\n"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 2,
+  "id": "p03",
+  "title": "Lauras Praktikum",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p03_r1",
+      "headline": "Mein Praktikum in Köln — ein Blogbeitrag",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Laura writes about her first weeks in a new city. Read the post once for the story, then read it again with one question in mind: what does she like, and what does she not like? The answers are not labelled — they hide behind {{de:gern}}, {{de:nicht so interessant}} and {{de:aber}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Seit drei Wochen bin ich in Köln und mache ein Praktikum bei einer kleinen Firma. Das Leben hier ist anders als zu Hause, das Wetter auch. In der Firma ist immer viel los. Um halb acht muss ich schon im Büro sein — das ist früh für mich.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Am Vormittag haben wir oft Besprechungen. Meine Chefin und meine Kollegen sind sehr nett. Sie zeigen mir viel, aber manchmal haben sie keine Zeit für meine Fragen. Dann frage ich: »Was bedeutet das?« oder »Wie mache ich das?« Ich kann schon viel allein machen, aber ich mache auch noch Fehler.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Am Nachmittag sitze ich oft am Computer. Diese Arbeit finde ich nicht so interessant, aber ich telefoniere gern mit Kunden. Manchmal darf ich mit meiner Chefin zu einem Kunden fahren. Am Wochenende bin ich im Sprachcafé Rheinblick. Dort übe ich Deutsch, und manchmal spreche ich auch Spanisch. Wir sehen Filme, kochen oder singen zusammen. Ich bleibe noch ein Jahr in Köln.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Notice how the text breathes through its connectors. Almost every paragraph joins two short statements with {{de:und}}, {{de:oder}} or {{de:aber}}, and those three words tell you whether the second statement adds, replaces or contradicts the first. That is the grammar of this page, already at work in the reading.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "ein Praktikum machen",
+          "english": "to do an internship"
+        },
+        {
+          "german": "eine Besprechung",
+          "english": "a meeting"
+        },
+        {
+          "german": "mit Kunden telefonieren",
+          "english": "to talk to customers on the phone"
+        },
+        {
+          "german": "zum Sprachcafé gehen",
+          "english": "to go to the language café"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p03_v1",
+      "title": "Im Praktikum",
+      "wordIds": [
+        "w_praktikum",
+        "w_besprechung",
+        "w_telefonieren",
+        "w_lustig",
+        "w_nett"
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p03_g1",
+      "ruleHeadline": "Sätze verbinden: und, oder, aber",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Two short sentences that belong together can become one. {{de:und}} adds a second piece of information, {{de:oder}} offers an alternative, and {{de:aber}} puts two things against each other. The connector stands at the start of the second clause, and the verb keeps its place right after it.\n"
+        },
+        {
+          "lang": "en",
+          "text": "When both clauses have the same subject, you may drop the second pronoun: {{de:Ich bin in Köln und mache ein Praktikum}} instead of {{de:… und ich mache …}}. A comma before {{de:aber}} is always correct; with {{de:und}} and {{de:oder}} you may leave it out.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich bin in Köln und mache ein Praktikum. · Ich telefoniere oder ich arbeite am Computer. · Die Firma ist klein, aber sie hat viele Kunden. · Am Abend lerne ich Deutsch und treffe Freunde.\n"
+        }
+      ],
+      "englishBridge": "English and, or and but do the same work; German adds a comma before aber and keeps the verb in second position after the connector.\n",
+      "targetSentenceGerman": "Die Firma ist klein, aber sie hat viele Kunden.",
+      "targetSentenceEnglish": "The company is small, but it has many customers.",
+      "examples": [
+        {
+          "german": "Ich bin in Köln und mache ein Praktikum.",
+          "english": "I am in Cologne and doing an internship."
+        },
+        {
+          "german": "Ich telefoniere oder ich arbeite am Computer.",
+          "english": "I make phone calls or I work at the computer."
+        },
+        {
+          "german": "Die Firma ist klein, aber sie hat viele Kunden.",
+          "english": "The company is small, but it has many customers."
+        },
+        {
+          "german": "Am Abend lerne ich Deutsch und treffe Freunde.",
+          "english": "In the evening I learn German and meet friends."
+        },
+        {
+          "german": "Heute habe ich keine Zeit, aber morgen geht es.",
+          "english": "Today I have no time, but tomorrow works."
+        }
+      ]
+    }
+  ]
+}

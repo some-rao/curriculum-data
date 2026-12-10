@@ -1,0 +1,126 @@
+{
+  "id": "p10",
+  "title": "Kurz und klar — Imperativ und Modalverben",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "SUMMARY",
+      "variant": "RECAP",
+      "id": "p10_sum",
+      "title": "Was du kannst",
+      "bullets": [
+        "You can talk about health habits and say what you eat, drink and do.",
+        "You can name body parts and give your age, height and weight.",
+        "You can describe an accident and say what hurts.",
+        "You can understand and give instructions with the imperative for du, ihr and Sie.",
+        "You can say what someone must do, is allowed to do and is not allowed to do.",
+        "You can pass on what a doctor said with sollen.",
+        "You can read a health forum and give a simple home remedy."
+      ],
+      "paragraphs": [
+        {
+          "lang": "de",
+          "text": "Gesund leben: viel Obst essen · viel Wasser trinken · dreimal pro Woche Sport machen · früh ins Bett gehen\n"
+        },
+        {
+          "lang": "en",
+          "text": "These are the habits the diary page introduced. Each one is an infinitive at the end of a short phrase, ready to become a command or an answer.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Beim Arzt: Was tut Ihnen weh? · Mein Knie tut weh. · Ich habe Fieber. · Sie müssen im Bett bleiben. · Sie dürfen nicht rauchen. · Gute Besserung!\n"
+        },
+        {
+          "lang": "en",
+          "text": "The doctor's questions and instructions are fixed phrases worth knowing by heart, because you will hear them in exactly this form. The answer changes with your body; the frame stays.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Aufforderungen: Steh auf! · Macht mit! · Seien Sie ruhig! · Hol mir bitte ein Kissen! · Bewegen Sie das Bein nur wenig!\n"
+        },
+        {
+          "lang": "en",
+          "text": "Three addresses, one verb. The person you speak to decides which shape you use, and {{de:bitte}} decides how friendly it sounds.\n"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p10_g1",
+      "ruleHeadline": "Die Formen auf einen Blick",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The imperative has three addresses. For {{de:du}} the verb loses its -st and stands alone: {{de:Mach!}}. For {{de:ihr}} it keeps the -t and loses the pronoun: {{de:Macht!}}. For {{de:Sie}} the pronoun stays and follows the verb: {{de:Machen Sie!}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "machen: Mach! · Macht! · Machen Sie! — aufstehen: Steh auf! · Steht auf! · Stehen Sie auf! — sein: Sei! · Seid! · Seien Sie!\n"
+        },
+        {
+          "lang": "en",
+          "text": "Word order does not change between the three forms. The verb opens the sentence and a separable prefix closes it: {{de:Steh um sechs Uhr auf!}}. {{de:bitte}} can stand at the front or later, and the sentence remains an instruction either way.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The modal verbs work as a group. {{de:sollen}} reports what someone else asked you to do, {{de:müssen}} says that something is necessary, {{de:dürfen}} says that something is allowed, and {{de:nicht dürfen}} says that it is forbidden. In every case the main verb waits at the end in the infinitive.\n"
+        }
+      ],
+      "targetSentenceGerman": "Steh auf, mach mit und bleib gesund!",
+      "targetSentenceEnglish": "Get up, join in and stay healthy!",
+      "examples": [
+        {
+          "german": "Mach!",
+          "english": "do! (du)"
+        },
+        {
+          "german": "Macht!",
+          "english": "do! (ihr)"
+        },
+        {
+          "german": "Machen Sie!",
+          "english": "do! (Sie)"
+        },
+        {
+          "german": "Steh auf!",
+          "english": "get up! (du)"
+        },
+        {
+          "german": "Steht auf!",
+          "english": "get up! (ihr)"
+        },
+        {
+          "german": "Stehen Sie auf!",
+          "english": "get up! (Sie)"
+        },
+        {
+          "german": "Sei aktiv!",
+          "english": "be active! (du)"
+        },
+        {
+          "german": "Seid aktiv!",
+          "english": "be active! (ihr)"
+        },
+        {
+          "german": "Seien Sie ruhig!",
+          "english": "be quiet! (Sie)"
+        },
+        {
+          "german": "Ich soll den Verband wechseln.",
+          "english": "I am supposed to change the bandage."
+        },
+        {
+          "german": "Sie müssen im Bett bleiben.",
+          "english": "You must stay in bed."
+        },
+        {
+          "german": "Sie dürfen nicht baden.",
+          "english": "You are not allowed to take a bath."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

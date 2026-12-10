@@ -1,0 +1,134 @@
+{
+  "id": "p02",
+  "title": "Koffer packen",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p02_d1",
+      "headline": "Was kommt mit nach Basel?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Marla and Jonas are going away for four days, and Marla is doing the packing. Listen to the reasons she gives for every object — in this dialogue each item in the bag answers a question about the weather or about the plan.\n"
+        },
+        {
+          "lang": "en",
+          "text": "You already know the two verbs that do the work here: {{de:packen}} and {{de:mitnehmen}}. Both are happy in a main clause, and {{de:mitnehmen}} sends its prefix to the end, exactly like the separable verbs from the last chapters.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Marla",
+          "german": "Ich packe schon die Reisetasche.",
+          "english": "I am already packing the travel bag."
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Wohin fahren wir noch mal?",
+          "english": "Where are we going again?"
+        },
+        {
+          "speaker": "Marla",
+          "german": "Nach Basel, für vier Tage.",
+          "english": "To Basel, for four days."
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Warum ist die Tasche so voll?",
+          "english": "Why is the bag so full?"
+        },
+        {
+          "speaker": "Marla",
+          "german": "Ich nehme eine Regenjacke mit. Im April regnet es oft.",
+          "english": "I am taking a rain jacket. It often rains in April."
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Und die Sonnencreme?",
+          "english": "And the sun cream?"
+        },
+        {
+          "speaker": "Marla",
+          "german": "Die Sonne scheint auch manchmal.",
+          "english": "The sun shines sometimes too."
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Brauchst du den Reiseführer wirklich?",
+          "english": "Do you really need the travel guide?"
+        },
+        {
+          "speaker": "Marla",
+          "german": "Ja, ich möchte die Altstadt besichtigen.",
+          "english": "Yes, I want to visit the old town."
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Gut. Aber deine Schuhe kommen nicht in meine Tasche!",
+          "english": "Fine. But your shoes are not going in my bag!"
+        }
+      ]
+    },
+    {
+      "type": "PATTERN",
+      "variant": "FORMULA",
+      "id": "p02_pat1",
+      "title": "Kofferpacken",
+      "formula": "Ich fahre in Urlaub und packe + [Sache] + ein.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The packing game is a chain. One player says a thing, the next repeats the whole list and adds one more, and the last person who remembers everything wins. It is the cheapest way to make the accusative automatic, because the list only grows while the frame stays the same.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich fahre in Urlaub und packe eine Hose ein. · Ich fahre in Urlaub und packe eine Hose und einen Pulli ein. · Ich fahre in Urlaub und packe eine Hose, einen Pulli und ein Handtuch ein.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The verb {{de:einpacken}} splits: {{de:packe}} stays in position two and {{de:ein}} waits at the very end. The object changes with the noun — {{de:eine Hose}}, {{de:einen Pulli}}, {{de:ein Handtuch}} — so the game practises the article without ever naming the case.\n"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Ich fahre in Urlaub und packe eine Hose ein.",
+          "english": "I am going on holiday and packing a pair of trousers."
+        },
+        {
+          "german": "Ich fahre in Urlaub und packe einen Pulli ein.",
+          "english": "I am going on holiday and packing a jumper."
+        },
+        {
+          "german": "Ich fahre in Urlaub und packe ein Handtuch ein.",
+          "english": "I am going on holiday and packing a towel."
+        },
+        {
+          "german": "Ich fahre in Urlaub und packe meine Schuhe ein.",
+          "english": "I am going on holiday and packing my shoes."
+        },
+        {
+          "german": "Ich fahre in Urlaub und packe die Sonnencreme ein.",
+          "english": "I am going on holiday and packing the sun cream."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p02_v1",
+      "title": "Kleidung und Taschen",
+      "wordIds": [
+        "w_packen",
+        "w_einpacken",
+        "w_hose",
+        "w_pulli",
+        "w_schuh",
+        "w_reisetasche"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

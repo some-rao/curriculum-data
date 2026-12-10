@@ -1,0 +1,207 @@
+{
+  "id": "p06",
+  "title": "Zeitangaben mit Dativ",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p06_g1",
+      "ruleHeadline": "Zeitangaben — Präpositionen mit Dativ",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Six small prepositions carry almost every time phrase in a travel report: {{de:ab}}, {{de:an}}, {{de:in}}, {{de:nach}}, {{de:seit}} and {{de:vor}}. All six take the dative. That is the complete rule; what is left is meaning, contraction and habit.\n"
+        },
+        {
+          "lang": "de",
+          "text": "im August · am Abend · nach dem Frühstück · seit einer Woche · vor der Reise · ab dem Moment\n"
+        },
+        {
+          "lang": "en",
+          "text": "{{de:an}} plus {{de:dem}} becomes {{de:am}}, and {{de:in}} plus {{de:dem}} becomes {{de:im}}. Those two contractions are why the dative is invisible in the phrases you meet most: {{de:am Montag}}, {{de:im Sommer}}. In the others the article shows the case openly: {{de:nach dem Frühstück}}, {{de:seit einer Woche}}, {{de:vor der Reise}}, {{de:ab dem Moment}}.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The meanings sit in pairs. {{de:seit}} looks back from now — {{de:seit einer Woche}} means for a week and still going. {{de:vor}} also looks back, but at a finished point: {{de:vor einer Woche}} means a week ago. {{de:nach}} points forward from an event, {{de:ab}} forward from a starting moment, {{de:an}} marks a day, {{de:in}} a month or a season.\n"
+        }
+      ],
+      "englishBridge": "English uses in, on, after, since and before with no article changes. German picks the preposition and then always takes the dative.",
+      "targetSentenceGerman": "Seit einer Woche sind wir wieder zu Hause.",
+      "targetSentenceEnglish": "We have been home for a week.",
+      "examples": [
+        {
+          "german": "im August",
+          "english": "in August"
+        },
+        {
+          "german": "am Montag",
+          "english": "on Monday"
+        },
+        {
+          "german": "am Abend",
+          "english": "in the evening"
+        },
+        {
+          "german": "nach dem Frühstück",
+          "english": "after breakfast"
+        },
+        {
+          "german": "seit einer Woche",
+          "english": "for a week (and still)"
+        },
+        {
+          "german": "vor der Reise",
+          "english": "before the trip"
+        },
+        {
+          "german": "vor einer Woche",
+          "english": "a week ago"
+        },
+        {
+          "german": "ab dem Moment",
+          "english": "from that moment"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p06_ex1",
+      "title": "Sätze aus dem Reisebericht",
+      "items": [
+        {
+          "german": "Seit einer Woche sind wir wieder zu Hause.",
+          "english": "We have been home for a week."
+        },
+        {
+          "german": "Nach dem Frühstück sind wir losgefahren.",
+          "english": "After breakfast we set off."
+        },
+        {
+          "german": "Am Abend waren wir müde.",
+          "english": "In the evening we were tired."
+        },
+        {
+          "german": "Vor der Reise kaufe ich einen Koffer.",
+          "english": "Before the trip I am buying a suitcase."
+        },
+        {
+          "german": "Im August war ich in München.",
+          "english": "In August I was in Munich."
+        },
+        {
+          "german": "Ab morgen regnet es.",
+          "english": "From tomorrow it will rain."
+        },
+        {
+          "german": "Am dritten Tag haben wir die Altstadt besichtigt.",
+          "english": "On the third day we visited the old town."
+        },
+        {
+          "german": "Seit dem Sommer lerne ich Deutsch.",
+          "english": "I have been learning German since the summer."
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p06_n1",
+      "title": "f, v und w — drei Buchstaben, zwei Laute",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "German {{de:v}} is usually pronounced like English f. You hear it in {{de:vor}}, {{de:viel}}, {{de:vier}} and {{de:Vater}}. In a handful of borrowed words it keeps the English v sound instead — {{de:Video}}, {{de:Villa}}, {{de:Vase}} — and those you simply learn one by one.\n"
+        },
+        {
+          "lang": "en",
+          "text": "German {{de:w}} is never the English w. It is a soft v, made with the lips and the teeth: {{de:wir}}, {{de:Wetter}}, {{de:Wind}}, {{de:Winter}}. Keep the two apart and {{de:wir}} stops sounding like {{de:vier}}, which is a different word and a different number.\n"
+        },
+        {
+          "lang": "de",
+          "text": "vor · viel · Vater · vier · Video · wir · Wetter · Wind\n"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p06_q1",
+      "points": 3,
+      "topic": "Zeitangaben mit Dativ",
+      "prompt": "Fill the gap with the right preposition.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Each sentence hides one of the six prepositions. Ask yourself whether the phrase points at a day, a month, a moment before, a moment after, or a stretch that began in the past.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "___ August waren wir in Basel.",
+          "answers": [
+            "Im",
+            "im"
+          ],
+          "hint": "in + dem"
+        },
+        {
+          "sentence": "___ dem Frühstück fahren wir los.",
+          "answers": [
+            "Nach",
+            "nach"
+          ],
+          "hint": "später als das Frühstück"
+        },
+        {
+          "sentence": "___ einer Woche sind wir wieder zu Hause.",
+          "answers": [
+            "Seit",
+            "seit"
+          ],
+          "hint": "von damals bis jetzt"
+        },
+        {
+          "sentence": "___ der Reise kaufe ich einen Koffer.",
+          "answers": [
+            "Vor",
+            "vor"
+          ],
+          "hint": "früher als die Reise"
+        },
+        {
+          "sentence": "___ Montag besichtigen wir das Museum.",
+          "answers": [
+            "Am",
+            "am"
+          ],
+          "hint": "an + dem"
+        },
+        {
+          "sentence": "___ dem Moment regnet es.",
+          "answers": [
+            "Ab",
+            "ab"
+          ],
+          "hint": "von diesem Moment an"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p06_v1",
+      "title": "Reise und Zeit",
+      "wordIds": [
+        "w_reise",
+        "w_vor",
+        "w_nach",
+        "w_seit",
+        "w_ab"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

@@ -1,0 +1,1361 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_09",
+  "words": [
+    {
+      "id": "w_wohnung",
+      "word": "Wohnung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Wohnungen",
+      "ipa": "/ˈvoːnʊŋ/",
+      "meaningsEnglish": [
+        "flat",
+        "apartment"
+      ],
+      "domainTags": [
+        "Home"
+      ],
+      "definitionGerman": "Die Zimmer, in denen man wohnt.",
+      "exampleGerman": "Unsere Wohnung ist groß und hell.",
+      "exampleEnglish": "Our flat is big and bright.",
+      "sectionIds": [
+        "p01",
+        "p03",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_kueche",
+      "word": "Küche",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Küchen",
+      "ipa": "/ˈkʏçə/",
+      "meaningsEnglish": [
+        "kitchen"
+      ],
+      "domainTags": [
+        "Home",
+        "Rooms"
+      ],
+      "definitionGerman": "Der Raum, in dem man kocht und isst.",
+      "exampleGerman": "In der Küche steht der Herd.",
+      "exampleEnglish": "The cooker is in the kitchen.",
+      "sectionIds": [
+        "p01",
+        "p04",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_bad",
+      "word": "Bad",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Bäder",
+      "ipa": "/baːt/",
+      "meaningsEnglish": [
+        "bathroom"
+      ],
+      "domainTags": [
+        "Home",
+        "Rooms"
+      ],
+      "definitionGerman": "Der Raum mit der Dusche und dem Waschbecken.",
+      "exampleGerman": "Das Bad ist klein, aber hell.",
+      "exampleEnglish": "The bathroom is small but bright.",
+      "sectionIds": [
+        "p01",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_schlafzimmer",
+      "word": "Schlafzimmer",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Schlafzimmer",
+      "ipa": "/ˈʃlaːfˌtsɪmɐ/",
+      "meaningsEnglish": [
+        "bedroom"
+      ],
+      "domainTags": [
+        "Home",
+        "Rooms"
+      ],
+      "definitionGerman": "Der Raum, in dem das Bett steht.",
+      "exampleGerman": "Das Schlafzimmer ist ruhig und dunkel.",
+      "exampleEnglish": "The bedroom is quiet and dark.",
+      "sectionIds": [
+        "p01",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_wohnzimmer",
+      "word": "Wohnzimmer",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Wohnzimmer",
+      "ipa": "/ˈvoːnˌtsɪmɐ/",
+      "meaningsEnglish": [
+        "living room"
+      ],
+      "domainTags": [
+        "Home",
+        "Rooms"
+      ],
+      "definitionGerman": "Der Raum mit dem Sofa und dem Fernseher.",
+      "exampleGerman": "Im Wohnzimmer steht ein großes Sofa.",
+      "exampleEnglish": "There is a big sofa in the living room.",
+      "sectionIds": [
+        "p01",
+        "p04",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_arbeitszimmer",
+      "word": "Arbeitszimmer",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Arbeitszimmer",
+      "ipa": "/ˈaʁbaɪ̯tsˌtsɪmɐ/",
+      "meaningsEnglish": [
+        "study",
+        "home office"
+      ],
+      "domainTags": [
+        "Home",
+        "Rooms"
+      ],
+      "definitionGerman": "Der Raum, in dem man arbeitet.",
+      "exampleGerman": "Mein Arbeitszimmer ist sehr klein.",
+      "exampleEnglish": "My study is very small.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_kinderzimmer",
+      "word": "Kinderzimmer",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Kinderzimmer",
+      "ipa": "/ˈkɪndɐˌtsɪmɐ/",
+      "meaningsEnglish": [
+        "children's room"
+      ],
+      "domainTags": [
+        "Home",
+        "Rooms"
+      ],
+      "definitionGerman": "Der Raum für die Kinder.",
+      "exampleGerman": "Das Kinderzimmer ist hell und groß.",
+      "exampleEnglish": "The children's room is bright and big.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_flur",
+      "word": "Flur",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Flure",
+      "ipa": "/fluːɐ̯/",
+      "meaningsEnglish": [
+        "hallway",
+        "corridor"
+      ],
+      "domainTags": [
+        "Home",
+        "Rooms"
+      ],
+      "definitionGerman": "Der Raum zwischen der Tür und den anderen Zimmern.",
+      "exampleGerman": "Die Schuhe stehen im Flur.",
+      "exampleEnglish": "The shoes are in the hallway.",
+      "sectionIds": [
+        "p01",
+        "p04",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_balkon",
+      "word": "Balkon",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Balkone",
+      "ipa": "/balˈkoːn/",
+      "meaningsEnglish": [
+        "balcony"
+      ],
+      "domainTags": [
+        "Home"
+      ],
+      "definitionGerman": "Eine kleine Fläche draußen an der Wohnung.",
+      "exampleGerman": "Wir frühstücken auf dem Balkon.",
+      "exampleEnglish": "We have breakfast on the balcony.",
+      "sectionIds": [
+        "p01",
+        "p02",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_terrasse",
+      "word": "Terrasse",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Terrassen",
+      "ipa": "/tɛˈʁasə/",
+      "meaningsEnglish": [
+        "terrace",
+        "patio"
+      ],
+      "domainTags": [
+        "Home"
+      ],
+      "definitionGerman": "Eine Fläche draußen am Haus, oft im Garten.",
+      "exampleGerman": "Die Terrasse ist im Sommer sehr schön.",
+      "exampleEnglish": "The terrace is very nice in summer.",
+      "sectionIds": [
+        "p02",
+        "p03",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_herd",
+      "word": "Herd",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Herde",
+      "ipa": "/heːɐ̯t/",
+      "meaningsEnglish": [
+        "cooker",
+        "stove"
+      ],
+      "domainTags": [
+        "Furniture",
+        "Kitchen"
+      ],
+      "definitionGerman": "Das Gerät in der Küche, auf dem man kocht.",
+      "exampleGerman": "Der Herd steht neben dem Kühlschrank.",
+      "exampleEnglish": "The cooker is next to the fridge.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_kuehlschrank",
+      "word": "Kühlschrank",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Kühlschränke",
+      "ipa": "/ˈkyːlʃʁaŋk/",
+      "meaningsEnglish": [
+        "fridge",
+        "refrigerator"
+      ],
+      "domainTags": [
+        "Furniture",
+        "Kitchen"
+      ],
+      "definitionGerman": "Das Gerät in der Küche, in dem das Essen kalt bleibt.",
+      "exampleGerman": "Die Milch ist im Kühlschrank.",
+      "exampleEnglish": "The milk is in the fridge.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_schrank",
+      "word": "Schrank",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Schränke",
+      "ipa": "/ʃʁaŋk/",
+      "meaningsEnglish": [
+        "cupboard",
+        "wardrobe"
+      ],
+      "domainTags": [
+        "Furniture"
+      ],
+      "definitionGerman": "Ein Möbelstück für Kleidung oder für Bücher.",
+      "exampleGerman": "Meine Kleidung ist im Schrank.",
+      "exampleEnglish": "My clothes are in the wardrobe.",
+      "sectionIds": [
+        "p01",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_sofa",
+      "word": "Sofa",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Sofas",
+      "ipa": "/ˈzoːfa/",
+      "meaningsEnglish": [
+        "sofa",
+        "couch"
+      ],
+      "domainTags": [
+        "Furniture"
+      ],
+      "definitionGerman": "Ein großes, weiches Möbelstück zum Sitzen.",
+      "exampleGerman": "Das Sofa ist rot und sehr bequem.",
+      "exampleEnglish": "The sofa is red and very comfortable.",
+      "sectionIds": [
+        "p01",
+        "p05",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_bett",
+      "word": "Bett",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Betten",
+      "ipa": "/bɛt/",
+      "meaningsEnglish": [
+        "bed"
+      ],
+      "domainTags": [
+        "Furniture"
+      ],
+      "definitionGerman": "Das Möbelstück, in dem man schläft.",
+      "exampleGerman": "Das Bett steht im Schlafzimmer.",
+      "exampleEnglish": "The bed is in the bedroom.",
+      "sectionIds": [
+        "p01",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_tisch",
+      "word": "Tisch",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Tische",
+      "ipa": "/tɪʃ/",
+      "meaningsEnglish": [
+        "table"
+      ],
+      "domainTags": [
+        "Furniture"
+      ],
+      "definitionGerman": "Ein Möbelstück mit einer Fläche und vier Beinen.",
+      "exampleGerman": "Der Tisch steht in der Küche.",
+      "exampleEnglish": "The table is in the kitchen.",
+      "sectionIds": [
+        "p01",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_stuhl",
+      "word": "Stuhl",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Stühle",
+      "ipa": "/ʃtuːl/",
+      "meaningsEnglish": [
+        "chair"
+      ],
+      "domainTags": [
+        "Furniture"
+      ],
+      "definitionGerman": "Ein Möbelstück zum Sitzen.",
+      "exampleGerman": "Der Stuhl steht am Tisch.",
+      "exampleEnglish": "The chair is by the table.",
+      "sectionIds": [
+        "p01",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_regal",
+      "word": "Regal",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Regale",
+      "ipa": "/ʁeˈɡaːl/",
+      "meaningsEnglish": [
+        "shelf",
+        "shelving unit"
+      ],
+      "domainTags": [
+        "Furniture"
+      ],
+      "definitionGerman": "Ein Möbelstück mit Flächen für Bücher und Sachen.",
+      "exampleGerman": "Die Bücher stehen im Regal.",
+      "exampleEnglish": "The books are on the shelf.",
+      "sectionIds": [
+        "p01",
+        "p04",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_lampe",
+      "word": "Lampe",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Lampen",
+      "ipa": "/ˈlampə/",
+      "meaningsEnglish": [
+        "lamp"
+      ],
+      "domainTags": [
+        "Furniture",
+        "Home"
+      ],
+      "definitionGerman": "Ein Gerät, das Licht macht.",
+      "exampleGerman": "Die Lampe ist gelb und nicht langweilig.",
+      "exampleEnglish": "The lamp is yellow and not boring.",
+      "sectionIds": [
+        "p01",
+        "p02",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_schreibtisch",
+      "word": "Schreibtisch",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Schreibtische",
+      "ipa": "/ˈʃʁaɪ̯ptɪʃ/",
+      "meaningsEnglish": [
+        "desk"
+      ],
+      "domainTags": [
+        "Furniture"
+      ],
+      "definitionGerman": "Der Tisch, an dem man arbeitet.",
+      "exampleGerman": "Der Schreibtisch steht am Fenster.",
+      "exampleEnglish": "The desk is by the window.",
+      "sectionIds": [
+        "p01",
+        "p02",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_fernseher",
+      "word": "Fernseher",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Fernseher",
+      "ipa": "/ˈfɛʁnˌzeːɐ/",
+      "meaningsEnglish": [
+        "television",
+        "TV"
+      ],
+      "domainTags": [
+        "Furniture",
+        "Home"
+      ],
+      "definitionGerman": "Das Gerät, mit dem man Filme sieht.",
+      "exampleGerman": "Der Fernseher steht im Wohnzimmer.",
+      "exampleEnglish": "The television is in the living room.",
+      "sectionIds": [
+        "p01",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_fenster",
+      "word": "Fenster",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Fenster",
+      "ipa": "/ˈfɛnstɐ/",
+      "meaningsEnglish": [
+        "window"
+      ],
+      "domainTags": [
+        "Home"
+      ],
+      "definitionGerman": "Die Öffnung in der Wand, durch die Licht kommt.",
+      "exampleGerman": "Das Zimmer hat zwei Fenster.",
+      "exampleEnglish": "The room has two windows.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_teppich",
+      "word": "Teppich",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Teppiche",
+      "ipa": "/ˈtɛpɪç/",
+      "meaningsEnglish": [
+        "carpet",
+        "rug"
+      ],
+      "domainTags": [
+        "Furniture",
+        "Home"
+      ],
+      "definitionGerman": "Ein weiches Stück Stoff auf dem Boden.",
+      "exampleGerman": "Der Teppich liegt unter dem Tisch.",
+      "exampleEnglish": "The carpet is under the table.",
+      "sectionIds": [
+        "p02",
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_wand",
+      "word": "Wand",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Wände",
+      "ipa": "/vant/",
+      "meaningsEnglish": [
+        "wall"
+      ],
+      "domainTags": [
+        "Home"
+      ],
+      "definitionGerman": "Die Fläche aus Stein oder Farbe im Zimmer.",
+      "exampleGerman": "Das Bild hängt an der Wand.",
+      "exampleEnglish": "The picture is on the wall.",
+      "sectionIds": [
+        "p05",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_bild",
+      "word": "Bild",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Bilder",
+      "ipa": "/bɪlt/",
+      "meaningsEnglish": [
+        "picture",
+        "painting"
+      ],
+      "domainTags": [
+        "Home"
+      ],
+      "definitionGerman": "Ein Foto oder ein Gemälde an der Wand.",
+      "exampleGerman": "Das Bild über dem Sofa ist schön.",
+      "exampleEnglish": "The picture above the sofa is nice.",
+      "sectionIds": [
+        "p04",
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_ruhig",
+      "word": "ruhig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈʁuːɪç/",
+      "meaningsEnglish": [
+        "quiet",
+        "calm"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Ohne Lärm. Das Gegenteil von laut.",
+      "exampleGerman": "Die Wohnung ist sehr ruhig.",
+      "exampleEnglish": "The flat is very quiet.",
+      "sectionIds": [
+        "p03",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_hell",
+      "word": "hell",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/hɛl/",
+      "meaningsEnglish": [
+        "bright",
+        "light"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Mit viel Licht. Das Gegenteil von dunkel.",
+      "exampleGerman": "Das Wohnzimmer ist hell und groß.",
+      "exampleEnglish": "The living room is bright and big.",
+      "sectionIds": [
+        "p03",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_dunkel",
+      "word": "dunkel",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈdʊŋkl̩/",
+      "meaningsEnglish": [
+        "dark"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Mit wenig Licht.",
+      "exampleGerman": "Das Bad ist klein und dunkel.",
+      "exampleEnglish": "The bathroom is small and dark.",
+      "sectionIds": [
+        "p03",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_teuer",
+      "word": "teuer",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈtɔʏ̯ɐ/",
+      "meaningsEnglish": [
+        "expensive"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Es kostet viel Geld.",
+      "exampleGerman": "Die Wohnung im Zentrum ist zu teuer.",
+      "exampleEnglish": "The flat in the centre is too expensive.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_guenstig",
+      "word": "günstig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈɡʏnstɪç/",
+      "meaningsEnglish": [
+        "cheap",
+        "good value"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Es kostet nicht viel Geld.",
+      "exampleGerman": "Das Zimmer ist klein, aber günstig.",
+      "exampleEnglish": "The room is small but cheap.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_gross",
+      "word": "groß",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ɡʁoːs/",
+      "meaningsEnglish": [
+        "big",
+        "large"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Von hoher Größe.",
+      "exampleGerman": "Die Küche ist sehr groß.",
+      "exampleEnglish": "The kitchen is very big.",
+      "sectionIds": [
+        "p03",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_klein",
+      "word": "klein",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/klaɪ̯n/",
+      "meaningsEnglish": [
+        "small",
+        "little"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Von geringer Größe.",
+      "exampleGerman": "Unser Bad ist zu klein.",
+      "exampleEnglish": "Our bathroom is too small.",
+      "sectionIds": [
+        "p03",
+        "p07",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_zentral",
+      "word": "zentral",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/tsɛnˈtʁaːl/",
+      "meaningsEnglish": [
+        "central",
+        "in the centre"
+      ],
+      "domainTags": [
+        "Adjective",
+        "Home"
+      ],
+      "definitionGerman": "In der Mitte der Stadt.",
+      "exampleGerman": "Die Wohnung ist zentral und ruhig.",
+      "exampleEnglish": "The flat is central and quiet.",
+      "sectionIds": [
+        "p03",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_schoen",
+      "word": "schön",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ʃøːn/",
+      "meaningsEnglish": [
+        "beautiful",
+        "nice"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Es gefällt dir. Es sieht gut aus.",
+      "exampleGerman": "Der Balkon ist sehr schön.",
+      "exampleEnglish": "The balcony is very nice.",
+      "sectionIds": [
+        "p06",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_gemuetlich",
+      "word": "gemütlich",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ɡəˈmyːtlɪç/",
+      "meaningsEnglish": [
+        "cosy",
+        "comfortable"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Angenehm und warm. Man fühlt sich gut.",
+      "exampleGerman": "Ich finde die Wohnung echt gemütlich.",
+      "exampleEnglish": "I think the flat is really cosy.",
+      "sectionIds": [
+        "p06",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_langweilig",
+      "word": "langweilig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈlaŋvaɪ̯lɪç/",
+      "meaningsEnglish": [
+        "boring"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Nicht interessant.",
+      "exampleGerman": "Die Lampe ist nicht langweilig.",
+      "exampleEnglish": "The lamp is not boring.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_haesslich",
+      "word": "hässlich",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈhɛslɪç/",
+      "meaningsEnglish": [
+        "ugly"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Nicht schön.",
+      "exampleGerman": "Ich finde den Tisch hässlich.",
+      "exampleEnglish": "I think the table is ugly.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_laut",
+      "word": "laut",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/laʊ̯t/",
+      "meaningsEnglish": [
+        "loud",
+        "noisy"
+      ],
+      "domainTags": [
+        "Adjective"
+      ],
+      "definitionGerman": "Mit viel Lärm. Das Gegenteil von ruhig.",
+      "exampleGerman": "Die Straße ist laut.",
+      "exampleEnglish": "The street is noisy.",
+      "sectionIds": [
+        "p06",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_rot",
+      "word": "rot",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ʁoːt/",
+      "meaningsEnglish": [
+        "red"
+      ],
+      "domainTags": [
+        "Colours"
+      ],
+      "definitionGerman": "Die Farbe von einer Tomate.",
+      "exampleGerman": "Das Sofa ist rot.",
+      "exampleEnglish": "The sofa is red.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_blau",
+      "word": "blau",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/blaʊ̯/",
+      "meaningsEnglish": [
+        "blue"
+      ],
+      "domainTags": [
+        "Colours"
+      ],
+      "definitionGerman": "Die Farbe vom Himmel an einem sonnigen Tag.",
+      "exampleGerman": "Der Teppich ist blau.",
+      "exampleEnglish": "The carpet is blue.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_gruen",
+      "word": "grün",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ɡʁyːn/",
+      "meaningsEnglish": [
+        "green"
+      ],
+      "domainTags": [
+        "Colours"
+      ],
+      "definitionGerman": "Die Farbe von Gras.",
+      "exampleGerman": "Die Küche ist grün.",
+      "exampleEnglish": "The kitchen is green.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_gelb",
+      "word": "gelb",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ɡɛlp/",
+      "meaningsEnglish": [
+        "yellow"
+      ],
+      "domainTags": [
+        "Colours"
+      ],
+      "definitionGerman": "Die Farbe von einer Zitrone.",
+      "exampleGerman": "Die Lampe ist gelb.",
+      "exampleEnglish": "The lamp is yellow.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_schwarz",
+      "word": "schwarz",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ʃvaʁts/",
+      "meaningsEnglish": [
+        "black"
+      ],
+      "domainTags": [
+        "Colours"
+      ],
+      "definitionGerman": "Die Farbe von der Nacht.",
+      "exampleGerman": "Der Stuhl ist schwarz.",
+      "exampleEnglish": "The chair is black.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_hochhaus",
+      "word": "Hochhaus",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Hochhäuser",
+      "ipa": "/ˈhoːxhaʊ̯s/",
+      "meaningsEnglish": [
+        "high-rise",
+        "tower block"
+      ],
+      "domainTags": [
+        "Housing"
+      ],
+      "definitionGerman": "Ein sehr hohes Haus mit vielen Wohnungen.",
+      "exampleGerman": "Im Hochhaus wohne ich ganz oben.",
+      "exampleEnglish": "In the high-rise I live right at the top.",
+      "sectionIds": [
+        "p07",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_loft",
+      "word": "Loft",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Lofts",
+      "ipa": "/lɔft/",
+      "meaningsEnglish": [
+        "loft"
+      ],
+      "domainTags": [
+        "Housing"
+      ],
+      "definitionGerman": "Eine große Wohnung ohne viele Wände.",
+      "exampleGerman": "Das Loft ist hell und modern.",
+      "exampleEnglish": "The loft is bright and modern.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_reihenhaus",
+      "word": "Reihenhaus",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Reihenhäuser",
+      "ipa": "/ˈʁaɪ̯ənhaʊ̯s/",
+      "meaningsEnglish": [
+        "terraced house"
+      ],
+      "domainTags": [
+        "Housing"
+      ],
+      "definitionGerman": "Mehrere Häuser in einer Reihe, jedes mit Garten.",
+      "exampleGerman": "Unser Reihenhaus hat einen kleinen Garten.",
+      "exampleEnglish": "Our terraced house has a small garden.",
+      "sectionIds": [
+        "p07",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_altbauwohnung",
+      "word": "Altbauwohnung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Altbauwohnungen",
+      "ipa": "/ˈaltbaʊ̯ˌvoːnʊŋ/",
+      "meaningsEnglish": [
+        "flat in an old building"
+      ],
+      "domainTags": [
+        "Housing"
+      ],
+      "definitionGerman": "Eine Wohnung in einem alten Haus.",
+      "exampleGerman": "Die Altbauwohnung ist im Zentrum.",
+      "exampleEnglish": "The old-building flat is in the centre.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_fachwerkhaus",
+      "word": "Fachwerkhaus",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Fachwerkhäuser",
+      "ipa": "/ˈfaxvɛʁkˌhaʊ̯s/",
+      "meaningsEnglish": [
+        "half-timbered house"
+      ],
+      "domainTags": [
+        "Housing"
+      ],
+      "definitionGerman": "Ein altes Haus aus Holz und Stein.",
+      "exampleGerman": "Das Fachwerkhaus ist sehr alt.",
+      "exampleEnglish": "The half-timbered house is very old.",
+      "sectionIds": [
+        "p07",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_wg",
+      "word": "WG",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "WGs",
+      "ipa": "/veːˈɡeː/",
+      "meaningsEnglish": [
+        "shared flat"
+      ],
+      "domainTags": [
+        "Housing"
+      ],
+      "definitionGerman": "Eine Wohnung, in der mehrere Personen zusammen wohnen.",
+      "exampleGerman": "Ich wohne in einer WG mit zwei Studenten.",
+      "exampleEnglish": "I live in a shared flat with two students.",
+      "sectionIds": [
+        "p07",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_nachbar",
+      "word": "Nachbar",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Nachbarn",
+      "ipa": "/ˈnaxbaːɐ̯/",
+      "meaningsEnglish": [
+        "neighbour"
+      ],
+      "domainTags": [
+        "People",
+        "Home"
+      ],
+      "definitionGerman": "Die Person, die nebenan wohnt.",
+      "exampleGerman": "Die Nachbarn sind sehr nett.",
+      "exampleEnglish": "The neighbours are very nice.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_lage",
+      "word": "Lage",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Lagen",
+      "ipa": "/ˈlaːɡə/",
+      "meaningsEnglish": [
+        "location",
+        "position"
+      ],
+      "domainTags": [
+        "Home"
+      ],
+      "definitionGerman": "Der Ort, an dem ein Haus oder eine Wohnung ist.",
+      "exampleGerman": "Die Lage ist gut, die Uni ist nah.",
+      "exampleEnglish": "The location is good, the university is close.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_miete",
+      "word": "Miete",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Mieten",
+      "ipa": "/ˈmiːtə/",
+      "meaningsEnglish": [
+        "rent"
+      ],
+      "domainTags": [
+        "Home",
+        "Money"
+      ],
+      "definitionGerman": "Das Geld, das man jeden Monat für die Wohnung zahlt.",
+      "exampleGerman": "Die Miete ist 650 Euro.",
+      "exampleEnglish": "The rent is 650 euros.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_quadratmeter",
+      "word": "Quadratmeter",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Quadratmeter",
+      "ipa": "/kvaˈdʁaːtˌmeːtɐ/",
+      "meaningsEnglish": [
+        "square metre"
+      ],
+      "domainTags": [
+        "Home",
+        "Numbers"
+      ],
+      "definitionGerman": "Eine Fläche von einem Meter mal einem Meter.",
+      "exampleGerman": "Die Wohnung hat 72 Quadratmeter.",
+      "exampleEnglish": "The flat has 72 square metres.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_vorteil",
+      "word": "Vorteil",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Vorteile",
+      "ipa": "/ˈfɔʁtaɪ̯l/",
+      "meaningsEnglish": [
+        "advantage"
+      ],
+      "domainTags": [
+        "Housing"
+      ],
+      "definitionGerman": "Etwas, das gut ist.",
+      "exampleGerman": "Ein Vorteil ist der Balkon.",
+      "exampleEnglish": "One advantage is the balcony.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_nachteil",
+      "word": "Nachteil",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Nachteile",
+      "ipa": "/ˈnaːxtaɪ̯l/",
+      "meaningsEnglish": [
+        "disadvantage"
+      ],
+      "domainTags": [
+        "Housing"
+      ],
+      "definitionGerman": "Etwas, das nicht gut ist.",
+      "exampleGerman": "Ein Nachteil ist die laute Straße.",
+      "exampleEnglish": "One disadvantage is the noisy street.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_stellen",
+      "word": "stellen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈʃtɛlən/",
+      "meaningsEnglish": [
+        "to put",
+        "to place upright"
+      ],
+      "domainTags": [
+        "Home",
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas an einen Ort bringen. Zum Beispiel: den Stuhl ins Zimmer.",
+      "exampleGerman": "Ich stelle den Stuhl ins Wohnzimmer.",
+      "exampleEnglish": "I put the chair in the living room.",
+      "sectionIds": [
+        "p04",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_haengen",
+      "word": "hängen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈhɛŋən/",
+      "meaningsEnglish": [
+        "to hang"
+      ],
+      "domainTags": [
+        "Home",
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas an die Wand oder an die Tür machen.",
+      "exampleGerman": "Ich hänge das Bild an die Wand.",
+      "exampleEnglish": "I hang the picture on the wall.",
+      "sectionIds": [
+        "p04",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_mieten",
+      "word": "mieten",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈmiːtən/",
+      "meaningsEnglish": [
+        "to rent"
+      ],
+      "domainTags": [
+        "Home",
+        "Verbs"
+      ],
+      "definitionGerman": "Geld für eine Wohnung zahlen und dort wohnen.",
+      "exampleGerman": "Wir mieten eine Wohnung im Zentrum.",
+      "exampleEnglish": "We are renting a flat in the centre.",
+      "sectionIds": [
+        "p03",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_suchen",
+      "word": "suchen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈzuːxən/",
+      "meaningsEnglish": [
+        "to look for",
+        "to search"
+      ],
+      "domainTags": [
+        "Daily Life",
+        "Verbs"
+      ],
+      "definitionGerman": "Nach etwas sehen, das man finden will.",
+      "exampleGerman": "Wir suchen eine Wohnung mit Balkon.",
+      "exampleEnglish": "We are looking for a flat with a balcony.",
+      "sectionIds": [
+        "p03",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_finden",
+      "word": "finden",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈfɪndən/",
+      "meaningsEnglish": [
+        "to find",
+        "to think"
+      ],
+      "domainTags": [
+        "Daily Life",
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas sehen, das man gesucht hat. Auch: eine Meinung haben.",
+      "exampleGerman": "Ich finde die Wohnung gemütlich.",
+      "exampleEnglish": "I think the flat is cosy.",
+      "sectionIds": [
+        "p06",
+        "p08"
+      ]
+    }
+  ]
+}

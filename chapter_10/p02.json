@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "id": "p02",
+  "title": "Was ist wichtig im Beruf?",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p02_ex1",
+      "title": "Was ist dir wichtig?",
+      "items": [
+        {
+          "german": "Die Arbeit ist interessant und macht Spaß.",
+          "english": "The work is interesting and fun."
+        },
+        {
+          "german": "Ich habe im Beruf viele Kontakte.",
+          "english": "In my job I have a lot of contact with people."
+        },
+        {
+          "german": "Die Arbeit ist nicht anstrengend.",
+          "english": "The work is not exhausting."
+        },
+        {
+          "german": "Ich kann in meinem Beruf viel reisen.",
+          "english": "I can travel a lot in my job."
+        },
+        {
+          "german": "Ich arbeite im Team.",
+          "english": "I work in a team."
+        },
+        {
+          "german": "Ich verdiene viel Geld.",
+          "english": "I earn a lot of money."
+        },
+        {
+          "german": "Die Kollegen und der Chef sind nett.",
+          "english": "The colleagues and the boss are nice."
+        },
+        {
+          "german": "Ich kann Karriere machen.",
+          "english": "I can build a career."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p02_v1",
+      "title": "Arbeit, Geld und Kollegen",
+      "wordIds": [
+        "w_arbeit",
+        "w_geld",
+        "w_chef",
+        "w_kollege",
+        "w_firma",
+        "w_verdienen",
+        "w_anstrengend",
+        "w_interessant",
+        "w_wichtig",
+        "w_freundlich"
+      ]
+    },
+    {
+      "type": "PATTERN",
+      "variant": "FORMULA",
+      "id": "p02_p1",
+      "title": "Deine Meinung in zwei Zügen",
+      "formula": "Für mich ist + [Sache] + wichtig.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "To compare your three points with a partner you need one frame and one adjective. Put the thing first, then {{de:ist}}, then your verdict: {{de:Für mich ist Geld nicht so wichtig.}} The little {{de:für mich}} at the front tells everyone whose opinion this is.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The second frame turns the sentence around and starts with {{de:Ich}}: {{de:Ich finde die Arbeit interessant.}} Both sentences say almost the same thing, and both keep the verb in position two.\n"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Für mich ist die Arbeit wichtig.",
+          "english": "For me the work is important."
+        },
+        {
+          "german": "Für mich ist Geld nicht so wichtig.",
+          "english": "For me money is not so important."
+        },
+        {
+          "german": "Ich finde die Kollegen sehr freundlich.",
+          "english": "I find the colleagues very friendly."
+        },
+        {
+          "german": "Ich finde die Arbeit nicht anstrengend.",
+          "english": "I do not find the work exhausting."
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p02_q1",
+      "points": 3,
+      "topic": "Berufe",
+      "prompt": "Match each job with what the person does.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Read the job on the left and look for the verb on the right. Each description uses a verb you have already met — use it to work out which job fits.\n"
+        }
+      ],
+      "pairs": [
+        {
+          "german": "der Kellner",
+          "english": "serves guests in a restaurant"
+        },
+        {
+          "german": "der Architekt",
+          "english": "plans houses"
+        },
+        {
+          "german": "der Erzieher",
+          "english": "looks after children"
+        },
+        {
+          "german": "der Reiseführer",
+          "english": "shows a city to visitors"
+        },
+        {
+          "german": "der Koch",
+          "english": "cooks in a kitchen"
+        },
+        {
+          "german": "der Informatiker",
+          "english": "works with computers"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p02_q2",
+      "points": 2,
+      "topic": "Über den Beruf sprechen",
+      "passage": "Anna arbeitet in einem Büro. Sie bekommt 3.500 Euro im Monat.",
+      "prompt": "Which sentence says that Anna earns good money?",
+      "options": [
+        "Anna verdient viel Geld.",
+        "Anna hat viele Kontakte.",
+        "Anna macht Karriere."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The verb for earning is the one about money, so the sentence with much money is the one about pay. Contacts are people you know, and building a career is about moving up, not about the amount on the payslip.\n",
+      "concept": {
+        "title": "über Geld und Arbeit sprechen",
+        "rule": "Use the verb for earning when you talk about pay, the noun for money when you talk about the amount, and the adjective for exhausting when the work makes you tired. Saying that work is fun is a separate and very common sentence.\n",
+        "exampleGerman": "Ich verdiene nicht so viel Geld, aber die Arbeit macht Spaß.",
+        "exampleEnglish": "I do not earn that much money, but the work is fun."
+      }
+    }
+  ]
+}

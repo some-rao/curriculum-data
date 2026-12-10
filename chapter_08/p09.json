@@ -1,0 +1,254 @@
+{
+  "id": "p09",
+  "title": "Die WG: Aua!",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p09_d1",
+      "headline": "Aua! — Luca hat Rückenschmerzen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Luca cannot get up from the sofa in the shared flat. Max comes in first, then Anna and Bea. Read the scene for two things: what each friend fetches, and what Luca is told to do.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The friends use the du-imperative with each other, and it sounds friendly because of one small word: {{de:bitte}}. Compare {{de:Hol ein Kissen!}} with {{de:Hol mir bitte ein Kissen!}} — the command is the same, the tone is completely different.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Max",
+          "german": "Hallo Luca, alles klar?",
+          "english": "Hello Luca, everything all right?"
+        },
+        {
+          "speaker": "Luca",
+          "german": "Aua, mein Rücken tut so weh!",
+          "english": "Ouch, my back hurts so much!"
+        },
+        {
+          "speaker": "Max",
+          "german": "Was ist denn mit dir los?",
+          "english": "What is wrong with you?"
+        },
+        {
+          "speaker": "Luca",
+          "german": "Ich habe Rückenschmerzen. Ich kann nicht aufstehen.",
+          "english": "I have back pain. I cannot get up."
+        },
+        {
+          "speaker": "Max",
+          "german": "Kann ich dir helfen?",
+          "english": "Can I help you?"
+        },
+        {
+          "speaker": "Luca",
+          "german": "Ja, gerne. Hol mir bitte ein Kissen!",
+          "english": "Yes, please. Fetch me a cushion!"
+        },
+        {
+          "speaker": "Max",
+          "german": "Hier, bitte. Möchtest du auch eine Decke?",
+          "english": "Here you are. Would you like a blanket too?"
+        },
+        {
+          "speaker": "Luca",
+          "german": "Ja. Und mach bitte das Fenster zu, mir ist kalt.",
+          "english": "Yes. And please close the window, I am cold."
+        },
+        {
+          "speaker": "Anna",
+          "german": "Ich bringe dir eine Zeitschrift.",
+          "english": "I will bring you a magazine."
+        },
+        {
+          "speaker": "Luca",
+          "german": "Danke. Und hol mir bitte ein Glas Wasser.",
+          "english": "Thanks. And please fetch me a glass of water."
+        },
+        {
+          "speaker": "Bea",
+          "german": "Du musst zum Arzt gehen, Luca.",
+          "english": "You have to go to the doctor, Luca."
+        },
+        {
+          "speaker": "Luca",
+          "german": "Nein, ich bleibe auf dem Sofa.",
+          "english": "No, I am staying on the sofa."
+        },
+        {
+          "speaker": "Max",
+          "german": "Du bist nicht krank, du bist faul!",
+          "english": "You are not ill, you are lazy!"
+        },
+        {
+          "speaker": "Luca",
+          "german": "Sehr lustig. Aber ich verstehe den Spaß.",
+          "english": "Very funny. But I get the joke."
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p09_ex1",
+      "title": "Bitten und Aufforderungen in der WG",
+      "items": [
+        {
+          "german": "Hol mir bitte ein Kissen!",
+          "english": "Please fetch me a cushion."
+        },
+        {
+          "german": "Bring mir bitte eine Decke!",
+          "english": "Please bring me a blanket."
+        },
+        {
+          "german": "Mach bitte das Fenster zu!",
+          "english": "Please close the window."
+        },
+        {
+          "german": "Mach bitte das Licht an!",
+          "english": "Please turn on the light."
+        },
+        {
+          "german": "Hilf mir bitte!",
+          "english": "Please help me."
+        },
+        {
+          "german": "Sei bitte leise!",
+          "english": "Please be quiet."
+        },
+        {
+          "german": "Kann ich dir helfen?",
+          "english": "Can I help you?"
+        },
+        {
+          "german": "Du musst zum Arzt gehen.",
+          "english": "You have to go to the doctor."
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "CULTURE",
+      "id": "p09_n1",
+      "title": "Aua! — Schmerzen ausdrücken",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "German has a small set of sounds for sudden pain: {{de:Aua!}}, {{de:Autsch!}} and {{de:Au!}}. You will hear them in every practice, every kitchen and every football match. They are not rude — they are simply what people say.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Aua! · Autsch! · Au! · Das tut weh! · Mein Rücken tut weh. · Ich habe Rückenschmerzen.\n"
+        },
+        {
+          "lang": "en",
+          "text": "For the doctor, two patterns are enough. {{de:Mein Rücken tut weh}} puts the body part first and the pain at the end; {{de:Ich habe Rückenschmerzen}} turns the body part into a compound noun. And when you leave, {{de:Gute Besserung!}} is the standard wish — say it to the patient, not to the doctor.\n"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p09_v1",
+      "title": "In der WG helfen",
+      "wordIds": [
+        "w_kissen",
+        "w_decke",
+        "w_zeitschrift",
+        "w_helfen"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p09_q1",
+      "points": 3,
+      "topic": "Imperativ mit du",
+      "prompt": "Luca asks his friends for help. Fill the gap with the du-imperative.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Each verb is a command to one friend. Remember the separable prefixes: {{de:zumachen}} and {{de:anmachen}} send their prefix to the end, and {{de:helfen}} changes its vowel to {{de:i}}.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "___ mir bitte ein Kissen!",
+          "answers": [
+            "Hol",
+            "hol"
+          ],
+          "hint": "holen"
+        },
+        {
+          "sentence": "___ bitte das Fenster zu!",
+          "answers": [
+            "Mach",
+            "mach"
+          ],
+          "hint": "zumachen"
+        },
+        {
+          "sentence": "___ mir bitte eine Decke!",
+          "answers": [
+            "Bring",
+            "bring"
+          ],
+          "hint": "bringen"
+        },
+        {
+          "sentence": "___ bitte leise, ich habe Kopfschmerzen!",
+          "answers": [
+            "Sei",
+            "sei"
+          ],
+          "hint": "sein"
+        },
+        {
+          "sentence": "___ mir bitte!",
+          "answers": [
+            "Hilf",
+            "hilf"
+          ],
+          "hint": "helfen"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "p09_q2",
+      "points": 2,
+      "topic": "Bitten",
+      "prompt": "Put the request in order.",
+      "builder": {
+        "fixedPrefix": "Bitte",
+        "solutionWords": [
+          "hol",
+          "mir",
+          "ein",
+          "Glas",
+          "Wasser"
+        ],
+        "wordPool": [
+          "hol",
+          "mir",
+          "ein",
+          "Glas",
+          "Wasser",
+          "bring",
+          "dir",
+          "eine",
+          "Decke"
+        ]
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

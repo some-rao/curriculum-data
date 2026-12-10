@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "id": "p05",
+  "title": "Der Weg zum Job",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p05_l1",
+      "headline": "Vier Wege zu einer Stelle",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Four people, four jobs, four different routes. Read each short text with one question in your head: how did this person find the job? The answer is always a sentence in the Perfekt, and the verb at the end of that sentence is the one that matters.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Watch the helping verb as well. Some of these sentences use {{de:hat}}, some use {{de:ist}} — and the {{de:ist}} ones all describe a way from one place to another. That difference is the grammar on the next block.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Nilay, 26 — Erzieherin",
+          "german": "Ich habe im Internet eine Anzeige gelesen und sofort meine Bewerbung geschickt. Vier Wochen später bin ich nach Hamburg gekommen. Jetzt arbeite ich als Erzieherin in einer Kita. Die Kinder sind toll und das Team ist nett.",
+          "english": "I read an advert on the internet and sent my application straight away. Four weeks later I came to Hamburg. Now I work as a nursery teacher in a daycare centre. The children are great and the team is nice."
+        },
+        {
+          "speaker": "Tom, 31 — Koch",
+          "german": "Ich habe drei Jahre in einem Hotel in Österreich gearbeitet. Dann bin ich zurück nach Köln gefahren. Die Stelle habe ich über ein Job-Portal gefunden. Der Chef hat meine Bewerbung gelesen und mich angerufen.",
+          "english": "I worked in a hotel in Austria for three years. Then I drove back to Cologne. I found the job through a job portal. The boss read my application and called me."
+        },
+        {
+          "speaker": "Ruth, 45 — Sekretärin",
+          "german": "Früher bin ich jeden Tag zwei Stunden zur Arbeit gefahren. Das war zu viel. Dann habe ich in der Zeitung eine Anzeige gesehen. Die Firma hat eine Sekretärin gesucht. Jetzt brauche ich nur fünfzehn Minuten ins Büro.",
+          "english": "In the past I drove two hours to work every day. That was too much. Then I saw an advert in the newspaper. The company was looking for a secretary. Now I only need fifteen minutes to the office."
+        },
+        {
+          "speaker": "Erdal, 52 — Fahrer",
+          "german": "Ich war zwei Jahre arbeitslos. Ich bin jede Woche zur Agentur für Arbeit gegangen. Dann hat die Firma hier in der Straße einen Fahrer gesucht. Ich habe den Chef gefragt: »Kann ich hier arbeiten?« Er hat sofort Ja gesagt.",
+          "english": "I was unemployed for two years. I went to the employment agency every week. Then the company here on the street was looking for a driver. I asked the boss, “Can I work here?” He said yes immediately."
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p05_g1",
+      "ruleHeadline": "Perfekt mit sein — von A nach B",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Most verbs build the Perfekt with {{de:haben}}. A small group takes {{de:sein}} instead: verbs that move a person from one place to another — {{de:fahren}}, {{de:gehen}}, {{de:kommen}}, {{de:fliegen}}. If the sentence describes a way from A to B, the helping verb is {{de:sein}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "ich bin gefahren · du bist gefahren · er/sie ist gefahren · wir sind gefahren · ihr seid gefahren · sie/Sie sind gefahren\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two verbs join the group without any movement at all: {{de:bleiben}} and {{de:passieren}}. Nothing in their meaning announces it, so learn them as members: {{de:Wir sind zwei Tage geblieben.}}, {{de:Was ist passiert?}}\n"
+        },
+        {
+          "lang": "en",
+          "text": "The test is the sentence, not the verb alone. {{de:Ich bin nach Berlin gefahren.}} means I drove there. {{de:Ich habe das Auto gefahren.}} means I drove the car — {{de:fahren}} with an object takes {{de:haben}}. At A1 the first pattern is the one you will need almost every time, and the participle still stands at the end.\n"
+        }
+      ],
+      "englishBridge": "English uses have for both, I have driven and I have gone. German splits the verbs by movement.",
+      "targetSentenceGerman": "Claudia ist zwei Stunden zur Arbeit gefahren.",
+      "targetSentenceEnglish": "Claudia drove to work for two hours.",
+      "examples": [
+        {
+          "german": "Ich bin nach Berlin gefahren.",
+          "english": "I drove to Berlin."
+        },
+        {
+          "german": "Lea ist nach Spanien geflogen.",
+          "english": "Lea flew to Spain."
+        },
+        {
+          "german": "Wir sind zu Fuß gegangen.",
+          "english": "We went on foot."
+        },
+        {
+          "german": "Er ist um acht Uhr gekommen.",
+          "english": "He came at eight."
+        },
+        {
+          "german": "Sie sind zwei Wochen geblieben.",
+          "english": "They stayed for two weeks."
+        },
+        {
+          "german": "Was ist passiert?",
+          "english": "What happened?"
+        },
+        {
+          "german": "Ich bin zur Agentur gegangen.",
+          "english": "I went to the agency."
+        },
+        {
+          "german": "Tina ist nach Hause gefahren.",
+          "english": "Tina drove home."
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Ich",
+        "solutionWords": [
+          "bin",
+          "nach",
+          "Berlin",
+          "gefahren"
+        ],
+        "wordPool": [
+          "bin",
+          "nach",
+          "Berlin",
+          "gefahren",
+          "habe",
+          "geflogen",
+          "ist"
+        ]
+      }
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p05_v1",
+      "title": "Stelle, Bewerbung und der Weg dorthin",
+      "wordIds": [
+        "w_stelle",
+        "w_anzeige",
+        "w_bewerbung",
+        "w_firma",
+        "w_bleiben",
+        "w_gehen",
+        "w_kommen",
+        "w_fahren",
+        "w_fliegen"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p05_q1",
+      "points": 4,
+      "topic": "Perfekt mit haben oder sein",
+      "prompt": "Fill in the right helping verb.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Ask one question before every gap: is somebody moving from one place to another? If yes, the answer is a form of {{de:sein}}. If the verb simply describes an activity, it is a form of {{de:haben}}.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Claudia ___ zwei Stunden zur Arbeit gefahren.",
+          "answers": [
+            "ist"
+          ],
+          "hint": "fahren"
+        },
+        {
+          "sentence": "Wir ___ drei Jahre in Spanien geblieben.",
+          "answers": [
+            "sind"
+          ],
+          "hint": "bleiben"
+        },
+        {
+          "sentence": "___ du nach Berlin geflogen?",
+          "answers": [
+            "Bist"
+          ],
+          "hint": "fliegen"
+        },
+        {
+          "sentence": "Er ___ den ganzen Tag gearbeitet.",
+          "answers": [
+            "hat"
+          ],
+          "hint": "arbeiten"
+        },
+        {
+          "sentence": "Was ___ passiert?",
+          "answers": [
+            "ist"
+          ],
+          "hint": "passieren"
+        },
+        {
+          "sentence": "Sie ___ eine Pizza geholt.",
+          "answers": [
+            "hat"
+          ],
+          "hint": "holen"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "p10",
+  "title": "Kurz und klar — Redemittel und Grammatik",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "SUMMARY",
+      "variant": "RECAP",
+      "id": "p10_sum",
+      "title": "Was du kannst",
+      "bullets": [
+        "You can name the clothes you wear and say what you wear for work, sport and going out.",
+        "You can ask for a size, a colour and a price in a shop, and say that something is too long, too short, too tight or too loose.",
+        "You can point at something with welcher and dieser and give the right ending.",
+        "You can say that something pleases, fits or suits somebody, using the dative pronouns.",
+        "You can pay a compliment and react to one without writing a speech.",
+        "You can report what happened yesterday with the participle and haben or sein.",
+        "You can find your way around a department store and ask which floor something is on."
+      ],
+      "paragraphs": [
+        {
+          "lang": "de",
+          "text": "über Kleidung sprechen — Was ziehe ich an? · Das Hemd ist zu weit. · Die Hose ist zu kurz. · Diese Jacke gefällt mir. · Der Mantel steht dir gut.\n"
+        },
+        {
+          "lang": "de",
+          "text": "im Geschäft — Kann ich Ihnen helfen? · Ich suche einen Pullover. · Welche Größe brauchen Sie? · Kann ich ihn anprobieren? · Er passt mir nicht. · Wie viel kostet er? · Ich nehme ihn.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The whole chapter rests on one question and one answer: which one, and this one. {{de:Welcher}} and {{de:dieser}} wear the ending of the article, so the shape of the noun decides the shape of the word in front of it.\n"
+        },
+        {
+          "lang": "de",
+          "text": "welcher · dieses · diese · welchen · diesen · Welche Größe? · Welchen Hut nimmst du?\n"
+        },
+        {
+          "lang": "de",
+          "text": "Dativ: Das gefällt mir. · Das passt dir. · Das steht ihm gut. · Kann ich Ihnen helfen? · Die Schuhe gefallen ihr nicht.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Partizip II: gekauft · bezahlt · bestellt · empfohlen · erzählt · eingekauft · anprobiert · umgetauscht · angekommen · ausgesehen\n"
+        },
+        {
+          "lang": "en",
+          "text": "If you remember only one thing from the grammar, remember the split: separable verbs take {{de:ge-}} inside the prefix ({{de:eingekauft}}), inseparable verbs take no {{de:ge-}} at all ({{de:bezahlt}}). Say the pair out loud once and the rule will stay with you longer than the page will.\n"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p10_g1",
+      "ruleHeadline": "Vier Werkzeuge — eine Übersicht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Everything in this lesson fits into four boxes: the pointing words {{de:welcher}} and {{de:dieser}}, the dative pronouns, the verbs that want a dative person, and the participle for the past. The table below puts one example from each box next to the others.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Welcher Mantel? — Dieser hier. · Welches Kleid? — Dieses hier. · Welche Schuhe? — Diese hier. · Welchen Hut nimmst du? — Diesen hier.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Use the first column to choose and the second to answer. In the accusative only the masculine form changes, which is why {{de:welchen Hut}} and {{de:diesen Hut}} look different from the nominative while the other three genders do not move at all.\n"
+        }
+      ],
+      "targetSentenceGerman": "Welchen Mantel nimmst du? — Diesen hier, er gefällt mir.",
+      "targetSentenceEnglish": "Which coat are you taking? — This one here, I like it.",
+      "examples": [
+        {
+          "german": "Welcher Mantel?",
+          "english": "Which coat?"
+        },
+        {
+          "german": "Dieses Kleid ist zu teuer.",
+          "english": "This dress is too expensive."
+        },
+        {
+          "german": "Diese Schuhe passen mir.",
+          "english": "These shoes fit me."
+        },
+        {
+          "german": "Welchen Hut nimmst du?",
+          "english": "Which hat are you taking?"
+        },
+        {
+          "german": "Der Pullover gefällt mir.",
+          "english": "I like the sweater."
+        },
+        {
+          "german": "Die Hose passt mir nicht.",
+          "english": "The trousers do not fit me."
+        },
+        {
+          "german": "Das Kleid steht dir gut.",
+          "english": "The dress suits you."
+        },
+        {
+          "german": "Kann ich Ihnen helfen?",
+          "english": "Can I help you?"
+        },
+        {
+          "german": "Ich habe die Jacke gekauft.",
+          "english": "I bought the jacket."
+        },
+        {
+          "german": "Der Mantel ist gestern angekommen.",
+          "english": "The coat arrived yesterday."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

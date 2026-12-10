@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_07",
+  "title": "Kapitel 7 — Arbeitsalltag",
+  "timeLimitMin": 12,
+  "passPercent": 70,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "q0_intro",
+      "headline": "Adnans Arbeitstag",
+      "bodyGerman": "Adnan arbeitet bei einer kleinen Firma in Köln. Am Morgen bringt er sein Kind in den Kindergarten, dann fährt er ins Büro. Um halb acht ist er da und trinkt mit den Kollegen einen Kaffee. Am Vormittag hat er eine Besprechung mit der Chefin. Am Nachmittag geht er zur Bank und danach zum Kunden. Am Abend schreibt er noch einen Brief an das Sprachcafé.\n",
+      "bodyEnglish": "Read the short text about Adnan's day, then answer the questions. Every question saves a concept you can revisit later.\n"
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q1",
+      "points": 2,
+      "topic": "und, oder, aber",
+      "passage": "Die Firma ist klein. Sie hat viele Kunden.",
+      "prompt": "Which sentence joins the two statements correctly?",
+      "options": [
+        "Die Firma ist klein, aber sie hat viele Kunden.",
+        "Die Firma ist klein, und sie hat viele Kunden.",
+        "Die Firma ist klein, oder sie hat viele Kunden."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The two statements pull in different directions — small on one side, many customers on the other. That contrast is what aber marks; und would simply add, and oder would offer a choice that is not there.\n",
+      "concept": {
+        "title": "Sätze verbinden: und, oder, aber",
+        "rule": "und adds information, oder offers an alternative, aber contrasts two statements. The connector opens the second clause and the verb follows it in second position.\n",
+        "exampleGerman": "Die Firma ist klein, aber sie hat viele Kunden.",
+        "exampleEnglish": "The company is small, but it has many customers."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q2",
+      "points": 4,
+      "topic": "Dativ nach mit",
+      "prompt": "Fill the gap with the dative article.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Every gap follows {{de:mit}}, so every noun needs the dative. Check the gender of the noun before you choose the form.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Ich fahre mit ___ Bus.",
+          "answers": [
+            "dem"
+          ],
+          "hint": "der Bus"
+        },
+        {
+          "sentence": "Sie spricht mit ___ Chefin.",
+          "answers": [
+            "der"
+          ],
+          "hint": "die Chefin"
+        },
+        {
+          "sentence": "Wir feiern mit ___ Kollegen.",
+          "answers": [
+            "den"
+          ],
+          "hint": "die Kollegen"
+        },
+        {
+          "sentence": "Er kommt mit ___ Freundin.",
+          "answers": [
+            "einer"
+          ],
+          "hint": "eine Freundin"
+        },
+        {
+          "sentence": "Ich gehe mit ___ Freund ins Kino.",
+          "answers": [
+            "einem"
+          ],
+          "hint": "ein Freund"
+        }
+      ],
+      "explanationEnglish": "Every noun after mit takes the dative: dem for masculine and neuter, der for feminine, and den with an -n on the noun in the plural.\n",
+      "concept": {
+        "title": "Dativ nach mit",
+        "rule": "mit always takes the dative. Masculine and neuter nouns take dem, feminine nouns take der, and plural nouns take den plus -n.\n",
+        "exampleGerman": "Ich fahre mit dem Bus und spreche mit der Kollegin.",
+        "exampleEnglish": "I go by bus and speak to the colleague."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q3",
+      "points": 2,
+      "topic": "Ortsangaben",
+      "passage": "Sie möchten Geld abheben und fragen nach dem Weg.",
+      "prompt": "Which answer fits the question Wohin gehst du?",
+      "options": [
+        "Zur Bank.",
+        "Bei der Bank.",
+        "Aus der Bank."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "Wohin asks for the destination, and the destination takes zu. Bei answers Wo, and aus answers Woher — both are correct German, but neither answers the question that was asked.\n",
+      "concept": {
+        "title": "Wohin? — zu + Dativ",
+        "rule": "Wohin asks for a destination and takes zu + dative. The contraction zur stands for zu + der, zum for zu + dem.\n",
+        "exampleGerman": "Ich gehe zur Bank.",
+        "exampleEnglish": "I am going to the bank."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "q4",
+      "points": 3,
+      "topic": "Eine Reihenfolge beschreiben",
+      "prompt": "Put the sentence in order.",
+      "builder": {
+        "fixedPrefix": "Zuerst",
+        "solutionWords": [
+          "muss",
+          "Anna",
+          "zur",
+          "Post",
+          "gehen"
+        ],
+        "wordPool": [
+          "muss",
+          "Anna",
+          "zur",
+          "Post",
+          "gehen",
+          "Bank",
+          "dann",
+          "zum"
+        ]
+      },
+      "explanationEnglish": "Zuerst takes position one, so the modal verb muss follows immediately, then the subject and the infinitive at the end. The destination keeps its contraction: zur Post.\n",
+      "concept": {
+        "title": "Eine Reihenfolge beschreiben",
+        "rule": "Zuerst and dann open the sentence and the verb follows in second position. Put the destination at the end with zu + dative.\n",
+        "exampleGerman": "Zuerst muss Anna zur Bank gehen, dann zur Post.",
+        "exampleEnglish": "First Anna has to go to the bank, then to the post office."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "q5",
+      "points": 3,
+      "topic": "Briefstandards",
+      "prompt": "Match each part of a letter with its job.",
+      "pairs": [
+        {
+          "german": "Sehr geehrte Frau Arends,",
+          "english": "formal salutation"
+        },
+        {
+          "german": "Mit freundlichen Grüßen",
+          "english": "formal closing"
+        },
+        {
+          "german": "Betreff",
+          "english": "subject line"
+        },
+        {
+          "german": "Unterschrift",
+          "english": "signature"
+        },
+        {
+          "german": "Viele Grüße",
+          "english": "informal closing"
+        }
+      ],
+      "explanationEnglish": "The salutation and the closing are fixed formulas, while Betreff and Unterschrift name the two parts that carry the subject and the name. A formal letter uses the Sehr geehrte … / Mit freundlichen Grüßen pair.\n",
+      "concept": {
+        "title": "Die Teile eines Briefes",
+        "rule": "Die Anrede opens the letter, der Betreff names the subject, der Gruß closes it and die Unterschrift signs it. Formal letters use Sehr geehrte … and Mit freundlichen Grüßen.\n",
+        "exampleGerman": "Sehr geehrte Frau Arends, vielen Dank für Ihren Brief.",
+        "exampleEnglish": "Dear Ms Arends, thank you very much for your letter."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q6",
+      "points": 3,
+      "topic": "Am Computer",
+      "prompt": "Complete the steps with the right verb form.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The sentences follow one process from switching on to printing. Two verbs are separable, so their second half waits at the end.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Zuerst ___ Tom den Computer ___.",
+          "answers": [
+            "fährt",
+            "hoch"
+          ],
+          "hint": "hochfahren"
+        },
+        {
+          "sentence": "Dann ___ er das Passwort ___.",
+          "answers": [
+            "gibt",
+            "ein"
+          ],
+          "hint": "eingeben"
+        },
+        {
+          "sentence": "Zum Schluss ___ er den Text.",
+          "answers": [
+            "druckt"
+          ],
+          "hint": "drucken"
+        }
+      ],
+      "explanationEnglish": "The steps follow one order: start the computer, enter the password, open and save the file, then print. Separable verbs like hochfahren and eingeben send their second half to the end of the clause.\n",
+      "concept": {
+        "title": "Am Computer: zuerst und dann",
+        "rule": "Describe a process with zuerst, dann and zum Schluss. The verb stays in second position, and separable verbs put their prefix at the end.\n",
+        "exampleGerman": "Zuerst fährt Tom den Computer hoch, dann druckt er den Text.",
+        "exampleEnglish": "First Tom starts up the computer, then he prints the text."
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 2,
+  "id": "p10",
+  "title": "Redemittel und Grammatik",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "SUMMARY",
+      "variant": "RECAP",
+      "id": "p10_sum",
+      "title": "Was du kannst",
+      "bullets": [
+        "You can name the rooms, the furniture and the colours of a flat.",
+        "You can read a flat advert and pick out its size, rent, rooms and location.",
+        "You can describe a flat with sein plus an adjective, and say what is too small or too expensive.",
+        "You can say where something goes with in plus the accusative, and where it stands with in plus the dative.",
+        "You can use an, auf, hinter, in, neben, über, unter, vor and zwischen with the dative.",
+        "You can say what you like and dislike about a room, and give a reason.",
+        "You can write a short text about your own flat with one advantage and one disadvantage."
+      ],
+      "paragraphs": [
+        {
+          "lang": "de",
+          "text": "Die Wohnung ist hell und ruhig. · Das Bad ist zu klein. · Die Miete ist 650 Euro. · Die Lage ist gut.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wohin stellst du den Stuhl? — Ins Wohnzimmer. · Wo steht der Schrank? — Im Flur. · Wo sind die Bücher? — In den Regalen.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Das Bild hängt an der Wand. · Der Teppich liegt unter dem Tisch. · Die Lampe steht neben dem Bett.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Das Wohnzimmer ist ja super! · Ich finde die Küche zu dunkel. · Rot gefällt mir sehr. · Die Wohnung ist echt gemütlich.\n"
+        },
+        {
+          "lang": "en",
+          "text": "These four groups are the lesson in miniature: describe, place, locate, judge. If you can say one sentence from each group about your own home, you have finished the chapter.\n"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p10_g1",
+      "ruleHeadline": "Wechselpräpositionen — Wohin? und Wo?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The nine prepositions {{de:an}}, {{de:auf}}, {{de:hinter}}, {{de:in}}, {{de:neben}}, {{de:über}}, {{de:unter}}, {{de:vor}} and {{de:zwischen}} can take either case. The question decides: {{de:Wohin?}} means movement and takes the accusative, {{de:Wo?}} means position and takes the dative.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wohin? der Flur — in den Flur · das Bad — ins Bad · die Küche — in die Küche · die Regale — in die Regale\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wo? der Flur — im Flur · das Bad — im Bad · die Küche — in der Küche · die Regale — in den Regalen\n"
+        },
+        {
+          "lang": "en",
+          "text": "Read the two lines as a pair and the change is visible: masculine goes {{de:den}} to {{de:dem}}, neuter stays {{de:das}} but becomes {{de:dem}}, feminine goes {{de:die}} to {{de:der}}, and the plural goes {{de:die}} to {{de:den}} with an {{de:-n}} on the noun.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The contractions do half the work in speech: {{de:in dem}} becomes {{de:im}}, {{de:in das}} becomes {{de:ins}}. Say them without thinking and the case still has to be right underneath.\n"
+        }
+      ],
+      "targetSentenceGerman": "Wohin kommt das Regal? — Ins Arbeitszimmer. Wo steht es dann? — Im Arbeitszimmer.",
+      "targetSentenceEnglish": "Where is the shelf going? — Into the study. Where will it be then? — In the study.",
+      "examples": [
+        {
+          "german": "in den Flur",
+          "english": "into the hallway (Wohin?)"
+        },
+        {
+          "german": "im Flur",
+          "english": "in the hallway (Wo?)"
+        },
+        {
+          "german": "ins Bad",
+          "english": "into the bathroom (Wohin?)"
+        },
+        {
+          "german": "im Bad",
+          "english": "in the bathroom (Wo?)"
+        },
+        {
+          "german": "in die Küche",
+          "english": "into the kitchen (Wohin?)"
+        },
+        {
+          "german": "in der Küche",
+          "english": "in the kitchen (Wo?)"
+        },
+        {
+          "german": "in die Regale",
+          "english": "onto the shelves (Wohin?)"
+        },
+        {
+          "german": "in den Regalen",
+          "english": "on the shelves (Wo?)"
+        }
+      ]
+    }
+  ]
+}

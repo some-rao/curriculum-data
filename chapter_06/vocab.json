@@ -1,0 +1,1308 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_06",
+  "words": [
+    {
+      "id": "w_freizeit",
+      "word": "Freizeit",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Freizeiten",
+      "ipa": "/ˈfʁaɪ̯t͡saɪ̯t/",
+      "meaningsEnglish": [
+        "free time",
+        "leisure"
+      ],
+      "domainTags": [
+        "Leisure"
+      ],
+      "definitionGerman": "Die Zeit, in der man nicht arbeitet.",
+      "exampleGerman": "In meiner Freizeit spiele ich gern Fußball.",
+      "exampleEnglish": "In my free time I like playing football.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_hobby",
+      "word": "Hobby",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Hobbys",
+      "ipa": "/ˈhɔbi/",
+      "meaningsEnglish": [
+        "hobby"
+      ],
+      "domainTags": [
+        "Leisure"
+      ],
+      "definitionGerman": "Etwas, das man in der Freizeit gern macht.",
+      "exampleGerman": "Mein Hobby ist Musik.",
+      "exampleEnglish": "My hobby is music.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_sport",
+      "word": "Sport",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Sportarten",
+      "ipa": "/ʃpɔʁt/",
+      "meaningsEnglish": [
+        "sport"
+      ],
+      "domainTags": [
+        "Leisure"
+      ],
+      "definitionGerman": "Bewegung mit dem Körper, zum Beispiel Fußball oder Schwimmen.",
+      "exampleGerman": "Ich mache gern Sport.",
+      "exampleEnglish": "I like doing sport.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_fussball",
+      "word": "Fußball",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Fußbälle",
+      "ipa": "/ˈfuːsbal/",
+      "meaningsEnglish": [
+        "football",
+        "soccer"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Sport"
+      ],
+      "definitionGerman": "Ein Spiel mit zwei Mannschaften und einem Ball.",
+      "exampleGerman": "Wir spielen am Samstag Fußball.",
+      "exampleEnglish": "We play football on Saturday.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_fahrrad",
+      "word": "Fahrrad",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Fahrräder",
+      "ipa": "/ˈfaːɐ̯ʁaːt/",
+      "meaningsEnglish": [
+        "bicycle",
+        "bike"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Transport"
+      ],
+      "definitionGerman": "Ein Fahrzeug mit zwei Rädern. Man fährt damit.",
+      "exampleGerman": "Wir machen eine Tour mit dem Fahrrad.",
+      "exampleEnglish": "We go on a tour by bike.",
+      "sectionIds": [
+        "p01",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_wandern",
+      "word": "wandern",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈvandɐn/",
+      "meaningsEnglish": [
+        "to hike",
+        "to ramble"
+      ],
+      "domainTags": [
+        "Leisure"
+      ],
+      "definitionGerman": "In der Natur zu Fuß gehen.",
+      "exampleGerman": "Am Sonntag wandern wir im Wald.",
+      "exampleEnglish": "On Sunday we hike in the forest.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_klettern",
+      "word": "klettern",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈklɛtɐn/",
+      "meaningsEnglish": [
+        "to climb"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Sport"
+      ],
+      "definitionGerman": "Nach oben gehen, zum Beispiel an einer Wand.",
+      "exampleGerman": "Mein Bruder klettert gern.",
+      "exampleEnglish": "My brother likes climbing.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_grillen",
+      "word": "grillen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈɡʁɪlən/",
+      "meaningsEnglish": [
+        "to have a barbecue",
+        "to grill"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Food"
+      ],
+      "definitionGerman": "Essen im Garten oder im Park heiß machen.",
+      "exampleGerman": "Im Sommer grillen wir oft im Park.",
+      "exampleEnglish": "In summer we often have a barbecue in the park.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_feiern",
+      "word": "feiern",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈfaɪ̯ɐn/",
+      "meaningsEnglish": [
+        "to celebrate",
+        "to party"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Celebrations"
+      ],
+      "definitionGerman": "Mit Freunden ein Fest machen.",
+      "exampleGerman": "Wir feiern am Samstag Geburtstag.",
+      "exampleEnglish": "We are celebrating a birthday on Saturday.",
+      "sectionIds": [
+        "p01",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_film",
+      "word": "Film",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Filme",
+      "ipa": "/fɪlm/",
+      "meaningsEnglish": [
+        "film",
+        "movie"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Media"
+      ],
+      "definitionGerman": "Bilder mit Ton, die eine Geschichte erzählen.",
+      "exampleGerman": "Wir sehen am Abend einen Film.",
+      "exampleEnglish": "In the evening we watch a film.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_musik",
+      "word": "Musik",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Musiken",
+      "ipa": "/muˈziːk/",
+      "meaningsEnglish": [
+        "music"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Media"
+      ],
+      "definitionGerman": "Töne, zum Beispiel von einer Band oder einem Orchester.",
+      "exampleGerman": "Ich höre gern Musik.",
+      "exampleEnglish": "I like listening to music.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_spielen",
+      "word": "spielen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈʃpiːlən/",
+      "meaningsEnglish": [
+        "to play"
+      ],
+      "domainTags": [
+        "Leisure"
+      ],
+      "definitionGerman": "Etwas mit Freude und nach Regeln machen.",
+      "exampleGerman": "Die Kinder spielen im Garten.",
+      "exampleEnglish": "The children are playing in the garden.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_singen",
+      "word": "singen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈzɪŋən/",
+      "meaningsEnglish": [
+        "to sing"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Music"
+      ],
+      "definitionGerman": "Musik mit der Stimme machen.",
+      "exampleGerman": "Im Chor singen wir jeden Dienstag.",
+      "exampleEnglish": "We sing in the choir every Tuesday.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_gern",
+      "word": "gern",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/ɡɛʁn/",
+      "meaningsEnglish": [
+        "gladly",
+        "like doing something"
+      ],
+      "domainTags": [
+        "Leisure"
+      ],
+      "definitionGerman": "Man mag etwas.",
+      "exampleGerman": "Ich koche gern.",
+      "exampleEnglish": "I like cooking.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_ausflug",
+      "word": "Ausflug",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Ausflüge",
+      "ipa": "/ˈaʊ̯sfluːk/",
+      "meaningsEnglish": [
+        "excursion",
+        "trip"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Travel"
+      ],
+      "definitionGerman": "Eine kurze Reise für einen Tag.",
+      "exampleGerman": "Wir machen einen Ausflug an den See.",
+      "exampleEnglish": "We are going on a trip to the lake.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_picknick",
+      "word": "Picknick",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Picknicks",
+      "ipa": "/ˈpɪknɪk/",
+      "meaningsEnglish": [
+        "picnic"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Food"
+      ],
+      "definitionGerman": "Essen draußen, oft im Park.",
+      "exampleGerman": "Am Samstag machen wir ein Picknick.",
+      "exampleEnglish": "On Saturday we are having a picnic.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_geburtstag",
+      "word": "Geburtstag",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Geburtstage",
+      "ipa": "/ɡəˈbuːɐ̯tstaːk/",
+      "meaningsEnglish": [
+        "birthday"
+      ],
+      "domainTags": [
+        "Celebrations"
+      ],
+      "definitionGerman": "Der Tag, an dem man geboren ist.",
+      "exampleGerman": "Mein Geburtstag ist am dritten März.",
+      "exampleEnglish": "My birthday is on 3 March.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_datum",
+      "word": "Datum",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Daten",
+      "ipa": "/ˈdaːtʊm/",
+      "meaningsEnglish": [
+        "date"
+      ],
+      "domainTags": [
+        "Time"
+      ],
+      "definitionGerman": "Tag, Monat und Jahr zusammen.",
+      "exampleGerman": "Das Datum ist der 18. Juli.",
+      "exampleEnglish": "The date is 18 July.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_monat",
+      "word": "Monat",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Monate",
+      "ipa": "/ˈmoːnat/",
+      "meaningsEnglish": [
+        "month"
+      ],
+      "domainTags": [
+        "Time"
+      ],
+      "definitionGerman": "Ein Teil des Jahres, zum Beispiel Januar oder Mai.",
+      "exampleGerman": "Im Monat Mai haben wir zwei Geburtstage.",
+      "exampleEnglish": "In May we have two birthdays.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_geburtstagsparty",
+      "word": "Geburtstagsparty",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Geburtstagspartys",
+      "ipa": "/ɡəˈbuːɐ̯tstaːkspaʁti/",
+      "meaningsEnglish": [
+        "birthday party"
+      ],
+      "domainTags": [
+        "Celebrations"
+      ],
+      "definitionGerman": "Ein Fest für eine Person, die Geburtstag hat.",
+      "exampleGerman": "Die Geburtstagsparty fängt um acht Uhr an.",
+      "exampleEnglish": "The birthday party starts at eight o'clock.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_geschenk",
+      "word": "Geschenk",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Geschenke",
+      "ipa": "/ɡəˈʃɛŋk/",
+      "meaningsEnglish": [
+        "gift",
+        "present"
+      ],
+      "domainTags": [
+        "Celebrations"
+      ],
+      "definitionGerman": "Etwas, das man einer Person gibt, weil man sie mag.",
+      "exampleGerman": "Das Geschenk ist ein Tag mit Freunden.",
+      "exampleEnglish": "The gift is a day with friends.",
+      "sectionIds": [
+        "p03",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_einladung",
+      "word": "Einladung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Einladungen",
+      "ipa": "/ˈaɪ̯nlaːdʊŋ/",
+      "meaningsEnglish": [
+        "invitation"
+      ],
+      "domainTags": [
+        "Celebrations",
+        "Communication"
+      ],
+      "definitionGerman": "Eine Nachricht, die zu einem Fest oder Treffen ruft.",
+      "exampleGerman": "Ich lese die Einladung von Marc und Anne.",
+      "exampleEnglish": "I am reading the invitation from Marc and Anne.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_schenken",
+      "word": "schenken",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈʃɛŋkən/",
+      "meaningsEnglish": [
+        "to give as a gift"
+      ],
+      "domainTags": [
+        "Celebrations"
+      ],
+      "definitionGerman": "Jemandem etwas geben, ohne Geld zu nehmen.",
+      "exampleGerman": "Was schenkst du Sofia?",
+      "exampleEnglish": "What are you giving Sofia?",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_einladen",
+      "word": "einladen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈaɪ̯nlaːdən/",
+      "meaningsEnglish": [
+        "to invite"
+      ],
+      "domainTags": [
+        "Celebrations",
+        "Communication"
+      ],
+      "definitionGerman": "Jemandem sagen, dass er zu einem Fest kommen soll.",
+      "exampleGerman": "Wir laden alle Freunde ein.",
+      "exampleEnglish": "We are inviting all our friends.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_abholen",
+      "word": "abholen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈaphoːlən/",
+      "meaningsEnglish": [
+        "to pick up",
+        "to collect"
+      ],
+      "domainTags": [
+        "Daily Life",
+        "Transport"
+      ],
+      "definitionGerman": "Zu einem Ort gehen und eine Person mitnehmen.",
+      "exampleGerman": "Ich hole dich um zehn Uhr ab.",
+      "exampleEnglish": "I will pick you up at ten o'clock.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_anfangen",
+      "word": "anfangen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈanfaŋən/",
+      "meaningsEnglish": [
+        "to begin",
+        "to start"
+      ],
+      "domainTags": [
+        "Time",
+        "Daily Life"
+      ],
+      "definitionGerman": "Mit etwas beginnen.",
+      "exampleGerman": "Das Fest fängt um sieben Uhr an.",
+      "exampleEnglish": "The party starts at seven o'clock.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_mitbringen",
+      "word": "mitbringen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈmɪtbʁɪŋən/",
+      "meaningsEnglish": [
+        "to bring along"
+      ],
+      "domainTags": [
+        "Daily Life",
+        "Celebrations"
+      ],
+      "definitionGerman": "Etwas zu einem Ort nehmen und dort geben.",
+      "exampleGerman": "Bringst du bitte den Kuchen mit?",
+      "exampleEnglish": "Will you bring the cake along, please?",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_mitkommen",
+      "word": "mitkommen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈmɪtkɔmən/",
+      "meaningsEnglish": [
+        "to come along"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Daily Life"
+      ],
+      "definitionGerman": "Mit anderen zusammen zu einem Ort gehen.",
+      "exampleGerman": "Kommst du am Samstag mit?",
+      "exampleEnglish": "Are you coming along on Saturday?",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_anrufen",
+      "word": "anrufen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈanʁuːfən/",
+      "meaningsEnglish": [
+        "to call",
+        "to phone"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Mit dem Telefon mit jemandem sprechen.",
+      "exampleGerman": "Ich rufe dich am Abend an.",
+      "exampleEnglish": "I will call you in the evening.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_bahnhof",
+      "word": "Bahnhof",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Bahnhöfe",
+      "ipa": "/ˈbaːnhoːf/",
+      "meaningsEnglish": [
+        "train station"
+      ],
+      "domainTags": [
+        "Places",
+        "Transport"
+      ],
+      "definitionGerman": "Der Ort, an dem die Züge halten.",
+      "exampleGerman": "Wir treffen uns am Bahnhof.",
+      "exampleEnglish": "We are meeting at the train station.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_treffpunkt",
+      "word": "Treffpunkt",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Treffpunkte",
+      "ipa": "/ˈtʁɛfpʊŋkt/",
+      "meaningsEnglish": [
+        "meeting point"
+      ],
+      "domainTags": [
+        "Places",
+        "Daily Life"
+      ],
+      "definitionGerman": "Der Ort, an dem man sich trifft.",
+      "exampleGerman": "Treffpunkt ist um zehn Uhr am Bahnhof.",
+      "exampleEnglish": "The meeting point is at ten o'clock at the station.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_regen",
+      "word": "Regen",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Regen",
+      "ipa": "/ˈʁeːɡən/",
+      "meaningsEnglish": [
+        "rain"
+      ],
+      "domainTags": [
+        "Weather"
+      ],
+      "definitionGerman": "Wasser, das vom Himmel kommt.",
+      "exampleGerman": "Bei Regen gehen wir ins Kino.",
+      "exampleEnglish": "If it rains, we go to the cinema.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_nachricht",
+      "word": "Nachricht",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Nachrichten",
+      "ipa": "/ˈnaːxʁɪçt/",
+      "meaningsEnglish": [
+        "message",
+        "news"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Informationen, die man einer Person schickt.",
+      "exampleGerman": "Ich schicke dir eine Nachricht.",
+      "exampleEnglish": "I will send you a message.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_restaurant",
+      "word": "Restaurant",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Restaurants",
+      "ipa": "/ʁɛstoˈʁãː/",
+      "meaningsEnglish": [
+        "restaurant"
+      ],
+      "domainTags": [
+        "Food",
+        "Places"
+      ],
+      "definitionGerman": "Ein Ort, an dem man essen und trinken kann.",
+      "exampleGerman": "Wir essen heute im Restaurant.",
+      "exampleEnglish": "We are eating in the restaurant today.",
+      "sectionIds": [
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_speisekarte",
+      "word": "Speisekarte",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Speisekarten",
+      "ipa": "/ˈʃpaɪ̯zəkaʁtə/",
+      "meaningsEnglish": [
+        "menu"
+      ],
+      "domainTags": [
+        "Food",
+        "Restaurant"
+      ],
+      "definitionGerman": "Eine Liste mit dem Essen und den Preisen im Restaurant.",
+      "exampleGerman": "Die Speisekarte liegt auf dem Tisch.",
+      "exampleEnglish": "The menu is on the table.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_bestellen",
+      "word": "bestellen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/bəˈʃtɛlən/",
+      "meaningsEnglish": [
+        "to order"
+      ],
+      "domainTags": [
+        "Food",
+        "Restaurant"
+      ],
+      "definitionGerman": "Im Restaurant sagen, was man essen oder trinken möchte.",
+      "exampleGerman": "Ich bestelle eine Suppe.",
+      "exampleEnglish": "I am ordering a soup.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_kellner",
+      "word": "Kellner",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Kellner",
+      "ipa": "/ˈkɛlnɐ/",
+      "meaningsEnglish": [
+        "waiter"
+      ],
+      "domainTags": [
+        "Restaurant",
+        "Work"
+      ],
+      "definitionGerman": "Die Person, die im Restaurant das Essen bringt.",
+      "exampleGerman": "Der Kellner bringt die Getränke.",
+      "exampleEnglish": "The waiter brings the drinks.",
+      "sectionIds": [
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_salat",
+      "word": "Salat",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Salate",
+      "ipa": "/zaˈlaːt/",
+      "meaningsEnglish": [
+        "salad"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Grüne Blätter und Gemüse, oft mit Öl.",
+      "exampleGerman": "Ich nehme einen Salat mit Käse.",
+      "exampleEnglish": "I will have a salad with cheese.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_suppe",
+      "word": "Suppe",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Suppen",
+      "ipa": "/ˈzʊpə/",
+      "meaningsEnglish": [
+        "soup"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Warmes Essen mit viel Wasser, das man mit dem Löffel isst.",
+      "exampleGerman": "Die Tomatensuppe kostet 3,90 Euro.",
+      "exampleEnglish": "The tomato soup costs 3.90 euros.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_pizza",
+      "word": "Pizza",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Pizzas",
+      "ipa": "/ˈpɪtsa/",
+      "meaningsEnglish": [
+        "pizza"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Ein flacher Teig mit Käse und Gemüse aus dem Ofen.",
+      "exampleGerman": "Für mich bitte eine Pizza mit Gemüse.",
+      "exampleEnglish": "A pizza with vegetables for me, please.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_apfelsaftschorle",
+      "word": "Apfelsaftschorle",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Apfelsaftschorlen",
+      "ipa": "/ˈapfl̩zaftʃɔʁlə/",
+      "meaningsEnglish": [
+        "apple juice spritzer"
+      ],
+      "domainTags": [
+        "Food",
+        "Drinks"
+      ],
+      "definitionGerman": "Apfelsaft mit Wasser.",
+      "exampleGerman": "Ich möchte eine Apfelsaftschorle.",
+      "exampleEnglish": "I would like an apple juice spritzer.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_wasser",
+      "word": "Wasser",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Wasser",
+      "ipa": "/ˈvasɐ/",
+      "meaningsEnglish": [
+        "water"
+      ],
+      "domainTags": [
+        "Drinks",
+        "Food"
+      ],
+      "definitionGerman": "Eine klare Flüssigkeit. Man trinkt sie jeden Tag.",
+      "exampleGerman": "Ein Wasser für den Hund, bitte.",
+      "exampleEnglish": "A water for the dog, please.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_zahlen",
+      "word": "zahlen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈtsaːlən/",
+      "meaningsEnglish": [
+        "to pay"
+      ],
+      "domainTags": [
+        "Restaurant",
+        "Money"
+      ],
+      "definitionGerman": "Geld für etwas geben.",
+      "exampleGerman": "Entschuldigung, können wir bitte zahlen?",
+      "exampleEnglish": "Excuse me, could we pay, please?",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_getrennt",
+      "word": "getrennt",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ɡəˈtʁɛnt/",
+      "meaningsEnglish": [
+        "separately",
+        "separate"
+      ],
+      "domainTags": [
+        "Restaurant",
+        "Money"
+      ],
+      "definitionGerman": "Nicht zusammen. Jede Person zahlt für sich.",
+      "exampleGerman": "Wir zahlen getrennt.",
+      "exampleEnglish": "We are paying separately.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_zusammen",
+      "word": "zusammen",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/tsuˈzamən/",
+      "meaningsEnglish": [
+        "together"
+      ],
+      "domainTags": [
+        "Restaurant",
+        "Daily Life"
+      ],
+      "definitionGerman": "Mit anderen, nicht allein.",
+      "exampleGerman": "Zusammen, bitte.",
+      "exampleEnglish": "Together, please.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_trinkgeld",
+      "word": "Trinkgeld",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Trinkgelder",
+      "ipa": "/ˈtʁɪŋkɡɛlt/",
+      "meaningsEnglish": [
+        "tip"
+      ],
+      "domainTags": [
+        "Restaurant",
+        "Money"
+      ],
+      "definitionGerman": "Extra Geld für den Kellner.",
+      "exampleGerman": "Stimmt so — das ist das Trinkgeld.",
+      "exampleEnglish": "Keep the change — that is the tip.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_lecker",
+      "word": "lecker",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈlɛkɐ/",
+      "meaningsEnglish": [
+        "tasty",
+        "delicious"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Es schmeckt sehr gut.",
+      "exampleGerman": "Das Essen war sehr lecker.",
+      "exampleEnglish": "The food was very tasty.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_hunger",
+      "word": "Hunger",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Hunger",
+      "ipa": "/ˈhʊŋɐ/",
+      "meaningsEnglish": [
+        "hunger"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Man möchte essen.",
+      "exampleGerman": "Ich habe Hunger.",
+      "exampleEnglish": "I am hungry.",
+      "sectionIds": [
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_durst",
+      "word": "Durst",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Durst",
+      "ipa": "/dʊʁst/",
+      "meaningsEnglish": [
+        "thirst"
+      ],
+      "domainTags": [
+        "Drinks",
+        "Food"
+      ],
+      "definitionGerman": "Man möchte trinken.",
+      "exampleGerman": "Der Hund hatte Durst.",
+      "exampleEnglish": "The dog was thirsty.",
+      "sectionIds": [
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_cafe",
+      "word": "Café",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Cafés",
+      "ipa": "/kaˈfeː/",
+      "meaningsEnglish": [
+        "café"
+      ],
+      "domainTags": [
+        "Places",
+        "Food"
+      ],
+      "definitionGerman": "Ein kleines Lokal für Kaffee und Kuchen.",
+      "exampleGerman": "Wir trinken Kaffee im Café.",
+      "exampleEnglish": "We drink coffee in the café.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_kneipe",
+      "word": "Kneipe",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Kneipen",
+      "ipa": "/ˈknaɪ̯pə/",
+      "meaningsEnglish": [
+        "pub",
+        "bar"
+      ],
+      "domainTags": [
+        "Places",
+        "Leisure"
+      ],
+      "definitionGerman": "Ein kleines Lokal, in dem man am Abend etwas trinkt.",
+      "exampleGerman": "Die Kneipe ist bis spät geöffnet.",
+      "exampleEnglish": "The pub is open until late.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_biergarten",
+      "word": "Biergarten",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Biergärten",
+      "ipa": "/ˈbiːɐ̯ɡaʁtn̩/",
+      "meaningsEnglish": [
+        "beer garden"
+      ],
+      "domainTags": [
+        "Places",
+        "Leisure"
+      ],
+      "definitionGerman": "Ein Lokal draußen mit Tischen und Bäumen.",
+      "exampleGerman": "Im Biergarten kann man Essen mitbringen.",
+      "exampleEnglish": "In the beer garden you can bring your own food.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_strandbar",
+      "word": "Strandbar",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Strandbars",
+      "ipa": "/ˈʃtʁantbaːɐ̯/",
+      "meaningsEnglish": [
+        "beach bar"
+      ],
+      "domainTags": [
+        "Places",
+        "Leisure"
+      ],
+      "definitionGerman": "Ein Lokal am Wasser, oft nur im Sommer.",
+      "exampleGerman": "Die Strandbar ist nur im Sommer geöffnet.",
+      "exampleEnglish": "The beach bar is only open in summer.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_konzert",
+      "word": "Konzert",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Konzerte",
+      "ipa": "/kɔnˈtsɛʁt/",
+      "meaningsEnglish": [
+        "concert"
+      ],
+      "domainTags": [
+        "Events",
+        "Leisure"
+      ],
+      "definitionGerman": "Eine Veranstaltung mit Musik.",
+      "exampleGerman": "Das Konzert beginnt um zwanzig Uhr.",
+      "exampleEnglish": "The concert begins at eight in the evening.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_ticket",
+      "word": "Ticket",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Tickets",
+      "ipa": "/ˈtɪkət/",
+      "meaningsEnglish": [
+        "ticket"
+      ],
+      "domainTags": [
+        "Events",
+        "Money"
+      ],
+      "definitionGerman": "Ein Papier oder eine Karte für eine Veranstaltung.",
+      "exampleGerman": "Das Ticket kostet zwölf Euro.",
+      "exampleEnglish": "The ticket costs twelve euros.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_veranstaltung",
+      "word": "Veranstaltung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Veranstaltungen",
+      "ipa": "/fɛɐ̯ˈanʃtaltʊŋ/",
+      "meaningsEnglish": [
+        "event"
+      ],
+      "domainTags": [
+        "Events"
+      ],
+      "definitionGerman": "Etwas, das für viele Menschen an einem Ort passiert.",
+      "exampleGerman": "Die Veranstaltung ist am Samstag.",
+      "exampleEnglish": "The event is on Saturday.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_lust",
+      "word": "Lust",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Lust",
+      "ipa": "/lʊst/",
+      "meaningsEnglish": [
+        "desire",
+        "inclination"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Feelings"
+      ],
+      "definitionGerman": "Man möchte etwas machen.",
+      "exampleGerman": "Hast du Lust auf ein Konzert?",
+      "exampleEnglish": "Do you feel like a concert?",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_idee",
+      "word": "Idee",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Ideen",
+      "ipa": "/iˈdeː/",
+      "meaningsEnglish": [
+        "idea"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Ein Plan oder ein Gedanke.",
+      "exampleGerman": "Gute Idee! Wann treffen wir uns?",
+      "exampleEnglish": "Good idea! When shall we meet?",
+      "sectionIds": [
+        "p08",
+        "p09"
+      ]
+    }
+  ]
+}

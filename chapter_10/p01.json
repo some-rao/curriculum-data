@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 2,
+  "id": "p01",
+  "title": "Was machen die Leute? — Berufe",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p01_n1",
+      "title": "Worum es in dieser Lektion geht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "This lesson is about work. You will name the jobs people do, say what matters to you in a job, and tell somebody how your day went. At the end you read a job advert and make a phone call about it.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The grammar has one big idea. German does not put the past into a single word the way English does with worked or went. It builds a bracket: {{de:haben}} or {{de:sein}} in position two, the participle at the end. {{de:Daniel hat sechs Stunden gelernt.}} — Daniel studied for six hours.\n"
+        },
+        {
+          "lang": "en",
+          "text": "You already know the present tense, so the first job is vocabulary: the job titles below, and the verbs that say what those people do all day. Start there. The past can wait until later in the lesson.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p01_ex1",
+      "title": "Was machen die Leute?",
+      "items": [
+        {
+          "german": "Bilder malen",
+          "english": "to paint pictures"
+        },
+        {
+          "german": "Kinder betreuen",
+          "english": "to look after children"
+        },
+        {
+          "german": "segeln",
+          "english": "to sail"
+        },
+        {
+          "german": "recherchieren",
+          "english": "to research"
+        },
+        {
+          "german": "eine Stadt zeigen",
+          "english": "to show a city"
+        },
+        {
+          "german": "Unterricht geben",
+          "english": "to teach a class"
+        },
+        {
+          "german": "Gäste bedienen",
+          "english": "to serve guests"
+        },
+        {
+          "german": "im Team arbeiten",
+          "english": "to work in a team"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p01_v1",
+      "title": "Berufe und Tätigkeiten",
+      "wordIds": [
+        "w_beruf",
+        "w_architekt",
+        "w_reisefuehrer",
+        "w_erzieher",
+        "w_informatiker",
+        "w_kuenstler",
+        "w_segellehrer",
+        "w_kellner",
+        "w_student",
+        "w_malen",
+        "w_betreuen",
+        "w_segeln"
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "EXAMPLE_BOX",
+      "id": "p01_ex2",
+      "title": "Wer macht was?",
+      "items": [
+        {
+          "german": "Der Reiseführer zeigt eine Stadt.",
+          "english": "The tour guide shows a city."
+        },
+        {
+          "german": "Die Erzieherin betreut Kinder.",
+          "english": "The nursery teacher looks after children."
+        },
+        {
+          "german": "Der Kellner bedient Gäste.",
+          "english": "The waiter serves guests."
+        },
+        {
+          "german": "Der Künstler malt Bilder.",
+          "english": "The artist paints pictures."
+        },
+        {
+          "german": "Der Segellehrer segelt mit seinen Gästen.",
+          "english": "The sailing instructor sails with his guests."
+        },
+        {
+          "german": "Der Informatiker arbeitet am Computer.",
+          "english": "The IT specialist works at the computer."
+        },
+        {
+          "german": "Der Architekt plant ein Haus.",
+          "english": "The architect plans a house."
+        },
+        {
+          "german": "Der Student lernt für eine Prüfung.",
+          "english": "The student is studying for an exam."
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "USAGE",
+      "id": "p01_n2",
+      "title": "Von Beruf und von der Berufung",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Every job title in German has two forms. The masculine form is the one in the dictionary; the feminine form adds {{de:-in}} and changes the article to {{de:die}}. An advert often writes both with a slash: {{de:Architekt/in}}, {{de:Kellner/in}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "der Architekt · die Architektin · der Student · die Studentin · der Kellner · die Kellnerin · der Koch · die Köchin\n"
+        },
+        {
+          "lang": "en",
+          "text": "When you meet somebody, the question is {{de:Was sind Sie von Beruf?}} and the answer names the job without an article: {{de:Ich bin Informatikerin.}} The same pattern answers {{de:Was machst du beruflich?}} — the job, then the place, then what you do there.\n"
+        }
+      ]
+    }
+  ]
+}

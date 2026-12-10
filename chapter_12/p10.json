@@ -1,0 +1,115 @@
+{
+  "id": "p10",
+  "title": "Redemittel und Grammatik",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "SUMMARY",
+      "variant": "RECAP",
+      "id": "p10_sum",
+      "title": "Was du kannst",
+      "bullets": [
+        "You can name holiday types and pack a bag for the beach, the city, the mountains or a campsite.",
+        "You can plan a city day and put the parts of it in order with zuerst, dann, danach, später and zum Schluss.",
+        "You can describe a route with the tram and the verbs einsteigen, umsteigen and aussteigen.",
+        "You can write a postcard with a greeting, two activities and a closing line.",
+        "You can read a travel report and ask who did what with wer, wen, wem and was.",
+        "You can put a time phrase in the dative after ab, an, in, nach, seit and vor.",
+        "You can describe the weather and say where you went and what you did there."
+      ],
+      "paragraphs": [
+        {
+          "lang": "de",
+          "text": "Urlaub und Gepäck — Ich fahre in Urlaub und packe eine Regenjacke ein. · Wir übernachten in einer Jugendherberge. · Im Zelt brauche ich einen Schlafsack.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Stadt und Weg — Man kann hier viel machen. · Zuerst besichtigen wir die Altstadt. · Sie steigen am Bahnhof in die Tram ein und am Marktplatz um.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Postkarte und Bericht — Viele Grüße aus Basel! · Gestern haben wir das Museum besucht. · Seit einer Woche sind wir wieder zu Hause.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Holiday and luggage: I am packing a rain jacket, we are staying in a youth hostel, and in a tent I need a sleeping bag. City and route: there is a lot to do here, first we visit the old town, and you get on the tram at the station and change at the market square. Postcard and report: greetings from Basel, yesterday we visited the museum, and we have been home for a week.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wetter — Die Sonne scheint. · Es ist bewölkt und windig. · Wir haben 18 Grad.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Fragen — Wer war in München? · Wen hast du gefragt? · Wem hast du geholfen? · Was hast du gemacht?\n"
+        },
+        {
+          "lang": "en",
+          "text": "The last group is the one to keep. Ask those four questions in order and you can carry a whole conversation about a trip: who was there, whom you asked, whom you helped, and what you actually did.\n"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p10_g1",
+      "ruleHeadline": "Vier Regeln, vier Sätze",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "{{de:man}} is a subject for people in general and takes the verb in the third person singular: {{de:man kann}}, {{de:man geht}}, {{de:man besichtigt}}.\n"
+        },
+        {
+          "lang": "en",
+          "text": "{{de:denn}} joins two main clauses and gives a reason. The second clause keeps normal word order — subject, verb, rest — because {{de:denn}} does not push the verb to the end.\n"
+        },
+        {
+          "lang": "en",
+          "text": "{{de:wer}}, {{de:wen}} and {{de:wem}} ask about people in the nominative, accusative and dative. {{de:was}} asks about things in the nominative and accusative.\n"
+        },
+        {
+          "lang": "en",
+          "text": "{{de:ab}}, {{de:an}}, {{de:in}}, {{de:nach}}, {{de:seit}} and {{de:vor}} take the dative. {{de:an}} and {{de:in}} contract with the article to {{de:am}} and {{de:im}}.\n"
+        }
+      ],
+      "englishBridge": "Four small rules, one per sentence type — and every one of them appears in a postcard, a report or a day out.",
+      "targetSentenceGerman": "Die Stadt ist toll, denn man kann viel machen.",
+      "targetSentenceEnglish": "The city is great because there is a lot to do.",
+      "examples": [
+        {
+          "german": "In Basel kann man sehr viel machen.",
+          "english": "In Basel you can do a lot."
+        },
+        {
+          "german": "Die Stadt ist toll, denn man kann viel machen.",
+          "english": "The city is great because there is a lot to do."
+        },
+        {
+          "german": "Wer hat dir geholfen?",
+          "english": "Who helped you?"
+        },
+        {
+          "german": "Wem hast du geholfen?",
+          "english": "Whom did you help?"
+        },
+        {
+          "german": "Was hast du am Wochenende gemacht?",
+          "english": "What did you do at the weekend?"
+        },
+        {
+          "german": "Seit einer Woche sind wir wieder zu Hause.",
+          "english": "We have been home for a week."
+        },
+        {
+          "german": "Vor der Reise kaufe ich einen Koffer.",
+          "english": "Before the trip I am buying a suitcase."
+        },
+        {
+          "german": "Am Abend gehen wir ins Restaurant.",
+          "english": "In the evening we go to the restaurant."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

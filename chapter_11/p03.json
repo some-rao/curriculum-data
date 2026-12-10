@@ -1,0 +1,190 @@
+{
+  "id": "p03",
+  "title": "Ich brauche neue Kleidung!",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p03_d1",
+      "headline": "Im Kleidergeschäft",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Andreas needs something to wear and Jana comes along to give her opinion. She likes almost nothing, he likes almost everything, and between the two of them they find a hat and a T-shirt. Listen for the two pointing words: {{de:welcher}} asks which one, {{de:dieser}} answers this one.\n"
+        },
+        {
+          "lang": "en",
+          "text": "You do not need to say the noun every time. Once the thing is in front of you, a hand and one word are enough — that is why this conversation sounds so short.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Jana",
+          "german": "Sieh mal, der Mantel ist doch toll, oder?",
+          "english": "Look, the coat is great, isn't it?"
+        },
+        {
+          "speaker": "Andreas",
+          "german": "Welcher Mantel?",
+          "english": "Which coat?"
+        },
+        {
+          "speaker": "Jana",
+          "german": "Na, dieser hier.",
+          "english": "Well, this one here."
+        },
+        {
+          "speaker": "Andreas",
+          "german": "Findest du? Ich finde diese Jacke hier viel besser.",
+          "english": "Do you think so? I think this jacket here is much better."
+        },
+        {
+          "speaker": "Jana",
+          "german": "Welche Jacke meinst du? Diese?",
+          "english": "Which jacket do you mean? This one?"
+        },
+        {
+          "speaker": "Andreas",
+          "german": "Nein, die da. Die ist nicht so teuer.",
+          "english": "No, that one there. It is not so expensive."
+        },
+        {
+          "speaker": "Jana",
+          "german": "Sie ist zu lang. Und die Farbe gefällt mir nicht.",
+          "english": "It is too long. And I do not like the colour."
+        },
+        {
+          "speaker": "Andreas",
+          "german": "Quatsch! Wie findest du diesen Hut hier?",
+          "english": "Nonsense! How do you like this hat here?"
+        },
+        {
+          "speaker": "Jana",
+          "german": "Den Hut? Der ist super!",
+          "english": "The hat? It is great!"
+        },
+        {
+          "speaker": "Andreas",
+          "german": "Und dann brauche ich noch ein T-Shirt in Schwarz.",
+          "english": "And then I still need a T-shirt in black."
+        },
+        {
+          "speaker": "Jana",
+          "german": "Du findest echt nichts schön! Aber das T-Shirt ist gut.",
+          "english": "You really do not like anything! But the T-shirt is good."
+        },
+        {
+          "speaker": "Andreas",
+          "german": "Ich nehme den Hut und das T-Shirt. Komm, wir zahlen.",
+          "english": "I will take the hat and the T-shirt. Come on, let's pay."
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p03_g1",
+      "ruleHeadline": "welcher? und dieser — der Artikel zeigt mit",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "When you point at something in a shop you need two words that English leaves unchanged: {{de:welcher}} asks which one, {{de:dieser}} says this one. Both wear the ending of the definite article, so if you know {{de:der}}, {{de:die}} and {{de:das}}, you already know the pattern.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Masculine is the only form that moves between nominative and accusative. {{de:Welcher Mantel}} becomes {{de:welchen Mantel}} as soon as the coat is the thing you take, buy or try on. Neuter and feminine stay exactly as they are, and the plural keeps {{de:welche}} in both cases.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Welcher Mantel? — Dieser hier. · Welches Kleid? — Dieses hier. · Welche Jacke? — Diese hier. · Welchen Hut nimmst du? — Diesen hier.\n"
+        },
+        {
+          "lang": "en",
+          "text": "In speech the bare forms are enough: {{de:Welcher?}} — {{de:Dieser.}} The hand does the rest. Say the full noun when you want to be clear, and use the accusative whenever you are choosing, buying or trying something on.\n"
+        }
+      ],
+      "englishBridge": "English which and this never change; German carries the article's ending into the word.",
+      "targetSentenceGerman": "Welchen Mantel nimmst du? — Diesen hier.",
+      "targetSentenceEnglish": "Which coat are you taking? — This one here.",
+      "examples": [
+        {
+          "german": "Welcher Mantel?",
+          "english": "Which coat?"
+        },
+        {
+          "german": "Welches Kleid?",
+          "english": "Which dress?"
+        },
+        {
+          "german": "Welche Jacke?",
+          "english": "Which jacket?"
+        },
+        {
+          "german": "Welche Schuhe?",
+          "english": "Which shoes?"
+        },
+        {
+          "german": "Welchen Mantel nimmst du?",
+          "english": "Which coat are you taking?"
+        },
+        {
+          "german": "Dieses Kleid ist zu teuer.",
+          "english": "This dress is too expensive."
+        },
+        {
+          "german": "Diese Jacke gefällt mir.",
+          "english": "I like this jacket."
+        },
+        {
+          "german": "Diese Schuhe passen mir.",
+          "english": "These shoes fit me."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p03_v1",
+      "title": "Im Geschäft",
+      "wordIds": [
+        "w_geschaeft",
+        "w_groesse",
+        "w_farbe",
+        "w_anprobieren",
+        "w_kaufen",
+        "w_kosten",
+        "w_teuer",
+        "w_guenstig",
+        "w_eng",
+        "w_lang",
+        "w_welcher",
+        "w_dieser"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p03_q1",
+      "points": 2,
+      "topic": "welcher und dieser",
+      "passage": "Sie stehen vor einem Regal mit Pullovern.",
+      "prompt": "Which form completes the question? ___ Pullover gefällt dir?",
+      "options": [
+        "Welcher",
+        "Welchen",
+        "Welche"
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "Pullover is masculine, and here it is the subject of gefällt, so the question word needs the nominative ending -er. Welchen would make the sweater the object; Welche belongs to a feminine or a plural noun.\n",
+      "concept": {
+        "title": "welcher im Nominativ",
+        "rule": "The question word takes the ending of the definite article. Use welcher before a masculine noun, welches before a neuter one and welche before a feminine or plural noun.\n",
+        "exampleGerman": "Welcher Pullover gefällt dir?",
+        "exampleEnglish": "Which sweater do you like?"
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

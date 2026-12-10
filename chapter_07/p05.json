@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 2,
+  "id": "p05",
+  "title": "Wohin gehst du?",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p05_d1",
+      "headline": "Zwei Kollegen vor dem Büro",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Tom and Julia meet outside the office at the end of the morning. In four minutes of conversation they answer the three questions that organise every German place phrase: {{de:Wohin?}} — where to, {{de:Wo?}} — where, {{de:Woher?}} — where from.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Follow the small words in front of the places: Tom goes {{de:zur Bank}}, then {{de:zum Chef}}; Julia is coming {{de:aus dem Büro}}. The first two are contractions; the third shows the preposition and the article separately, and each one tells you which question is being answered.\n"
+        },
+        {
+          "lang": "de",
+          "text": "»Wohin gehst du?« · »Zur Bank.« · »Wo bist du?« · »Beim Chef.« · »Woher kommst du?« · »Aus dem Büro.«\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "zur Bank gehen",
+          "english": "to go to the bank"
+        },
+        {
+          "german": "zum Chef gehen",
+          "english": "to go to the boss"
+        },
+        {
+          "german": "aus dem Büro kommen",
+          "english": "to come out of the office"
+        },
+        {
+          "german": "ein Taxi nehmen",
+          "english": "to take a taxi"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Julia",
+          "german": "Hallo Tom! Du bist schon auf dem Weg nach Hause?",
+          "english": "Hello Tom! Are you already on your way home?"
+        },
+        {
+          "speaker": "Tom",
+          "german": "Noch nicht. Ich muss am Nachmittag zur Bank.",
+          "english": "Not yet. This afternoon I have to go to the bank."
+        },
+        {
+          "speaker": "Julia",
+          "german": "Wie lange dauert das?",
+          "english": "How long does that take?"
+        },
+        {
+          "speaker": "Tom",
+          "german": "Der Termin dauert eine Stunde. Danach gehe ich zum Chef.",
+          "english": "The appointment takes an hour. After that I am going to the boss."
+        },
+        {
+          "speaker": "Julia",
+          "german": "Ich muss auch zum Chef — um 14 Uhr. Vorher gehe ich noch zur Post.",
+          "english": "I have to go to the boss too — at 2 p.m. Before that I am going to the post office."
+        },
+        {
+          "speaker": "Tom",
+          "german": "Und wann kommst du aus dem Büro?",
+          "english": "And when are you coming out of the office?"
+        },
+        {
+          "speaker": "Julia",
+          "german": "Gegen fünf. Und du?",
+          "english": "Around five. And you?"
+        },
+        {
+          "speaker": "Tom",
+          "german": "Ich komme auch um fünf. Wollen wir zusammen ein Taxi nehmen?",
+          "english": "I am leaving at five too. Shall we take a taxi together?"
+        },
+        {
+          "speaker": "Julia",
+          "german": "Gern. Bis später!",
+          "english": "Gladly. See you later!"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p05_v1",
+      "title": "Orte und Wege",
+      "wordIds": [
+        "w_bank",
+        "w_post",
+        "w_bahnhof",
+        "w_chef",
+        "w_chefin",
+        "w_mit",
+        "w_bei",
+        "w_zu",
+        "w_aus",
+        "w_von"
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p05_g1",
+      "ruleHeadline": "Ortsangaben: zu, bei, aus, von, in + Dativ",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "German asks three different questions about a place, and each one has its own preposition. {{de:Wohin?}} asks for the destination and takes {{de:zu}}: {{de:zum Chef}}, {{de:zur Bank}}. {{de:Wo?}} asks where somebody is: {{de:bei}} for a person or a company ({{de:beim Chef}}, {{de:bei der Chefin}}), {{de:in}} for the inside of a building ({{de:im Büro}}, {{de:in der Bank}}). {{de:Woher?}} asks for the origin: {{de:aus}} for a building ({{de:aus dem Büro}}), {{de:von}} for a person ({{de:vom Chef}}).\n"
+        },
+        {
+          "lang": "en",
+          "text": "All five prepositions take the dative, which is why the articles look the way they did on the previous page. In normal speech the preposition and the article merge: {{de:zu + dem = zum}}, {{de:zu + der = zur}}, {{de:bei + dem = beim}}, {{de:von + dem = vom}}, {{de:in + dem = im}}. Nobody says {{de:zu der Bank}} in a normal sentence.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich gehe zum Chef. · Sie ist beim Chef. · Er kommt vom Chef. · Wir sind im Büro. · Sie geht zur Post. · Er kommt aus der Bank.\n"
+        }
+      ],
+      "englishBridge": "English uses to, at and from for all three questions; German splits the job between zu, bei/in and aus/von — and contracts each one with the article.\n",
+      "targetSentenceGerman": "Julia geht zur Post und danach zum Chef.",
+      "targetSentenceEnglish": "Julia goes to the post office and after that to the boss.",
+      "examples": [
+        {
+          "german": "Ich gehe zum Arzt.",
+          "english": "I am going to the doctor."
+        },
+        {
+          "german": "Sie geht zur Bank.",
+          "english": "She is going to the bank."
+        },
+        {
+          "german": "Wir fahren zum Bahnhof.",
+          "english": "We are driving to the station."
+        },
+        {
+          "german": "Er ist beim Chef.",
+          "english": "He is with the boss."
+        },
+        {
+          "german": "Sie ist bei der Chefin.",
+          "english": "She is with the boss (female)."
+        },
+        {
+          "german": "Ich bin im Büro.",
+          "english": "I am in the office."
+        },
+        {
+          "german": "Sie ist in der Bank.",
+          "english": "She is in the bank."
+        },
+        {
+          "german": "Er kommt aus dem Haus.",
+          "english": "He is coming out of the house."
+        },
+        {
+          "german": "Sie kommt vom Chef.",
+          "english": "She is coming from the boss."
+        },
+        {
+          "german": "Wir kommen aus der Stadt.",
+          "english": "We are coming from the city."
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Ich gehe",
+        "solutionWords": [
+          "zum",
+          "Bahnhof"
+        ],
+        "wordPool": [
+          "zum",
+          "zur",
+          "Bahnhof",
+          "Bank",
+          "beim",
+          "aus"
+        ]
+      }
+    }
+  ]
+}

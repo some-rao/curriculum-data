@@ -1,0 +1,134 @@
+{
+  "id": "p02",
+  "title": "Wie findest du das Experiment?",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p02_r1",
+      "headline": "Was Freunde und Familie sagen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "An experiment like this one is never only about the person doing it. Friends, family and colleagues all have an opinion, and their sentences are short: good, boring, dangerous, too much, too little. Read who says what before you judge the experiment yourself.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Claire: »Ich finde das Experiment gut. Annika ist fit und schläft gut.« · Mutter: »Acht Wochen ohne Schokolade? Das ist zu viel. Sie isst zu wenig.« · Ben: »Sport ist wichtig, aber das Experiment ist langweilig.« · Annika: »Meine Freunde vermissen mich am Abend. Ich vermisse sie auch.«\n"
+        },
+        {
+          "lang": "en",
+          "text": "Claire thinks the experiment is good because Annika is fit and sleeps well. Her mother is worried: eight weeks without chocolate is too much, and Annika eats too little. Ben finds sport important but the experiment boring. Annika herself says that her friends miss her in the evening — and that she misses them too.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Notice how much a single adjective does here. {{de:gut}}, {{de:wichtig}} and {{de:langweilig}} are opinions, not facts, and German marks that with {{de:Ich finde …}}. The phrase is your safest way into any discussion at A1 level.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p02_ex1",
+      "title": "Die Meinung sagen",
+      "items": [
+        {
+          "german": "Ich finde das Experiment gut.",
+          "english": "I think the experiment is good."
+        },
+        {
+          "german": "Ich finde das Experiment langweilig.",
+          "english": "I find the experiment boring."
+        },
+        {
+          "german": "Sport ist wichtig.",
+          "english": "Sport is important."
+        },
+        {
+          "german": "Acht Wochen sind zu lang.",
+          "english": "Eight weeks are too long."
+        },
+        {
+          "german": "Sie isst zu wenig.",
+          "english": "She eats too little."
+        },
+        {
+          "german": "Das ist gefährlich.",
+          "english": "That is dangerous."
+        },
+        {
+          "german": "Ich vermisse meine Freunde.",
+          "english": "I miss my friends."
+        },
+        {
+          "german": "Ich bin oft müde.",
+          "english": "I am often tired."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p02_v1",
+      "title": "Meinungen und Gefühle",
+      "wordIds": [
+        "w_wichtig",
+        "w_langweilig",
+        "w_gefaehrlich",
+        "w_vermissen",
+        "w_muede"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p02_q1",
+      "points": 2,
+      "topic": "Meinung sagen",
+      "passage": "Claire sagt: »Annika ist fit und schläft gut.«",
+      "prompt": "Which sentence agrees with Claire?",
+      "options": [
+        "Ich finde das Experiment gut.",
+        "Das Experiment ist gefährlich.",
+        "Annika isst zu wenig."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "Claire names two positive results, so her opinion is positive. The other two sentences belong to the mother, who is worried about Annika's food.\n",
+      "concept": {
+        "title": "Die Meinung sagen",
+        "rule": "Use Ich finde … plus an adjective to give an opinion. gut and interessant are positive, langweilig and gefährlich are negative. The phrase keeps the verb in position two and the opinion at the end.\n",
+        "exampleGerman": "Ich finde das Experiment gut.",
+        "exampleEnglish": "I think the experiment is good."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p02_q2",
+      "points": 3,
+      "topic": "Meinungen",
+      "prompt": "Match each person with their opinion.",
+      "pairs": [
+        {
+          "german": "Claire",
+          "english": "thinks the experiment is good"
+        },
+        {
+          "german": "Annikas Mutter",
+          "english": "thinks Annika eats too little"
+        },
+        {
+          "german": "Ben",
+          "english": "finds the experiment boring"
+        },
+        {
+          "german": "Annika",
+          "english": "misses her friends"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

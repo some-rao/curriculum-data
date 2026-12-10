@@ -1,0 +1,161 @@
+{
+  "id": "p08",
+  "title": "Was ist los in der Stadt?",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p08_r1",
+      "headline": "Drei Anzeigen für das Wochenende",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Three events, three small advertisements. Each one answers the same four questions: what happens, when, where, and how much it costs. Find those four pieces before you read a single sentence from beginning to end.\n"
+        },
+        {
+          "lang": "de",
+          "text": "A — Sommerkonzert: Am 28. August spielt die Band „Nordlicht“ in der Stadthalle. Beginn: 20 Uhr. Tickets ab 25 Euro. Karten gibt es an der Abendkasse.\n"
+        },
+        {
+          "lang": "de",
+          "text": "B — Lange Museumsnacht: Am 19. September sind alle Museen in der Stadt bis zwei Uhr geöffnet. Ein Ticket kostet 12 Euro und gilt für alle Häuser.\n"
+        },
+        {
+          "lang": "de",
+          "text": "C — Open-Air-Kino am See: Im August zeigen wir jeden Abend einen Film. Bei gutem Wetter sitzen wir draußen. Eintritt: 8 Euro, Karten nur am Eingang.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The prices are written with a comma in German — {{de:25,50 Euro}} — and a dash after the number, as in {{de:Tickets ab 25,– Euro}}, means the price has no cents. Numbers are the part of a listing you can never guess, so read them twice.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Now choose. {{de:Ich möchte ins Konzert gehen. Kommst du mit?}} is the question that turns a listing into an evening. The answer can be {{de:Ja, gern}}, {{de:Warum nicht?}} or a polite {{de:Ich habe leider keine Zeit}}.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p08_ex1",
+      "title": "Die Anzeigen in Sätzen",
+      "items": [
+        {
+          "german": "Die Band spielt am 28. August in der Stadthalle.",
+          "english": "The band plays on 28 August in the city hall."
+        },
+        {
+          "german": "Das Konzert beginnt um 20 Uhr.",
+          "english": "The concert begins at 8 p.m."
+        },
+        {
+          "german": "Die Tickets kosten ab 25 Euro.",
+          "english": "Tickets cost from 25 euros."
+        },
+        {
+          "german": "Am 19. September sind alle Museen bis zwei Uhr geöffnet.",
+          "english": "On 19 September all museums are open until two o'clock."
+        },
+        {
+          "german": "Ein Ticket gilt für alle Häuser.",
+          "english": "One ticket is valid for all the buildings."
+        },
+        {
+          "german": "Im August zeigen wir jeden Abend einen Film.",
+          "english": "In August we show a film every evening."
+        },
+        {
+          "german": "Bei gutem Wetter sitzen wir draußen.",
+          "english": "In good weather we sit outside."
+        },
+        {
+          "german": "Der Eintritt kostet 8 Euro.",
+          "english": "Admission costs 8 euros."
+        },
+        {
+          "german": "Hast du Lust auf das Konzert?",
+          "english": "Do you feel like going to the concert?"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p08_q1",
+      "points": 2,
+      "topic": "Anzeigen lesen",
+      "passage": "Am 19. September sind alle Museen bis zwei Uhr geöffnet. Ein Ticket kostet 12 Euro.",
+      "prompt": "What does one ticket for the museum night cost?",
+      "options": [
+        "8 Euro",
+        "12 Euro",
+        "25 Euro"
+      ],
+      "correctIndex": 1,
+      "explanationEnglish": "The three prices belong to three different advertisements. Only the museum night names 12 Euro, and the sentence also gives the date and the opening time, so the whole fact stays together.\n",
+      "concept": {
+        "title": "Preise in Anzeigen finden",
+        "rule": "Read a listing for four facts — what, when, where, price. Keep the number with the event it belongs to; a price alone does not tell you which advertisement it came from.\n",
+        "exampleGerman": "Ein Ticket kostet 12 Euro.",
+        "exampleEnglish": "One ticket costs 12 euros."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p08_q2",
+      "points": 3,
+      "topic": "Veranstaltungen",
+      "prompt": "Match the German word with its English meaning.",
+      "pairs": [
+        {
+          "german": "die Veranstaltung",
+          "english": "event"
+        },
+        {
+          "german": "das Ticket",
+          "english": "ticket"
+        },
+        {
+          "german": "der Eintritt",
+          "english": "admission"
+        },
+        {
+          "german": "die Anzeige",
+          "english": "advertisement"
+        },
+        {
+          "german": "die Kasse",
+          "english": "ticket office, cash desk"
+        },
+        {
+          "german": "geöffnet",
+          "english": "open"
+        }
+      ],
+      "explanationEnglish": "These six words appear in almost every event listing, so recognising them is enough to read the advertisement even when the rest of the sentence stays unclear.\n",
+      "concept": {
+        "title": "Wörter in Anzeigen",
+        "rule": "An event listing gives the event, the place, the time and the price; the words for ticket, admission and cash desk all point to money and the entrance.",
+        "exampleGerman": "Der Eintritt kostet 8 Euro.",
+        "exampleEnglish": "Admission costs 8 euros."
+      }
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p08_v1",
+      "title": "Veranstaltungen",
+      "wordIds": [
+        "w_konzert",
+        "w_ticket",
+        "w_veranstaltung",
+        "w_lust",
+        "w_idee"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

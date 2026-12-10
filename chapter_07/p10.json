@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 2,
+  "id": "p10",
+  "title": "Kurz und klar: Arbeitsalltag",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p10_v1",
+      "title": "Small Talk — die Wörter",
+      "wordIds": [
+        "w_wetter",
+        "w_wochenende",
+        "w_sport",
+        "w_thema"
+      ]
+    },
+    {
+      "type": "SUMMARY",
+      "variant": "RECAP",
+      "id": "p10_sum",
+      "title": "Was du kannst",
+      "bullets": [
+        "You can describe a working day and say what happens first, then and at the end.",
+        "You can greet colleagues, ask how they are and arrange to meet later.",
+        "You can join two sentences with und, oder and aber.",
+        "You can use the dative articles after mit and say who you do something with.",
+        "You can say where you are going, where you are and where you come from.",
+        "You can read a formal letter, name its parts and write a short reply.",
+        "You can keep a small conversation going at work and know which topics to leave alone."
+      ],
+      "paragraphs": [
+        {
+          "lang": "de",
+          "text": "Zuerst … · Dann … · Danach … · Zum Schluss …\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich gehe zum Chef. · Ich bin beim Chef. · Ich komme vom Chef. · Ich gehe zur Bank. · Ich bin in der Bank. · Ich komme aus der Bank.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Those six sentences are the whole place system in miniature. The destination takes {{de:zu}}, the position takes {{de:bei}} for a person and {{de:in}} for a building, and the origin takes {{de:von}} for a person and {{de:aus}} for a building. The article behind each preposition is dative, and the contraction ({{de:zum}}, {{de:zur}}, {{de:beim}}, {{de:vom}}, {{de:im}}) does the work for you.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich fahre mit dem Bus. · Ich spreche mit der Kollegin. · Ich komme mit den Kollegen.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Sehr geehrte Frau …, · Mit freundlichen Grüßen · Liebe Anna, · Viele Grüße\n"
+        },
+        {
+          "lang": "en",
+          "text": "The letter formulas are worth learning by heart, because they are the same in every formal message you will ever write. One comma after the salutation, lower case on the first line, no full stop in the subject line — three small habits and the letter looks right.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Endlich Freitag! Was machen Sie am Wochenende? · Wie geht es Ihren Kindern? · Heute ist es wieder heiß.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Small talk closes the chapter the way it closes a working day: with a neutral topic, one open question and a little patience. Weather, weekend, sport and family will carry you through any lift ride; politics, money and illness will not.\n"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p10_g1",
+      "ruleHeadline": "Dativ und Ortsangaben — die Übersicht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The dative changes the article, not the noun: {{de:der}} and {{de:das}} become {{de:dem}}, {{de:die}} becomes {{de:der}}, and the plural becomes {{de:den}} with an {{de:-n}} on the noun. This is the form you need after {{de:mit}} and after every place preposition on this page.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Three questions, five prepositions, five contractions. If you can hear the question in your head — {{de:Wohin?}}, {{de:Wo?}}, {{de:Woher?}} — the preposition follows almost by itself.\n"
+        },
+        {
+          "lang": "de",
+          "text": "mit dem Chef · mit der Chefin · mit den Kollegen · zum Chef · zur Bank · beim Chef · bei der Chefin · vom Chef · aus dem Büro · im Büro\n"
+        }
+      ],
+      "englishBridge": "Learn each place phrase as one block — preposition, article, noun — and the dative ending stops being a decision.\n",
+      "targetSentenceGerman": "Ich gehe mit den Kollegen zum Chef und danach zur Bank.",
+      "targetSentenceEnglish": "I am going with the colleagues to the boss and after that to the bank.",
+      "examples": [
+        {
+          "german": "mit dem Chef",
+          "english": "with the boss"
+        },
+        {
+          "german": "mit der Chefin",
+          "english": "with the boss (female)"
+        },
+        {
+          "german": "mit den Kollegen",
+          "english": "with the colleagues"
+        },
+        {
+          "german": "zum Chef",
+          "english": "to the boss"
+        },
+        {
+          "german": "zur Bank",
+          "english": "to the bank"
+        },
+        {
+          "german": "beim Chef",
+          "english": "with the boss"
+        },
+        {
+          "german": "bei der Chefin",
+          "english": "with the boss (female)"
+        },
+        {
+          "german": "vom Chef",
+          "english": "from the boss"
+        },
+        {
+          "german": "aus dem Büro",
+          "english": "out of the office"
+        },
+        {
+          "german": "im Büro",
+          "english": "in the office"
+        }
+      ]
+    }
+  ]
+}

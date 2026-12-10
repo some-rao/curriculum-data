@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 2,
+  "id": "p07",
+  "title": "Ein Brief vom Sprachcafé",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p07_r1",
+      "headline": "Post vom Sprachcafé Rheinblick",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A club has written to Laura. Read the letter the way you read your own post: first find out what it wants from you, then look at how it is built. The request is small — come to a party, bring some food, answer briefly — but it is wrapped in the fixed pieces of a German letter.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Watch the shape before the words: sender at the top, recipient on the left, date, then the {{de:Betreff}} — the short subject line — the {{de:Anrede}}, the body, the closing formula {{de:Gruß}} and the {{de:Unterschrift}}. Every formal letter in German uses this skeleton, so once you can see it you can read any of them.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Sprachcafé Rheinblick · Rheinuferstraße 12 · 50668 Köln · info@sprachcafe-rheinblick.de\n"
+        },
+        {
+          "lang": "de",
+          "text": "Frau Laura Pérez · Bonner Straße 112 · 50667 Köln\n"
+        },
+        {
+          "lang": "de",
+          "text": "Köln, 3. Juni"
+        },
+        {
+          "lang": "de",
+          "text": "Informationen zum Programm und Einladung zum Sommerfest"
+        },
+        {
+          "lang": "de",
+          "text": "Sehr geehrte Frau Pérez,"
+        },
+        {
+          "lang": "de",
+          "text": "herzlich willkommen im Sprachcafé Rheinblick! Sie möchten Deutsch üben und neue Leute treffen? Dann kommen Sie einfach vorbei. Wir treffen uns jeden Mittwoch ab 19 Uhr im Café »Rheinblick«. Wir sprechen über Themen aus der Stadt, hören kurze Texte oder sehen einen Film.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Unser Sommerfest ist am 12. Juli im Stadtpark. Es gibt Essen aus vielen Ländern, Spiele für Kinder und Musik. Ab 20 Uhr spielt eine kleine Band. Bringen Sie gern Freunde mit.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Bitte antworten Sie kurz: Kommen Sie zum Sommerfest? Und können Sie etwas zu essen mitbringen? Wir freuen uns auf Sie.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Mit freundlichen Grüßen"
+        },
+        {
+          "lang": "de",
+          "text": "Christiane Arends"
+        },
+        {
+          "lang": "en",
+          "text": "The letter is friendly, but it is not informal. It says {{de:Sie}}, it opens with {{de:Sehr geehrte Frau Pérez}} and it closes with {{de:Mit freundlichen Grüßen}} — the register is formal from the first word to the last.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Formal and informal are two sets of formulas, not two grammars. A friend's letter would open {{de:Liebe Anna}} and close {{de:Viele Grüße}}; this one opens {{de:Sehr geehrte Frau Pérez}} and closes {{de:Mit freundlichen Grüßen}}. The comma after the salutation and the lower-case first line of the body stay the same.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "Sehr geehrte Frau Pérez,",
+          "english": "Dear Ms Pérez, (formal)"
+        },
+        {
+          "german": "Informationen zum Programm",
+          "english": "information about the programme"
+        },
+        {
+          "german": "eine Einladung zum Sommerfest",
+          "english": "an invitation to the summer party"
+        },
+        {
+          "german": "Mit freundlichen Grüßen",
+          "english": "Kind regards (formal closing)"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p07_v1",
+      "title": "Ein Brief und seine Teile",
+      "wordIds": [
+        "w_brief",
+        "w_anrede",
+        "w_betreff",
+        "w_gruss",
+        "w_unterschrift",
+        "w_adresse",
+        "w_datum",
+        "w_einladung",
+        "w_antworten"
+      ]
+    },
+    {
+      "type": "WRITING",
+      "variant": "WORD_POOL",
+      "id": "p07_w1",
+      "promptEnglish": "Write a short reply to Frau Arends: thank her for the letter, say that you are coming to the summer party, ask what you can bring, and close the letter correctly.\n",
+      "solutionWords": [
+        "Sehr",
+        "geehrte",
+        "Frau",
+        "Arends",
+        "vielen",
+        "Dank",
+        "für",
+        "Ihren",
+        "Brief",
+        "Ich",
+        "komme",
+        "gern",
+        "zum",
+        "Sommerfest",
+        "Kann",
+        "ich",
+        "etwas",
+        "mitbringen",
+        "Mit",
+        "freundlichen",
+        "Grüßen"
+      ],
+      "wordPool": [
+        "Sehr",
+        "geehrte",
+        "Frau",
+        "Arends",
+        "vielen",
+        "Dank",
+        "für",
+        "Ihren",
+        "Brief",
+        "Ich",
+        "komme",
+        "gern",
+        "zum",
+        "Sommerfest",
+        "Kann",
+        "ich",
+        "etwas",
+        "mitbringen",
+        "Mit",
+        "freundlichen",
+        "Grüßen",
+        "Liebe",
+        "Herr",
+        "leider",
+        "nicht",
+        "viele",
+        "Grüße"
+      ]
+    }
+  ]
+}

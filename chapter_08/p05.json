@@ -1,0 +1,206 @@
+{
+  "id": "p05",
+  "title": "Der Unfall — beim Arzt",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p05_d1",
+      "headline": "Der Unfall",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Frau Berger comes to the practice after falling off her bike. Read the dialogue for the order of the visit: what happened, what hurts, what the doctor does, and what happens next.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The doctor speaks in short instructions, and almost every one of them starts with a verb: {{de:Legen Sie sich hin}}, {{de:Bewegen Sie das Bein nur wenig}}. At the end there is a prescription and one question about a check-up.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Ärztin",
+          "german": "Guten Tag, Frau Berger. Was ist los?",
+          "english": "Hello, Mrs Berger. What is wrong?"
+        },
+        {
+          "speaker": "Frau Berger",
+          "german": "Ich hatte einen Unfall mit dem Fahrrad. Mein Knie tut weh.",
+          "english": "I had an accident with my bike. My knee hurts."
+        },
+        {
+          "speaker": "Ärztin",
+          "german": "Legen Sie sich bitte dorthin. Tut das weh?",
+          "english": "Please lie down there. Does that hurt?"
+        },
+        {
+          "speaker": "Frau Berger",
+          "german": "Ja, ein bisschen. Aua!",
+          "english": "Yes, a little. Ouch!"
+        },
+        {
+          "speaker": "Ärztin",
+          "german": "Ihr Knie ist verletzt. Ich muss die Wunde sauber machen.",
+          "english": "Your knee is injured. I have to clean the wound."
+        },
+        {
+          "speaker": "Frau Berger",
+          "german": "Muss ich noch einmal zur Kontrolle kommen?",
+          "english": "Do I have to come back for a check-up?"
+        },
+        {
+          "speaker": "Ärztin",
+          "german": "Nein, aber bei Problemen kommen Sie bitte gleich. Ich mache einen Verband und gebe Ihnen ein Rezept für eine Salbe.",
+          "english": "No, but if you have problems, please come straight away. I will put on a bandage and give you a prescription for an ointment."
+        },
+        {
+          "speaker": "Frau Berger",
+          "german": "Wo hole ich die Salbe?",
+          "english": "Where do I get the ointment?"
+        },
+        {
+          "speaker": "Ärztin",
+          "german": "In der Apotheke. Und bewegen Sie das Bein nur wenig.",
+          "english": "At the pharmacy. And only move your leg a little."
+        },
+        {
+          "speaker": "Frau Berger",
+          "german": "Vielen Dank. Auf Wiedersehen!",
+          "english": "Thank you very much. Goodbye!"
+        },
+        {
+          "speaker": "Ärztin",
+          "german": "Auf Wiedersehen und gute Besserung!",
+          "english": "Goodbye and get well soon!"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p05_g1",
+      "ruleHeadline": "sollen — was jemand anders gesagt hat",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "In the practice the doctor says {{de:Bewegen Sie das Bein nur wenig!}}. At home Frau Berger tells her husband {{de:Ich soll das Bein nur wenig bewegen.}} The verb {{de:sollen}} turns a direct instruction into a report. The instruction stays the same; only the speaker changes.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Like every modal verb, {{de:sollen}} takes position two and sends the main verb to the end in the infinitive: {{de:Ich soll den Verband wechseln}}. The singular forms are short — {{de:soll}}, {{de:sollst}}, {{de:soll}} — and {{de:ich}} and {{de:er/sie/es}} look identical.\n"
+        },
+        {
+          "lang": "de",
+          "text": "ich soll · du sollst · er/sie/es soll · wir sollen · ihr sollt · sie/Sie sollen\n"
+        },
+        {
+          "lang": "en",
+          "text": "Keep {{de:sollen}} and {{de:müssen}} apart. {{de:sollen}} repeats an instruction that came from somebody else: the doctor said it, so I should do it. {{de:müssen}} says that something is necessary, no matter who said it. If your back hurts, you must rest — whether a doctor told you or not.\n"
+        }
+      ],
+      "targetSentenceGerman": "Ich soll den Verband jeden Morgen wechseln.",
+      "targetSentenceEnglish": "I am supposed to change the bandage every morning.",
+      "examples": [
+        {
+          "german": "Ich soll das Bein wenig bewegen.",
+          "english": "I am supposed to move my leg only a little."
+        },
+        {
+          "german": "Du sollst viel Tee trinken.",
+          "english": "You are supposed to drink plenty of tea."
+        },
+        {
+          "german": "Sie soll jeden Morgen den Verband wechseln.",
+          "english": "She is supposed to change the bandage every morning."
+        },
+        {
+          "german": "Wir sollen viel schlafen.",
+          "english": "We are supposed to sleep a lot."
+        },
+        {
+          "german": "Ihr sollt am Montag zur Kontrolle kommen.",
+          "english": "You are supposed to come for a check-up on Monday."
+        },
+        {
+          "german": "Die Patienten sollen die Tabletten zweimal am Tag nehmen.",
+          "english": "The patients are supposed to take the tablets twice a day."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p05_v1",
+      "title": "Verletzung und Behandlung",
+      "wordIds": [
+        "w_unfall",
+        "w_verletzt",
+        "w_wunde",
+        "w_verband",
+        "w_salbe",
+        "w_rezept",
+        "w_apotheke",
+        "w_bewegen"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p05_q1",
+      "points": 3,
+      "topic": "sollen",
+      "prompt": "Frau Berger tells a friend what the doctor said. Fill the gap with sollen.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Every sentence reports an instruction, so the modal goes into position two and the other verb waits at the end. The person in front of the gap tells you which form you need.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Ich ___ das Bein nur wenig bewegen.",
+          "answers": [
+            "soll",
+            "Soll"
+          ],
+          "hint": "ich"
+        },
+        {
+          "sentence": "Du ___ viel Tee trinken.",
+          "answers": [
+            "sollst",
+            "Sollst"
+          ],
+          "hint": "du"
+        },
+        {
+          "sentence": "Die Ärztin sagt, sie ___ jeden Tag kommen.",
+          "answers": [
+            "soll",
+            "Soll"
+          ],
+          "hint": "sie (Singular)"
+        },
+        {
+          "sentence": "Wir ___ die Salbe zweimal am Tag nehmen.",
+          "answers": [
+            "sollen",
+            "Sollen"
+          ],
+          "hint": "wir"
+        },
+        {
+          "sentence": "___ ihr morgen zur Kontrolle kommen?",
+          "answers": [
+            "Sollt",
+            "sollt"
+          ],
+          "hint": "ihr"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

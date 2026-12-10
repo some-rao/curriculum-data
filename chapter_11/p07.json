@@ -1,0 +1,95 @@
+{
+  "id": "p07",
+  "title": "Berlin — eine Stadt für Mode",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p07_r1",
+      "headline": "Berlin, Berlin",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Berlin is one of the places in Germany where clothes are not only sold but made. Read the short text for numbers and places: how many designers, how many schools, where the shops are. You do not need every word to answer that.\n"
+        },
+        {
+          "lang": "de",
+          "text": "In Berlin arbeiten rund 700 Modedesigner. Viele haben ein eigenes Label und ein kleines Geschäft. An neun Modeschulen lernen etwa 1.000 Studenten.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Around 700 fashion designers work in Berlin. Many have their own label and a small shop. About 1,000 students study at nine fashion schools.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Die Stadt ist auch für andere kreative Menschen interessant: Es gibt hier viele Künstler, Filmfirmen und Fotografen. In den Hackeschen Höfen gibt es alte Architektur und neue Geschäfte.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The city is interesting for other creative people too: there are many artists, film companies and photographers here. In the Hackesche Höfe there is old architecture and there are new shops. A shoe shop in those courtyards sells shoes in many forms and colours — comfortable, and not only for one season. For fashion and design fans Berlin is attractive for exactly that mix.\n"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p07_v1",
+      "title": "Mode und Stadt",
+      "wordIds": [
+        "w_anzug",
+        "w_tasche",
+        "w_geschaeft",
+        "w_farbe",
+        "w_kleidung",
+        "w_entdecken",
+        "w_finden",
+        "w_guenstig"
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "CULTURE",
+      "id": "p07_n1",
+      "title": "Mode in Berlin",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Berlin's fashion scene is young and small-scale compared with the big houses in Paris or Milan. What makes it visible is the number of independent labels: a designer makes a few hundred pieces, sells them in one shop and online, and the label may be gone in three years.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Viele Berliner Labels sind klein. Die Designer verkaufen ihre Kleidung in einem eigenen Geschäft oder im Internet.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Second-hand is part of the same picture. In districts such as Kreuzberg and Neukölln there are large second-hand shops where clothes cost little and change hands again and again. For a visitor with a small budget, that is often the best place to look.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p07_q1",
+      "points": 2,
+      "topic": "Leseverstehen",
+      "passage": "In Berlin arbeiten rund 700 Modedesigner. Viele haben ein eigenes Label und ein kleines Geschäft.",
+      "prompt": "Which sentence is correct according to the text?",
+      "options": [
+        "Viele Designer in Berlin haben ein eigenes Geschäft.",
+        "Alle Designer in Berlin arbeiten für eine große Firma.",
+        "In Berlin gibt es keine Modeschulen."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The text says viele, not alle, and names small shops as the normal case. It also mentions nine fashion schools, so the third option contradicts the text twice.\n",
+      "concept": {
+        "title": "Lesen — Zahlen und Mengen",
+        "rule": "When a reading text gives a number, read the word in front of it as well. Rund and etwa mean approximately, viele means many and alle means all — and only the last one allows no exception.\n",
+        "exampleGerman": "Rund 700 Modedesigner arbeiten in Berlin.",
+        "exampleEnglish": "Around 700 fashion designers work in Berlin."
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

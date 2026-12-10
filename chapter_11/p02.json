@@ -1,0 +1,94 @@
+{
+  "id": "p02",
+  "title": "Kleidung für Arbeit, Sport und Ausgehen",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p02_v1",
+      "title": "Kleidungsstücke",
+      "wordIds": [
+        "w_kleidung",
+        "w_jacke",
+        "w_mantel",
+        "w_hemd",
+        "w_tshirt",
+        "w_hose",
+        "w_rock",
+        "w_kleid",
+        "w_pullover",
+        "w_anzug",
+        "w_schuhe",
+        "w_muetze",
+        "w_hut"
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p02_ex1",
+      "title": "Was trägst du wann?",
+      "items": [
+        {
+          "german": "Bei der Arbeit trage ich einen Anzug.",
+          "english": "At work I wear a suit."
+        },
+        {
+          "german": "In der Uni trage ich eine Hose und ein T-Shirt.",
+          "english": "At university I wear trousers and a T-shirt."
+        },
+        {
+          "german": "Beim Sport trage ich Sportschuhe.",
+          "english": "For sport I wear trainers."
+        },
+        {
+          "german": "Wenn ich ausgehe, trage ich ein Kleid oder einen Rock.",
+          "english": "When I go out, I wear a dress or a skirt."
+        },
+        {
+          "german": "Zu Hause trage ich einen Pullover.",
+          "english": "At home I wear a sweater."
+        },
+        {
+          "german": "Im Winter trage ich einen Mantel und eine Mütze.",
+          "english": "In winter I wear a coat and a cap."
+        },
+        {
+          "german": "Auf einer Hochzeit trage ich einen Anzug.",
+          "english": "At a wedding I wear a suit."
+        },
+        {
+          "german": "Ich kaufe Kleidung gern im Kaufhaus.",
+          "english": "I like buying clothes in a department store."
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "USAGE",
+      "id": "p02_n1",
+      "title": "der, die oder das?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Take every new piece of clothing together with its article and its plural, never as a bare word. German gender is not logical and it is not visible on the thing: {{de:der Mantel}}, {{de:die Jacke}}, {{de:das Hemd}}. If you learn the word alone, you will guess the article later — and guess wrong.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Say the three forms out loud as one little song. It takes two seconds longer and it is the only reliable way to keep the article: {{de:der Mantel, die Mäntel}}, {{de:das Hemd, die Hemden}}, {{de:die Hose, die Hosen}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "der Mantel — die Mäntel · das Hemd — die Hemden · die Hose — die Hosen · der Pullover — die Pullover · das T-Shirt — die T-Shirts\n"
+        },
+        {
+          "lang": "en",
+          "text": "One piece of good news: in the plural the article is always {{de:die}}, so most of the guessing happens in the singular. Clothes are also full of words that travel between languages — {{de:T-Shirt}}, {{de:Pullover}}, {{de:Jacke}} — which makes this one of the friendliest word fields at A1.\n"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

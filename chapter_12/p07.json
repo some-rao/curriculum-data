@@ -1,0 +1,126 @@
+{
+  "id": "p07",
+  "title": "Immer dieses Wetter!",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p07_r1",
+      "headline": "Vier Grüße, vier Wetter",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Four people write from four places on the same day. Read the messages and match each one to its weather: sun, clouds, snow or rain. The temperature is always the fastest clue.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Aus Rostock: Endlich Sonne! Wir sitzen am Strand und haben 18 Grad. Aus Freiburg: Das Wetter ist schön, warm und sonnig. Es gibt nur ein paar Wolken.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Aus Salzburg: Brrr, es ist kalt! Wir haben vier Grad minus, und es schneit. Aus Zürich: Es regnet und regnet. Zum Glück gibt es hier viele Museen und Cafés.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Rostock has sun and 18 degrees. Freiburg is warm and sunny with a few clouds. Salzburg is cold — minus four — and it is snowing. Zurich is wet, so the museums and cafés are full. Notice how little grammar the messages need: {{de:es ist}} for a quality, {{de:es gibt}} for what exists, and a bare verb for rain and snow.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p07_ex1",
+      "title": "Das Wetter beschreiben",
+      "items": [
+        {
+          "german": "Es ist sonnig.",
+          "english": "It is sunny."
+        },
+        {
+          "german": "Die Sonne scheint.",
+          "english": "The sun is shining."
+        },
+        {
+          "german": "Es ist bewölkt.",
+          "english": "It is cloudy."
+        },
+        {
+          "german": "Es regnet.",
+          "english": "It is raining."
+        },
+        {
+          "german": "Es schneit.",
+          "english": "It is snowing."
+        },
+        {
+          "german": "Es ist windig.",
+          "english": "It is windy."
+        },
+        {
+          "german": "Es ist warm, kalt oder heiß.",
+          "english": "It is warm, cold or hot."
+        },
+        {
+          "german": "Wir haben 18 Grad.",
+          "english": "It is 18 degrees."
+        },
+        {
+          "german": "Wir haben vier Grad minus.",
+          "english": "It is minus four degrees."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p07_v1",
+      "title": "Sonne, Regen, Schnee",
+      "wordIds": [
+        "w_wetter",
+        "w_sonne",
+        "w_regen",
+        "w_schnee",
+        "w_wind",
+        "w_heiss",
+        "w_jahreszeit"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p07_q1",
+      "points": 2,
+      "topic": "Wetter",
+      "prompt": "Match the weather words with their English meanings.",
+      "pairs": [
+        {
+          "german": "die Sonne",
+          "english": "the sun"
+        },
+        {
+          "german": "der Regen",
+          "english": "the rain"
+        },
+        {
+          "german": "der Schnee",
+          "english": "the snow"
+        },
+        {
+          "german": "der Wind",
+          "english": "the wind"
+        },
+        {
+          "german": "das Wetter",
+          "english": "the weather"
+        },
+        {
+          "german": "die Jahreszeit",
+          "english": "the season"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

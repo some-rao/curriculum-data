@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_11",
+  "number": 11,
+  "level": "A1",
+  "titleGerman": "Die Jacke gefällt mir!",
+  "titleEnglish": "The Jacket Suits Me!",
+  "descriptionEnglish": "Clothes and what you wear when, shopping conversations, compliments, the dative, and reporting past events.\n",
+  "vocabFile": "vocab.json",
+  "examFile": "exam.json",
+  "sections": [
+    {
+      "id": "p01",
+      "title": "Die Verabredung",
+      "file": "p01.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p02",
+      "title": "Kleidung für Arbeit, Sport und Ausgehen",
+      "file": "p02.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p03",
+      "title": "Ich brauche neue Kleidung!",
+      "file": "p03.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p04",
+      "title": "Komplimente und was gestern war",
+      "file": "p04.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p05",
+      "title": "Kann ich Ihnen helfen?",
+      "file": "p05.json",
+      "version": 1,
+      "estimatedMin": 10
+    },
+    {
+      "id": "p06",
+      "title": "Im Kaufhaus",
+      "file": "p06.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p07",
+      "title": "Berlin — eine Stadt für Mode",
+      "file": "p07.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p08",
+      "title": "Unterwegs in Berlin",
+      "file": "p08.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p09",
+      "title": "Was ziehe ich an?",
+      "file": "p09.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p10",
+      "title": "Kurz und klar — Redemittel und Grammatik",
+      "file": "p10.json",
+      "version": 1,
+      "estimatedMin": 10
+    }
+  ]
+}

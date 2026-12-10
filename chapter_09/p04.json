@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 2,
+  "id": "p04",
+  "title": "Wo kommt das hin?",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p04_g1",
+      "ruleHeadline": "Wohin? — in + Akkusativ",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "When something moves to a place, ask {{de:Wohin?}} and answer with {{de:in}} plus the accusative. Only the masculine article changes: {{de:der}} becomes {{de:den}}. Neuter and feminine stay as they are.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wohin stellst du den Stuhl? — In den Flur. · Wohin stellst du das Sofa? — Ins Wohnzimmer. · Wohin stellst du die Lampe? — In die Küche.\n"
+        },
+        {
+          "lang": "en",
+          "text": "{{de:in}} and {{de:das}} fuse into {{de:ins}}, just as they will later fuse into {{de:im}} for a position. So you say {{de:ins Bad}}, {{de:ins Schlafzimmer}}, {{de:ins Arbeitszimmer}} — one word instead of two.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two verbs carry most of this page. {{de:stellen}} is for things you put upright: a chair, a lamp, a table. {{de:hängen}} is for things you fix to a wall: a picture, a shelf, a coat. The pattern after them is the same, and the answer can be short — {{de:In den Flur}} is a complete answer in a conversation.\n"
+        }
+      ],
+      "englishBridge": "English says put it in the hallway; German decides the article by whether the thing is moving or already there.",
+      "targetSentenceGerman": "Ich stelle den Tisch ins Wohnzimmer.",
+      "targetSentenceEnglish": "I put the table in the living room.",
+      "examples": [
+        {
+          "german": "Ich stelle den Stuhl in den Flur.",
+          "english": "I put the chair in the hallway."
+        },
+        {
+          "german": "Wir stellen das Sofa ins Wohnzimmer.",
+          "english": "We put the sofa in the living room."
+        },
+        {
+          "german": "Sie stellt die Lampe in die Küche.",
+          "english": "She puts the lamp in the kitchen."
+        },
+        {
+          "german": "Ich hänge das Bild an die Wand.",
+          "english": "I hang the picture on the wall."
+        },
+        {
+          "german": "Wohin stellst du den Schrank? — Ins Schlafzimmer.",
+          "english": "Where are you putting the wardrobe? — In the bedroom."
+        },
+        {
+          "german": "Wohin kommt das Regal? — In das Arbeitszimmer.",
+          "english": "Where does the shelf go? — In the study."
+        }
+      ]
+    },
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p04_d1",
+      "headline": "Die Einladung",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The flat is finished and Jule invites Ben to the house-warming. Listen for two things: where the furniture goes, and how an invitation is accepted. Ben says yes first, then asks his questions — that is the normal order in German too.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The invitation names the day, and the question at the end is the real invitation. A short {{de:Ja, gern}} is enough to accept; the details come after.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "Die Wohnung ist fertig!",
+          "english": "The flat is finished!"
+        },
+        {
+          "german": "Am Samstag feiern wir.",
+          "english": "We are celebrating on Saturday."
+        },
+        {
+          "german": "Kann ich etwas mitbringen?",
+          "english": "Can I bring something?"
+        },
+        {
+          "german": "Ins Wohnzimmer. Neben das Sofa.",
+          "english": "Into the living room. Next to the sofa."
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Jule",
+          "german": "Die Wohnung ist fertig! Am Samstag feiern wir. Kommst du?",
+          "english": "The flat is finished! We are celebrating on Saturday. Are you coming?"
+        },
+        {
+          "speaker": "Ben",
+          "german": "Ja, sehr gern! Wann geht es los?",
+          "english": "Yes, with pleasure! What time does it start?"
+        },
+        {
+          "speaker": "Jule",
+          "german": "Um sieben. In der Gartenstraße 12.",
+          "english": "At seven. At Gartenstraße 12."
+        },
+        {
+          "speaker": "Ben",
+          "german": "Super. Kann ich etwas mitbringen?",
+          "english": "Great. Can I bring something?"
+        },
+        {
+          "speaker": "Jule",
+          "german": "Ja, ein Salat ist toll. Und wohin stellen wir den Tisch?",
+          "english": "Yes, a salad would be great. And where shall we put the table?"
+        },
+        {
+          "speaker": "Ben",
+          "german": "Ins Wohnzimmer. Neben das Sofa.",
+          "english": "Into the living room. Next to the sofa."
+        },
+        {
+          "speaker": "Jule",
+          "german": "Gut. Und die Lampe?",
+          "english": "Good. And the lamp?"
+        },
+        {
+          "speaker": "Ben",
+          "german": "Die Lampe stellen wir ins Schlafzimmer. Das Wohnzimmer ist sehr hell.",
+          "english": "We will put the lamp in the bedroom. The living room is very bright."
+        },
+        {
+          "speaker": "Jule",
+          "german": "Anna kann leider nicht kommen. Sie muss am Samstag arbeiten.",
+          "english": "Anna cannot come, unfortunately. She has to work on Saturday."
+        },
+        {
+          "speaker": "Ben",
+          "german": "Schade. Kann sie später kommen?",
+          "english": "That's a pity. Can she come later?"
+        },
+        {
+          "speaker": "Jule",
+          "german": "Vielleicht. Sie ruft mich morgen an.",
+          "english": "Maybe. She is calling me tomorrow."
+        },
+        {
+          "speaker": "Ben",
+          "german": "Okay. Ich bringe den Salat mit. Bis Samstag!",
+          "english": "Okay. I will bring the salad. See you Saturday!"
+        },
+        {
+          "speaker": "Jule",
+          "german": "Bis Samstag! Ich freue mich.",
+          "english": "See you Saturday! I'm looking forward to it."
+        }
+      ]
+    }
+  ]
+}

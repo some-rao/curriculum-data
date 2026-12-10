@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 2,
+  "id": "p07",
+  "title": "Ein Anruf bei der Firma",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p07_d1",
+      "headline": "Ein Anruf bei Firma Ritter",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Selin has read an advert and wants to know more. On the phone she cannot point at the paper, so the whole conversation is built from five moves: greet and give your name, ask for the person you want, ask your question, say when you did not understand, and close.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Watch what happens when she does not catch the pay. She does not guess and she does not switch to English: she says {{de:das habe ich nicht verstanden}} and asks for the number again. That one sentence will save you in every phone call you ever make.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Tom Berger, Firma Ritter",
+          "german": "Firma Ritter, guten Tag. Sie sprechen mit Tom Berger.",
+          "english": "Ritter Company, good day. You are speaking with Tom Berger."
+        },
+        {
+          "speaker": "Selin Aydin",
+          "german": "Guten Tag, hier ist Selin Aydin. Ich habe Ihre Anzeige gelesen. Sie suchen eine Kellnerin. Können Sie mich mit Frau Ritter verbinden?",
+          "english": "Good day, this is Selin Aydin. I read your advert. You are looking for a waitress. Can you put me through to Ms Ritter?"
+        },
+        {
+          "speaker": "Tom Berger, Firma Ritter",
+          "german": "Frau Ritter ist heute leider nicht da. Aber ich kann Ihre Frage beantworten.",
+          "english": "Ms Ritter is unfortunately not here today. But I can answer your question."
+        },
+        {
+          "speaker": "Selin Aydin",
+          "german": "Danke. Wie sind die Arbeitszeiten?",
+          "english": "Thank you. What are the working hours?"
+        },
+        {
+          "speaker": "Tom Berger, Firma Ritter",
+          "german": "Von 17 bis 23 Uhr, von Dienstag bis Samstag.",
+          "english": "From 5 pm to 11 pm, Tuesday to Saturday."
+        },
+        {
+          "speaker": "Selin Aydin",
+          "german": "Und wie viel verdiene ich?",
+          "english": "And how much do I earn?"
+        },
+        {
+          "speaker": "Tom Berger, Firma Ritter",
+          "german": "Zwölf Euro pro Stunde.",
+          "english": "Twelve euros an hour."
+        },
+        {
+          "speaker": "Selin Aydin",
+          "german": "Entschuldigung, das habe ich nicht verstanden. Können Sie das bitte wiederholen?",
+          "english": "Sorry, I did not understand that. Could you repeat it, please?"
+        },
+        {
+          "speaker": "Tom Berger, Firma Ritter",
+          "german": "Zwölf Euro pro Stunde. Können Sie am Montag zum Gespräch kommen?",
+          "english": "Twelve euros an hour. Can you come for a talk on Monday?"
+        },
+        {
+          "speaker": "Selin Aydin",
+          "german": "Montag? Ja, das passt. Vielen Dank.",
+          "english": "Monday? Yes, that works. Thank you very much."
+        },
+        {
+          "speaker": "Tom Berger, Firma Ritter",
+          "german": "Gern. Auf Wiederhören.",
+          "english": "You're welcome. Goodbye on the phone."
+        },
+        {
+          "speaker": "Selin Aydin",
+          "german": "Auf Wiederhören.",
+          "english": "Goodbye."
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p07_ex1",
+      "title": "Am Telefon — die fünf Züge",
+      "items": [
+        {
+          "german": "Guten Tag, hier ist Selin Aydin.",
+          "english": "Good day, this is Selin Aydin."
+        },
+        {
+          "german": "Sie sprechen mit Tom Berger.",
+          "english": "You are speaking with Tom Berger."
+        },
+        {
+          "german": "Kann ich bitte mit Frau Ritter sprechen?",
+          "english": "May I speak to Ms Ritter, please?"
+        },
+        {
+          "german": "Können Sie mich mit Frau Ritter verbinden?",
+          "english": "Can you put me through to Ms Ritter?"
+        },
+        {
+          "german": "Ich habe eine Frage zu der Anzeige.",
+          "english": "I have a question about the advert."
+        },
+        {
+          "german": "Entschuldigung, das habe ich nicht verstanden.",
+          "english": "Sorry, I did not understand that."
+        },
+        {
+          "german": "Können Sie das bitte wiederholen?",
+          "english": "Could you repeat that, please?"
+        },
+        {
+          "german": "Können Sie das bitte buchstabieren?",
+          "english": "Could you spell that, please?"
+        },
+        {
+          "german": "Vielen Dank. Auf Wiederhören.",
+          "english": "Many thanks. Goodbye on the phone."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p07_v1",
+      "title": "Telefonieren und nachfragen",
+      "wordIds": [
+        "w_telefon",
+        "w_frage",
+        "w_anzeige",
+        "w_stelle",
+        "w_firma",
+        "w_telefonieren",
+        "w_sprechen",
+        "w_chef"
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "CULTURE",
+      "id": "p07_n1",
+      "title": "Gut gesagt am Telefon",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "On the phone Germans usually answer with the family name, not with hello: {{de:Berger.}} or {{de:Firma Ritter, Berger.}} Younger people often say just {{de:Hallo}}, and in a private call that is perfectly normal — but in a company the surname is the safe choice.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two more habits make the call easier. Say {{de:Sie}} until the other person offers {{de:du}}, and end with {{de:Auf Wiederhören}} rather than {{de:Auf Wiedersehen}} — you are saying goodbye to a voice, not to a face.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p07_q1",
+      "points": 2,
+      "topic": "Am Telefon nach einer Person fragen",
+      "passage": "Sie rufen eine Firma an und möchten mit Frau Ritter sprechen.",
+      "prompt": "Which sentence asks to be put through to her?",
+      "options": [
+        "Können Sie mich mit Frau Ritter verbinden?",
+        "Können Sie Frau Ritter buchstabieren?",
+        "Können Sie Frau Ritter wiederholen?"
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The verb that means to connect is the one you need here. Spelling a name letter by letter and asking for a repetition are both useful, but neither asks for the person.\n",
+      "concept": {
+        "title": "Am Telefon nach einer Person fragen",
+        "rule": "Ask for a person with the polite question form, or ask the switchboard to connect you. Both sentences name the person after the preposition.\n",
+        "exampleGerman": "Können Sie mich bitte mit Frau Ritter verbinden?",
+        "exampleEnglish": "Can you put me through to Ms Ritter, please?"
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p07_q2",
+      "points": 3,
+      "topic": "Redemittel am Telefon",
+      "prompt": "Complete the phone phrases.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "These four lines are the skeleton of the call you just read. Fill in the missing word, then read the whole line out loud — a phone phrase you can say without thinking is worth ten you only recognise.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Guten Tag, ___ ist Selin Aydin.",
+          "answers": [
+            "hier"
+          ],
+          "hint": "sich melden"
+        },
+        {
+          "sentence": "Können Sie mich mit Frau Ritter ___?",
+          "answers": [
+            "verbinden"
+          ],
+          "hint": "durchstellen"
+        },
+        {
+          "sentence": "Entschuldigung, das habe ich nicht ___.",
+          "answers": [
+            "verstanden"
+          ],
+          "hint": "verstehen"
+        },
+        {
+          "sentence": "Können Sie das bitte ___?",
+          "answers": [
+            "wiederholen"
+          ],
+          "hint": "noch einmal sagen"
+        }
+      ]
+    }
+  ]
+}

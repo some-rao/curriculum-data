@@ -1,0 +1,165 @@
+{
+  "id": "p03",
+  "title": "Städtereise — was kann man machen?",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p03_g1",
+      "ruleHeadline": "Das Pronomen man — wenn es um alle geht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "German has one small word for people in general: {{de:man}}. It is the subject when nobody specific is meant — you, I, the neighbours, everybody who happens to be in the city. {{de:In Basel kann man viel machen}} does not name a single person, and that is exactly the point.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The verb treats {{de:man}} like {{de:er}}, {{de:sie}} or {{de:es}}: it takes the third person singular ending {{de:-t}}. So it is {{de:man kann}}, {{de:man geht}}, {{de:man besichtigt}} — never {{de:man können}}. If you can say what he does, you can say what one does.\n"
+        },
+        {
+          "lang": "de",
+          "text": "In Basel kann man sehr viel machen. Man besichtigt die Altstadt. Man trinkt Kaffee am Marktplatz. Man fährt mit der Tram zum Museum.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Do not confuse it with {{de:der Mann}}. {{de:Der Mann sitzt am Fenster}} is one particular man; {{de:Man sitzt am Fenster}} means people are sitting by the window. And {{de:man}} has only this one form — it never changes, whatever else happens in the sentence.\n"
+        }
+      ],
+      "englishBridge": "English fills this gap with you, they or people. German keeps one small word and one verb ending.",
+      "targetSentenceGerman": "In Basel kann man sehr viel machen.",
+      "targetSentenceEnglish": "In Basel you can do a lot.",
+      "examples": [
+        {
+          "german": "In Basel kann man sehr viel machen.",
+          "english": "In Basel you can do a lot."
+        },
+        {
+          "german": "Man besichtigt die Altstadt.",
+          "english": "You visit the old town."
+        },
+        {
+          "german": "Man trinkt Kaffee am Marktplatz.",
+          "english": "You drink coffee on the market square."
+        },
+        {
+          "german": "Man fährt mit der Tram zum Museum.",
+          "english": "You take the tram to the museum."
+        },
+        {
+          "german": "Man kann hier gut essen.",
+          "english": "You can eat well here."
+        },
+        {
+          "german": "Man steigt am Bahnhof ein.",
+          "english": "You get on at the station."
+        },
+        {
+          "german": "Am Sonntag kann man lange schlafen.",
+          "english": "On Sunday you can sleep in."
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p03_ex1",
+      "title": "Vorschläge für einen Stadturlaub",
+      "items": [
+        {
+          "german": "ein Museum besuchen",
+          "english": "to visit a museum"
+        },
+        {
+          "german": "die Altstadt besichtigen",
+          "english": "to see the old town"
+        },
+        {
+          "german": "eine Stadtführung machen",
+          "english": "to go on a city tour"
+        },
+        {
+          "german": "in ein Café gehen",
+          "english": "to go to a café"
+        },
+        {
+          "german": "ins Theater gehen",
+          "english": "to go to the theatre"
+        },
+        {
+          "german": "Souvenirs kaufen",
+          "english": "to buy souvenirs"
+        },
+        {
+          "german": "mit der Tram fahren",
+          "english": "to travel by tram"
+        },
+        {
+          "german": "im Park spazieren gehen",
+          "english": "to walk in the park"
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "USAGE",
+      "id": "p03_n1",
+      "title": "Der Reihe nach erzählen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A day out is not a list, it is a chain, and five little words hold the chain together: {{de:zuerst}}, {{de:dann}}, {{de:danach}}, {{de:später}} and {{de:zum Schluss}}. Each one opens the sentence, and because it fills the first position the verb comes directly after it.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Zuerst machen wir eine Stadtführung. Dann besichtigen wir die Altstadt. Danach trinken wir Kaffee. Später gehen wir ins Museum. Zum Schluss fahren wir ins Hotel.\n"
+        },
+        {
+          "lang": "en",
+          "text": "First a city tour, then the old town, coffee after that, the museum later and the hotel at the end. Say the five sentences in one breath before you add your own details: the rhythm is what makes the order clear, not the individual words.\n"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p03_v1",
+      "title": "Stadt und Stadttour",
+      "wordIds": [
+        "w_stadt",
+        "w_museum",
+        "w_altstadt",
+        "w_stadtfuehrung",
+        "w_besichtigen",
+        "w_sehenswuerdigkeit",
+        "w_man",
+        "w_dann",
+        "w_tram"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p03_q1",
+      "points": 2,
+      "topic": "Pronomen man",
+      "passage": "Sie planen einen Tag in Ihrer Stadt und sprechen über das Angebot.",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Man kann hier sehr gut essen.",
+        "Man können hier sehr gut essen.",
+        "Der Man kann hier sehr gut essen."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "man is a subject like er or sie, so the verb takes the same third person singular ending. können would need a plural subject, and der Mann would turn a general statement into one specific man.\n",
+      "concept": {
+        "title": "man + 3. Person Singular",
+        "rule": "man means people in general and always takes the verb in the third person singular, exactly like er, sie and es.\n",
+        "exampleGerman": "Man besichtigt die Altstadt und trinkt danach Kaffee.",
+        "exampleEnglish": "You visit the old town and drink coffee afterwards."
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

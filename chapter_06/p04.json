@@ -1,0 +1,198 @@
+{
+  "id": "p04",
+  "title": "Eine Einladung für Sofia",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p04_r1",
+      "headline": "Eine Überraschung für Sofia",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Sofia turns thirty next week, and her friends have planned something she does not know about. Read the mail once without stopping. You do not need every word — look for the day, the time, the meeting point and the job each friend has.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Betreff: Psst — eine Überraschung für Sofia. Hallo liebe Freunde, Sofia hat am neunzehnten Juli Geburtstag und sie wird dreißig. Unsere Idee ist ein Tag mit Freunden. Wir laden Sofia ein, aber sie weiß nichts! Der Tag fängt um zehn Uhr an, Treffpunkt ist am Bahnhof. Wir holen Sofia zusammen ab und machen einen Ausflug mit dem Fahrrad. Am Mittag machen wir ein Picknick im Park. Getränke und Essen bringen wir mit. Bei Regen gehen wir ins Kino. Bitte schickt uns eine Nachricht, wenn ihr mitkommt. Viele Grüße, Marc und Anne.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Now read again with a pencil. Underline every verb that has a small word sitting at the end of its sentence — {{de:laden … ein}}, {{de:fängt … an}}, {{de:holen … ab}}, {{de:bringen … mit}}. Those small words are the reason this mail looks harder than it is.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The last job is the answer the mail asks for: write one sentence that says whether you are coming. {{de:Ich komme gern mit.}} is enough, and it uses the same pattern as the verbs you have just marked.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "die Einladung",
+          "english": "invitation"
+        },
+        {
+          "german": "der Treffpunkt",
+          "english": "meeting point"
+        },
+        {
+          "german": "der Ausflug",
+          "english": "trip, excursion"
+        },
+        {
+          "german": "das Picknick",
+          "english": "picnic"
+        },
+        {
+          "german": "die Nachricht",
+          "english": "message"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p04_ex1",
+      "title": "Die Einladung in Sätzen",
+      "items": [
+        {
+          "german": "Sofia hat am achtzehnten Juli Geburtstag.",
+          "english": "Sofia's birthday is on 18 July."
+        },
+        {
+          "german": "Sofia wird dreißig.",
+          "english": "Sofia is turning thirty."
+        },
+        {
+          "german": "Unsere Idee ist ein Tag mit Freunden.",
+          "english": "Our idea is a day with friends."
+        },
+        {
+          "german": "Wir laden Sofia ein.",
+          "english": "We are inviting Sofia."
+        },
+        {
+          "german": "Aber sie weiß nichts.",
+          "english": "But she does not know anything."
+        },
+        {
+          "german": "Der Tag fängt um zehn Uhr an.",
+          "english": "The day starts at ten o'clock."
+        },
+        {
+          "german": "Treffpunkt ist am Bahnhof.",
+          "english": "The meeting point is at the train station."
+        },
+        {
+          "german": "Wir holen Sofia zusammen ab.",
+          "english": "We are picking Sofia up together."
+        },
+        {
+          "german": "Getränke und Essen bringen wir mit.",
+          "english": "We are bringing drinks and food along."
+        },
+        {
+          "german": "Bei Regen gehen wir ins Kino.",
+          "english": "If it rains, we are going to the cinema."
+        },
+        {
+          "german": "Bitte schickt uns eine Nachricht.",
+          "english": "Please send us a message."
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p04_g1",
+      "ruleHeadline": "Trennbare Verben — ein, ab, an, mit",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Verbs like {{de:einladen}}, {{de:abholen}}, {{de:anfangen}} and {{de:mitbringen}} are built from a small word and a normal verb. In a main clause the two parts separate: the verb keeps its place in position two and the small word travels to the end of the sentence. {{de:Wir laden Sofia ein.}} — the sentence is not finished until you hear {{de:ein}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wir laden alle Freunde ein. · Der Film fängt um acht Uhr an. · Ich hole dich ab. · Bringst du den Kuchen mit?\n"
+        },
+        {
+          "lang": "en",
+          "text": "When a modal verb takes over, the separable verb stays whole and moves to the end as an infinitive: {{de:Wir wollen Sofia abholen.}} The same happens after {{de:möchten}} and {{de:müssen}}. One verb in position two, one infinitive at the door — the prefix does not travel alone.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Watch the vowel in {{de:einladen}}: {{de:du lädst ein}} and {{de:er lädt ein}} change {{de:a}} to {{de:ä}}, exactly as they do without the prefix. The prefix is an extra piece, not a new verb.\n"
+        }
+      ],
+      "englishBridge": "English keeps the particle next to its verb (pick up); German sends it to the end of the clause.",
+      "targetSentenceGerman": "Marc und Anne laden alle Freunde ein.",
+      "targetSentenceEnglish": "Marc and Anne invite all their friends.",
+      "examples": [
+        {
+          "german": "ich lade ein",
+          "english": "I invite"
+        },
+        {
+          "german": "du lädst ein",
+          "english": "you invite"
+        },
+        {
+          "german": "er/sie lädt ein",
+          "english": "he/she invites"
+        },
+        {
+          "german": "wir laden ein",
+          "english": "we invite"
+        },
+        {
+          "german": "ihr ladet ein",
+          "english": "you invite (plural)"
+        },
+        {
+          "german": "sie/Sie laden ein",
+          "english": "they/you invite"
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Wir",
+        "solutionWords": [
+          "laden",
+          "Sofia",
+          "ein"
+        ],
+        "wordPool": [
+          "laden",
+          "Sofia",
+          "ein",
+          "lädt",
+          "ab",
+          "an"
+        ]
+      }
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p04_v1",
+      "title": "Einladen und organisieren",
+      "wordIds": [
+        "w_einladung",
+        "w_einladen",
+        "w_abholen",
+        "w_anfangen",
+        "w_mitbringen",
+        "w_mitkommen",
+        "w_anrufen",
+        "w_bahnhof",
+        "w_treffpunkt",
+        "w_regen",
+        "w_nachricht",
+        "w_ausflug",
+        "w_picknick",
+        "w_fahrrad"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 2,
+  "id": "p04",
+  "title": "So war das — Partizip II",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p04_g1",
+      "ruleHeadline": "Partizip II: -ieren und unregelmäßig",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Two groups of verbs refuse the {{de:ge-}}. The first is the large family on -ieren. They take the ending -t and nothing in front of it, so the infinitive loses its -en and gains a -t: {{de:studiert}}, {{de:telefoniert}}, {{de:recherchiert}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "studieren — studiert · telefonieren — telefoniert · recherchieren — recherchiert · trainieren — trainiert · besuchen — besucht · verkaufen — verkauft · verdienen — verdient\n"
+        },
+        {
+          "lang": "en",
+          "text": "The second group has a prefix already: be-, ver-, er-, ent-. None of them needs a second {{de:ge-}}, so these verbs take only the ending. The list above has three examples.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Irregular verbs do keep {{de:ge-}}, but the ending is {{de:-en}} and the stem often changes its vowel. No rule predicts that vowel, so the pairs below are the thing to learn, not a pattern to apply.\n"
+        },
+        {
+          "lang": "de",
+          "text": "finden — gefunden · treffen — getroffen · sehen — gesehen · sprechen — gesprochen · essen — gegessen · schreiben — geschrieben · nehmen — genommen\n"
+        }
+      ],
+      "englishBridge": "English irregular verbs change once, find to found. German changes the participle and keeps the ge- in front.",
+      "targetSentenceGerman": "Tina hat für ein Seminar recherchiert.",
+      "targetSentenceEnglish": "Tina did research for a seminar.",
+      "examples": [
+        {
+          "german": "Tina hat für ein Seminar recherchiert.",
+          "english": "Tina did research for a seminar."
+        },
+        {
+          "german": "Ich habe zwei Stunden telefoniert.",
+          "english": "I was on the phone for two hours."
+        },
+        {
+          "german": "Er hat in Mainz studiert.",
+          "english": "He studied in Mainz."
+        },
+        {
+          "german": "Wir haben den Schlüssel gefunden.",
+          "english": "We found the key."
+        },
+        {
+          "german": "Sie hat ihre Freundin getroffen.",
+          "english": "She met her friend."
+        },
+        {
+          "german": "Ich habe den Film gesehen.",
+          "english": "I saw the film."
+        },
+        {
+          "german": "Hast du mit ihr gesprochen?",
+          "english": "Did you speak to her?"
+        },
+        {
+          "german": "Wir haben um acht Uhr gegessen.",
+          "english": "We ate at eight."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p04_v1",
+      "title": "Verben und ihre Partizipien",
+      "wordIds": [
+        "w_studieren",
+        "w_telefonieren",
+        "w_recherchieren",
+        "w_finden",
+        "w_treffen",
+        "w_sehen",
+        "w_sprechen",
+        "w_essen",
+        "w_schreiben",
+        "w_nehmen"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p04_q1",
+      "points": 4,
+      "topic": "Partizip II",
+      "prompt": "Complete each sentence with the participle.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Three kinds of participle are mixed here. Before you write, ask which group the verb belongs to: -ieren (no ge-), irregular (ge- and -en), or a verb with be-, ver- or er- (no ge-).\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Ich habe gestern meine Freundin ___.",
+          "answers": [
+            "getroffen"
+          ],
+          "hint": "treffen"
+        },
+        {
+          "sentence": "Wir haben den ganzen Abend ___.",
+          "answers": [
+            "telefoniert"
+          ],
+          "hint": "telefonieren"
+        },
+        {
+          "sentence": "Er hat sein Handy nicht ___.",
+          "answers": [
+            "gefunden"
+          ],
+          "hint": "finden"
+        },
+        {
+          "sentence": "Sie hat drei Jahre in Wien ___.",
+          "answers": [
+            "studiert"
+          ],
+          "hint": "studieren"
+        },
+        {
+          "sentence": "Ich habe den Text ___.",
+          "answers": [
+            "geschrieben"
+          ],
+          "hint": "schreiben"
+        },
+        {
+          "sentence": "Wir haben um sieben Uhr ___.",
+          "answers": [
+            "gegessen"
+          ],
+          "hint": "essen"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p04_q2",
+      "points": 2,
+      "topic": "Partizip II der -ieren-Verben",
+      "passage": "Wir haben drei Stunden ___.",
+      "prompt": "Which form completes the sentence?",
+      "options": [
+        "telefoniert",
+        "getelefoniert",
+        "telefonieren"
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "Verbs on -ieren never take ge- in the participle. The ending -t is enough: telefoniert, studiert, recherchiert. The third option is the infinitive, which cannot stand at the end of a Perfekt sentence.\n",
+      "concept": {
+        "title": "Partizip II der -ieren-Verben",
+        "rule": "Verbs ending in -ieren build the participle with -t and no ge- in front. The ending alone marks them, and the infinitive keeps its stem.\n",
+        "exampleGerman": "Wir haben drei Stunden telefoniert.",
+        "exampleEnglish": "We were on the phone for three hours."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "p04_q3",
+      "points": 3,
+      "topic": "Satzstellung im Perfekt",
+      "prompt": "Put the sentence in the right order.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The time word at the front counts as position one, so the helping verb comes straight after it. The participle waits at the end, after the object.\n"
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Gestern",
+        "solutionWords": [
+          "habe",
+          "ich",
+          "sechs",
+          "Stunden",
+          "gelernt"
+        ],
+        "wordPool": [
+          "habe",
+          "ich",
+          "sechs",
+          "Stunden",
+          "gelernt",
+          "hat",
+          "geplant"
+        ]
+      }
+    }
+  ]
+}

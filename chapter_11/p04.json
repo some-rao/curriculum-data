@@ -1,0 +1,217 @@
+{
+  "id": "p04",
+  "title": "Komplimente und was gestern war",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p04_d1",
+      "headline": "Nachrichten unter dem Foto",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Andreas has posted a photo of his new T-shirt and his new hat. Under it his friends write what they think — one compliment, one honest opinion, one question about the price. Read the messages as a conversation, not as a test.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two things are worth noticing. First, every message about the past uses a participle: {{de:bestellt}}, {{de:angekommen}}, {{de:empfohlen}}. Second, a compliment in German is short. One sentence is enough, and it usually contains {{de:stehen}} or {{de:aussehen}}.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Susi",
+          "german": "Das T-Shirt ist super! Wo hast du es gekauft?",
+          "english": "The T-shirt is great! Where did you buy it?"
+        },
+        {
+          "speaker": "Andreas",
+          "german": "Ich habe es vorgestern im Internet bestellt. Es ist heute angekommen.",
+          "english": "I ordered it on the internet the day before yesterday. It arrived today."
+        },
+        {
+          "speaker": "Jana",
+          "german": "Ich habe das T-Shirt gefunden und Andreas empfohlen. Er hat es sofort gekauft.",
+          "english": "I found the T-shirt and recommended it to Andreas. He bought it right away."
+        },
+        {
+          "speaker": "Susi",
+          "german": "Ja, das hast du schon erzählt. Aber der Hut! Du siehst ohne Hut besser aus.",
+          "english": "Yes, you have already told us that. But the hat! You look better without a hat."
+        },
+        {
+          "speaker": "Andreas",
+          "german": "Gut, ich habe verstanden. Du findest den Hut doof.",
+          "english": "Fine, I have understood. You think the hat is silly."
+        },
+        {
+          "speaker": "Timo",
+          "german": "Wo hast du den Hut entdeckt? Hast du viel bezahlt?",
+          "english": "Where did you discover the hat? Did you pay a lot?"
+        },
+        {
+          "speaker": "Andreas",
+          "german": "29 Euro. Er hat im Internet gut ausgesehen.",
+          "english": "29 euros. It looked good on the internet."
+        },
+        {
+          "speaker": "Jana",
+          "german": "Der Hut steht dir gut. Sei nicht böse, Susi!",
+          "english": "The hat suits you. Don't be angry, Susi!"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p04_g1",
+      "ruleHeadline": "Partizip II — was gestern war",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "To say what happened, German does not add -ed to the verb the way English does. It builds a third form, the participle, and puts it at the end of the sentence after {{de:haben}} or {{de:sein}}: {{de:Ich habe ein T-Shirt gekauft.}}\n"
+        },
+        {
+          "lang": "en",
+          "text": "Regular verbs take {{de:ge-}} at the front and {{de:-t}} at the end: {{de:kaufen}} becomes {{de:gekauft}}. Verbs with the inseparable prefixes {{de:be-, emp-, ent-, er-, ge-, ver- and zer-}} keep their prefix and take no {{de:ge-}} at all. That is why the participle is {{de:bezahlt}}, and never a form with an extra {{de:ge-}} in front.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Separable verbs do the opposite. The prefix stays in front and {{de:ge-}} slips in between: {{de:einkaufen}} becomes {{de:eingekauft}}, {{de:anprobieren}} becomes {{de:anprobiert}}, {{de:umtauschen}} becomes {{de:umgetauscht}}. A few verbs change their vowel as well: {{de:finden}} becomes {{de:gefunden}}, {{de:tragen}} becomes {{de:getragen}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich habe das T-Shirt gekauft. · Ich habe es online bestellt. · Der Hut ist heute angekommen. · Ich habe die Jacke zurückgeschickt.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two of those sentences use {{de:sein}} instead of {{de:haben}}. Verbs of movement and change, such as {{de:ankommen}}, take {{de:ist}}. The participle still stands at the end; only the auxiliary changes.\n"
+        }
+      ],
+      "englishBridge": "English puts the past into one word (bought); German splits it into have plus a participle at the end.",
+      "targetSentenceGerman": "Ich habe das T-Shirt vorgestern bestellt, und es ist heute angekommen.",
+      "targetSentenceEnglish": "I ordered the T-shirt the day before yesterday, and it arrived today.",
+      "examples": [
+        {
+          "german": "kaufen → gekauft",
+          "english": "bought"
+        },
+        {
+          "german": "bezahlen → bezahlt",
+          "english": "paid"
+        },
+        {
+          "german": "bestellen → bestellt",
+          "english": "ordered"
+        },
+        {
+          "german": "empfehlen → empfohlen",
+          "english": "recommended"
+        },
+        {
+          "german": "erzählen → erzählt",
+          "english": "told"
+        },
+        {
+          "german": "einkaufen → eingekauft",
+          "english": "shopped"
+        },
+        {
+          "german": "anprobieren → anprobiert",
+          "english": "tried on"
+        },
+        {
+          "german": "umtauschen → umgetauscht",
+          "english": "exchanged"
+        },
+        {
+          "german": "ankommen → ist angekommen",
+          "english": "arrived"
+        },
+        {
+          "german": "aussehen → hat ausgesehen",
+          "english": "looked"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p04_v1",
+      "title": "Verben für gestern",
+      "wordIds": [
+        "w_bestellen",
+        "w_empfehlen",
+        "w_erzaehlen",
+        "w_zurueckschicken",
+        "w_umtauschen",
+        "w_ankommen",
+        "w_bekommen",
+        "w_verkaufen",
+        "w_mitbringen",
+        "w_bezahlen"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p04_q1",
+      "points": 4,
+      "topic": "Partizip II",
+      "prompt": "Put the verb into the participle.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Every sentence is about something that is already finished, so the auxiliary is given and only the participle is missing. Ask yourself two questions in order: does the verb have a separable prefix, and does it start with be-, emp-, ent-, er-, ver- or ge-?\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Ich habe die Jacke ___.",
+          "answers": [
+            "gekauft"
+          ],
+          "hint": "kaufen"
+        },
+        {
+          "sentence": "Jana hat mir den Pullover ___.",
+          "answers": [
+            "empfohlen"
+          ],
+          "hint": "empfehlen"
+        },
+        {
+          "sentence": "Wir haben am Samstag ___.",
+          "answers": [
+            "eingekauft"
+          ],
+          "hint": "einkaufen"
+        },
+        {
+          "sentence": "Der Mantel ist gestern ___.",
+          "answers": [
+            "angekommen"
+          ],
+          "hint": "ankommen"
+        },
+        {
+          "sentence": "Sie hat die Schuhe ___.",
+          "answers": [
+            "zurückgeschickt",
+            "zurueckgeschickt"
+          ],
+          "hint": "zurückschicken"
+        },
+        {
+          "sentence": "Ich habe die Hose ___.",
+          "answers": [
+            "umgetauscht"
+          ],
+          "hint": "umtauschen"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

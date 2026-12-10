@@ -1,0 +1,103 @@
+{
+  "id": "p08",
+  "title": "Unterwegs in Berlin",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p08_r1",
+      "headline": "Fünf Tipps für einen Tag in Berlin",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A city page in a magazine is a reading task with a hidden pattern: every tip belongs to a category — architecture, shoes, books, food, gifts. Before you read a single sentence, look at the categories. Then the tips become easy to sort.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The tips below are short on purpose. Each one tells you what the place is good for, not how old it is or who built it. Read them the way you would read a sign in the street: for the one piece of information you need.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two useful strategies when a word is missing: look for the part you know, and use the category to guess the rest. If a tip mentions {{de:Möbel}} and you are looking for a sofa, you do not need the whole sentence.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p08_ex1",
+      "title": "Fünf Orte, fünf Ideen",
+      "items": [
+        {
+          "german": "In den Hackeschen Höfen gibt es alte Architektur und kleine Geschäfte.",
+          "english": "In the Hackesche Höfe there is old architecture and small shops."
+        },
+        {
+          "german": "Ein Laden für Erfindungen verkauft praktische Dinge und Geschenke für Kinder.",
+          "english": "A shop for inventions sells practical things and gifts for children."
+        },
+        {
+          "german": "Im Museum für Kommunikation kann man Ausstellungen sehen.",
+          "english": "At the Museum for Communication you can see exhibitions."
+        },
+        {
+          "german": "Auf dem Markt am Maybachufer gibt es Essen und Blumen.",
+          "english": "At the market on Maybachufer there is food and flowers."
+        },
+        {
+          "german": "Im Buchladen um die Ecke finde ich Bücher über Berlin.",
+          "english": "In the bookshop around the corner I find books about Berlin."
+        },
+        {
+          "german": "Möbel kaufe ich im Secondhand-Laden.",
+          "english": "I buy furniture in the second-hand shop."
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p08_n1",
+      "title": "Notizen machen, nicht übersetzen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "When you read a list of places, do not translate every sentence. Give each tip a category in the margin — {{de:Architektur}}, {{de:Geschenke}}, {{de:Essen}} — and write a zero next to the ones that fit nothing. A zero is a real result: it tells you that this tip is not the answer to your question.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The same habit works with the exercises in this chapter. Read the task first, then the text, then look only for the line that decides the answer. Reading everything twice is slower and does not make you more accurate.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Architektur · Souvenirs · Schuhe · Bücher · Taschen · Bilder · Essen · Ausstellungen · Kleidung · Möbel\n"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p08_q1",
+      "points": 2,
+      "topic": "Eine Empfehlung verstehen",
+      "passage": "Sie suchen ein Geschenk für ein Kind und möchten nicht viel Geld ausgeben.",
+      "prompt": "Which tip helps you most?",
+      "options": [
+        "Ein Laden für Erfindungen verkauft Geschenke für Kinder.",
+        "Die Hackeschen Höfe sind ein altes Gebäude aus dem Jahr 1907.",
+        "Im Museum für Kommunikation gibt es Ausstellungen."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "Only the first option mentions both things you need: a gift and children. The other two are true statements about places, but neither answers the question you asked.\n",
+      "concept": {
+        "title": "Eine Empfehlung auswählen",
+        "rule": "Match the task to the tip, not the tip to the task. Find the sentence that contains the thing you want and the person it is for; a true sentence about the same city is still the wrong answer.\n",
+        "exampleGerman": "Ein Laden für Erfindungen verkauft Geschenke für Kinder.",
+        "exampleEnglish": "A shop for inventions sells gifts for children."
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

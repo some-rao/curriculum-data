@@ -12,16 +12,12 @@ bundled in the APK. Nothing here is ever stored in Firebase.
 manifest.json                  entry point: chapters[] + versions + remoteBaseUrl
 chapter_01/
   index.json                   chapter meta + section list (each with version)
-  s1_begruessung.json          one file per section = one ordered blocks[]
-  s2_satzbau.json
-  s3_aussprache.json
-  vocab.json                   full Stimmung-style word cards
+  p01.json … p10.json          one file per lesson page, in page order
+  vocab.json                   full word cards for the chapter
   exam.json                    Goethe-style blocks[] + saveable concepts
 chapter_02/
   index.json
-  s1_zeit.json
-  s2_essen.json
-  s3_zahlen.json
+  p01.json … p10.json
   vocab.json
   exam.json
 tools/validate.py              schema validator (CI runs this)
@@ -70,10 +66,10 @@ That split is the whole design, so it is worth being exact about:
 
 | Family | Variants | What it needs |
 |---|---|---|
-| `NOTE` | `TIP` `USAGE` `CULTURE` `MISTAKE` | `title`, `bodyEnglish` (optional `bodyGerman`) |
-| `LESSON_PAGE` | `DIALOGUE` `GRAMMAR` `VOCAB` `PRONUNCIATION` `READING` `ROLEPLAY` | `headline` + `bodyEnglish`/`bodyGerman`; or `turns: [{speaker, german, english}]` |
+| `NOTE` | `TIP` `USAGE` `CULTURE` `MISTAKE` | `title`, `bodyEnglish` or `paragraphs` |
+| `LESSON_PAGE` | `DIALOGUE` `GRAMMAR` `VOCAB` `PRONUNCIATION` `READING` `ROLEPLAY` | `headline` + `paragraphs`; or `turns: [{speaker, german, english}]` |
 | `EXAMPLES` | `PHRASE_LIST` `EXAMPLE_BOX` | `items: [{german, english}]` |
-| `GRAMMAR` | `RULE` | `ruleHeadline`, `explanationEnglish`, optional `englishBridge`, optional `builder` |
+| `GRAMMAR` | `RULE` | `ruleHeadline`, `explanationEnglish` or `paragraphs`, optional `englishBridge`, `examples`, `builder` |
 | `PATTERN` | `FORMULA` | `title`, `formula`, `examples` |
 | `BREAKDOWN` | `WORD_BY_WORD` | `sentenceGerman`, `tokens: [{token, english}]` |
 | `VOCAB` | `CARD_SET` | `wordIds` (must exist in this chapter's `vocab.json`) or inline `words` |
@@ -147,10 +143,12 @@ python3 tools/validate.py --root .
 
 ## Authoring workflow
 
-1. Branch off `main`: `git checkout -b content/chapter-03-s1`
+1. Branch off `main`: `git checkout -b content/a1-chapter-06`
 2. Copy `chapter_01/` as the structural template.
-3. Edit JSON, run `validate.py` locally.
-4. Open a PR — CI validates, maintainer reviews, merge to publish.
+3. Edit the JSON here, or author YAML in the app repo's `content/` and run
+   `python tools/content/build.py` — then copy the compiled output here.
+4. Run `python3 tools/validate.py --root .`, open a PR — CI validates,
+   maintainer reviews, merge to publish.
 
 ## Content style guide
 

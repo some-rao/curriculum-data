@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_09",
+  "title": "Kapitel 9 — Test",
+  "timeLimitMin": 12,
+  "passPercent": 70,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "q0_intro",
+      "headline": "Meine Wohnung",
+      "bodyGerman": "Ich wohne in einer WG. Unser Haus ist im Zentrum. Mein Zimmer ist hell, aber die Straße ist laut. Die Küche ist klein und dunkel. Aber ich bin gern hier: die Uni ist nah und meine Nachbarn sind nett. Am Wochenende sitze ich oft auf dem Balkon und lese.\n",
+      "bodyEnglish": "Read the short text, then answer the questions. Every question saves a concept you can review later.\n"
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q1",
+      "points": 2,
+      "topic": "sein + Adjektiv",
+      "passage": "Die Wohnung kostet 900 Euro. Jule und Ben können maximal 700 Euro zahlen.",
+      "prompt": "Which sentence gives the right verdict for Jule and Ben?",
+      "options": [
+        "Die Wohnung ist zu teuer.",
+        "Die Wohnung ist sehr günstig.",
+        "Die Wohnung ist nicht teuer."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The flat costs more than the limit, so it is too expensive for them. Sehr teuer would only say it is very expensive; zu teuer says it is beyond what they can pay.\n",
+      "concept": {
+        "title": "sein + Adjektiv — sehr und zu",
+        "rule": "After sein the adjective has no ending. Use sehr for a neutral \"very\" and zu when something is more than you want or can pay.\n",
+        "exampleGerman": "Die Wohnung ist zu teuer.",
+        "exampleEnglish": "The flat is too expensive."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q2",
+      "points": 4,
+      "topic": "Wohin? — in + Akkusativ",
+      "prompt": "Fill the gaps. Each sentence describes where something is going.",
+      "items": [
+        {
+          "sentence": "Ich stelle ___ Stuhl ins Wohnzimmer.",
+          "answers": [
+            "den"
+          ],
+          "hint": "der Stuhl"
+        },
+        {
+          "sentence": "Wir stellen ___ Sofa ins Wohnzimmer.",
+          "answers": [
+            "das"
+          ],
+          "hint": "das Sofa"
+        },
+        {
+          "sentence": "Sie stellt ___ Lampe in die Küche.",
+          "answers": [
+            "die"
+          ],
+          "hint": "die Lampe"
+        },
+        {
+          "sentence": "Wohin stellst du ___ Regal?",
+          "answers": [
+            "das"
+          ],
+          "hint": "das Regal"
+        }
+      ],
+      "concept": {
+        "title": "Wohin? — in + Akkusativ",
+        "rule": "A movement to a place takes in plus the accusative. Masculine der becomes den; neuter and feminine stay das and die.\n",
+        "exampleGerman": "Ich stelle den Stuhl ins Wohnzimmer.",
+        "exampleEnglish": "I put the chair in the living room."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q3",
+      "points": 4,
+      "topic": "Wo? — in + Dativ",
+      "prompt": "Fill the gaps. Each sentence describes where something already is.",
+      "items": [
+        {
+          "sentence": "Das Bild hängt an ___ Wand.",
+          "answers": [
+            "der"
+          ],
+          "hint": "die Wand"
+        },
+        {
+          "sentence": "Die Bücher stehen in ___ Regal.",
+          "answers": [
+            "dem"
+          ],
+          "hint": "das Regal"
+        },
+        {
+          "sentence": "Die Stühle stehen an ___ Tisch.",
+          "answers": [
+            "dem"
+          ],
+          "hint": "der Tisch"
+        },
+        {
+          "sentence": "Die Lampe hängt über ___ Sofa.",
+          "answers": [
+            "dem"
+          ],
+          "hint": "das Sofa"
+        }
+      ],
+      "concept": {
+        "title": "Wo? — in + Dativ",
+        "rule": "A position takes the dative: dem for masculine and neuter, der for feminine. Ask Wo? to check that nothing is moving.\n",
+        "exampleGerman": "Das Bild hängt an der Wand.",
+        "exampleEnglish": "The picture hangs on the wall."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "q4",
+      "points": 4,
+      "topic": "Räume und Möbel",
+      "prompt": "Match the German words with their English meanings.",
+      "pairs": [
+        {
+          "german": "die Küche",
+          "english": "kitchen"
+        },
+        {
+          "german": "der Herd",
+          "english": "cooker"
+        },
+        {
+          "german": "das Bett",
+          "english": "bed"
+        },
+        {
+          "german": "der Flur",
+          "english": "hallway"
+        },
+        {
+          "german": "hell",
+          "english": "bright"
+        },
+        {
+          "german": "zu teuer",
+          "english": "too expensive"
+        }
+      ],
+      "concept": {
+        "title": "Räume, Möbel und Adjektive",
+        "rule": "Learn each noun with its article. The article tells you which form the adjective and the preposition need later in the sentence.\n",
+        "exampleGerman": "Die Küche ist hell, aber der Flur ist dunkel.",
+        "exampleEnglish": "The kitchen is bright, but the hallway is dark."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "q5",
+      "points": 4,
+      "topic": "Wohin? — Wortstellung",
+      "prompt": "Put the sentence in order.",
+      "builder": {
+        "fixedPrefix": "Wir",
+        "solutionWords": [
+          "stellen",
+          "das",
+          "Sofa",
+          "ins",
+          "Wohnzimmer"
+        ],
+        "wordPool": [
+          "stellen",
+          "stellt",
+          "das",
+          "der",
+          "Sofa",
+          "ins",
+          "im",
+          "Wohnzimmer"
+        ]
+      },
+      "concept": {
+        "title": "Wohin? — Verb auf Platz zwei",
+        "rule": "In a statement the verb stays in position two. The place phrase with in plus accusative comes after the object.\n",
+        "exampleGerman": "Wir stellen das Sofa ins Wohnzimmer.",
+        "exampleEnglish": "We put the sofa in the living room."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q6",
+      "points": 2,
+      "topic": "Textverstehen — meine Wohnung",
+      "passage": "Ich wohne in einer WG. Unser Haus ist im Zentrum. Mein Zimmer ist hell, aber die Straße ist laut. Die Küche ist klein und dunkel.",
+      "prompt": "Which sentence about the flat is true?",
+      "options": [
+        "Das Zimmer ist hell, die Küche ist dunkel.",
+        "Das Zimmer ist dunkel, die Küche ist hell.",
+        "Das Zimmer und die Küche sind hell."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The text gives one quality per room: hell for the room, dunkel for the kitchen. The noise belongs to the street, not to the room's light.\n",
+      "concept": {
+        "title": "Beschreiben mit sein + Adjektiv",
+        "rule": "A description pairs each room with one adjective: Mein Zimmer ist hell. Die Küche ist dunkel. Keep the pairs short and separate.\n",
+        "exampleGerman": "Mein Zimmer ist hell, aber die Straße ist laut.",
+        "exampleEnglish": "My room is bright, but the street is noisy."
+      }
+    }
+  ]
+}

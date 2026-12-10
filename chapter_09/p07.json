@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "id": "p07",
+  "title": "Wer wohnt denn da?",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p07_r1",
+      "headline": "Fünf Wohnformen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Not every home is a flat in a big house. This page shows five ways of living, from a tower block to a half-timbered house. Read each text for two things: what the person likes about it, and what they do not mention with pleasure.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Im Hochhaus wohne ich ganz oben. Ich sehe die ganze Stadt. Die Wohnung ist klein, aber sehr schön. Am Abend ist es hier ruhig.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Das Loft ist groß und hat wenig Wände. Küche, Wohnzimmer und Schlafzimmer sind in einem Raum. Das ist modern und hell. Manchmal ist es laut, aber ich mag es.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wir wohnen in einem Reihenhaus mit Garten. Die Kinder spielen draußen. Die Nachbarn sind nett. Aber das Haus ist nicht im Zentrum, und ich fahre jeden Tag mit dem Auto.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Die Altbauwohnung ist im Zentrum. Die Decken sind hoch und die Türen sind alt. Es ist ruhig, aber im Winter ist es manchmal kalt.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Das Fachwerkhaus ist sehr alt. Die Zimmer und die Fenster sind klein. Aber das Haus ist sehr schön, und im Sommer ist es hier nicht so warm.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Now you have five pictures in words. A high-rise gives you a view and quiet evenings; a loft gives you space and few walls; a terraced house gives you a garden and neighbours; an old building gives you high ceilings and central rooms; a half-timbered house gives you character and small windows. The next page asks which of these you would choose.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "ganz oben",
+          "english": "right at the top"
+        },
+        {
+          "german": "wenig Wände",
+          "english": "few walls"
+        },
+        {
+          "german": "hohe Decken",
+          "english": "high ceilings"
+        },
+        {
+          "german": "Die Nachbarn sind nett.",
+          "english": "The neighbours are nice."
+        },
+        {
+          "german": "mit Garten",
+          "english": "with a garden"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p07_v1",
+      "title": "Wohnformen",
+      "wordIds": [
+        "w_hochhaus",
+        "w_loft",
+        "w_reihenhaus",
+        "w_altbauwohnung",
+        "w_fachwerkhaus",
+        "w_wg",
+        "w_nachbar",
+        "w_lage"
+      ]
+    }
+  ]
+}

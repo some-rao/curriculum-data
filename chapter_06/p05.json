@@ -1,0 +1,189 @@
+{
+  "id": "p05",
+  "title": "Im Restaurant bestellen",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p05_d1",
+      "headline": "Im Restaurant",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Jan and Leela meet after work. Leela is hungry, Jan is not, and the waiter has a question for each of them. Read the dialogue once and note two things: what each person orders, and who pays for the drinks.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Jan und Leela sind im Restaurant. Der Kellner kommt an den Tisch.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "die Speisekarte",
+          "english": "menu"
+        },
+        {
+          "german": "die Apfelsaftschorle",
+          "english": "apple juice spritzer"
+        },
+        {
+          "german": "der Salat",
+          "english": "salad"
+        },
+        {
+          "german": "die Pizza",
+          "english": "pizza"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Kellner",
+          "german": "Guten Abend! Was möchten Sie trinken?",
+          "english": "Good evening! What would you like to drink?"
+        },
+        {
+          "speaker": "Jan",
+          "german": "Für mich bitte eine Apfelsaftschorle.",
+          "english": "An apple juice spritzer for me, please."
+        },
+        {
+          "speaker": "Kellner",
+          "german": "Und für Sie?",
+          "english": "And for you?"
+        },
+        {
+          "speaker": "Leela",
+          "german": "Für mich bitte ein Wasser.",
+          "english": "A water for me, please."
+        },
+        {
+          "speaker": "Kellner",
+          "german": "Möchten Sie auch etwas essen?",
+          "english": "Would you like something to eat as well?"
+        },
+        {
+          "speaker": "Leela",
+          "german": "Ja, ich hätte gern einen Salat mit Käse.",
+          "english": "Yes, I would like a salad with cheese."
+        },
+        {
+          "speaker": "Jan",
+          "german": "Ich möchte nichts essen, danke.",
+          "english": "I do not want anything to eat, thank you."
+        },
+        {
+          "speaker": "Kellner",
+          "german": "Sehr gern. Und was trinken Sie noch?",
+          "english": "Certainly. And what else would you like to drink?"
+        },
+        {
+          "speaker": "Jan",
+          "german": "Noch ein Wasser, bitte — das ist für den Hund.",
+          "english": "Another water, please — that one is for the dog."
+        },
+        {
+          "speaker": "Leela",
+          "german": "Du hast einen Hund? Seit wann?",
+          "english": "You have a dog? Since when?"
+        },
+        {
+          "speaker": "Jan",
+          "german": "Seit drei Wochen. Er wartet draußen.",
+          "english": "For three weeks. He is waiting outside."
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p05_g1",
+      "ruleHeadline": "für mich, für dich — Personalpronomen im Akkusativ",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "After {{de:für}} the pronoun changes shape. {{de:ich}} becomes {{de:mich}}, {{de:du}} becomes {{de:dich}}, {{de:er}} becomes {{de:ihn}}. This is the accusative, the case of the person something is meant for. The plural forms are kinder: {{de:wir}} becomes {{de:uns}}, {{de:ihr}} becomes {{de:euch}}, and {{de:sie}} stays {{de:sie}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "für mich · für dich · für ihn · für sie · für uns · für euch · für sie · für Sie\n"
+        },
+        {
+          "lang": "en",
+          "text": "The same ending shows up on the article behind {{de:für}}. Masculine nouns take {{de:den}} or {{de:einen}}: {{de:für den Hund}}, {{de:für einen Salat}}. Feminine and neuter nouns do not change: {{de:für die Suppe}}, {{de:für das Kind}}. That is why the waiter can ask {{de:Für wen ist das Wasser?}} and the answer is {{de:Für den Hund}} or {{de:Für ihn}}.\n"
+        },
+        {
+          "lang": "en",
+          "text": "In a restaurant, {{de:für mich bitte …}} is the shortest polite order in the language. It works for a drink, a soup or a whole meal, and it keeps the sentence small enough to say while the waiter is still standing there.\n"
+        }
+      ],
+      "englishBridge": "English keeps for me and for him unchanged; German marks the object with mich, dich and ihn.",
+      "targetSentenceGerman": "Das Wasser ist für den Hund, nicht für mich.",
+      "targetSentenceEnglish": "The water is for the dog, not for me.",
+      "examples": [
+        {
+          "german": "für mich",
+          "english": "for me"
+        },
+        {
+          "german": "für dich",
+          "english": "for you (du)"
+        },
+        {
+          "german": "für ihn",
+          "english": "for him"
+        },
+        {
+          "german": "für sie",
+          "english": "for her"
+        },
+        {
+          "german": "für uns",
+          "english": "for us"
+        },
+        {
+          "german": "für euch",
+          "english": "for you (plural)"
+        },
+        {
+          "german": "für sie",
+          "english": "for them"
+        },
+        {
+          "german": "für Sie",
+          "english": "for you (polite)"
+        },
+        {
+          "german": "für den Hund",
+          "english": "for the dog"
+        },
+        {
+          "german": "für einen Salat",
+          "english": "for a salad"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p05_v1",
+      "title": "Im Restaurant",
+      "wordIds": [
+        "w_restaurant",
+        "w_speisekarte",
+        "w_bestellen",
+        "w_kellner",
+        "w_salat",
+        "w_suppe",
+        "w_pizza",
+        "w_apfelsaftschorle",
+        "w_wasser",
+        "w_hunger",
+        "w_durst",
+        "w_lecker"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

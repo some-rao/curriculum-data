@@ -1,0 +1,1332 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_08",
+  "words": [
+    {
+      "id": "w_gesund",
+      "word": "gesund",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ɡəˈzʊnt/",
+      "meaningsEnglish": [
+        "healthy"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "So, dass der Körper keine Krankheit hat.",
+      "exampleGerman": "Obst und Gemüse sind gesund.",
+      "exampleEnglish": "Fruit and vegetables are healthy.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_suessigkeiten",
+      "word": "Süßigkeiten",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Süßigkeiten",
+      "ipa": "/ˈzyːsɪçkaɪ̯tn̩/",
+      "meaningsEnglish": [
+        "sweets"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Süße Sachen wie Schokolade und Bonbons.",
+      "exampleGerman": "Ich esse weniger Süßigkeiten.",
+      "exampleEnglish": "I eat fewer sweets.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_joggen",
+      "word": "joggen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈdʒɔɡn̩/",
+      "meaningsEnglish": [
+        "to jog"
+      ],
+      "domainTags": [
+        "Sport"
+      ],
+      "definitionGerman": "Langsam und gleichmäßig laufen.",
+      "exampleGerman": "Ich jogge dreimal pro Woche.",
+      "exampleEnglish": "I jog three times a week.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_fitnessstudio",
+      "word": "Fitnessstudio",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Fitnessstudios",
+      "ipa": "/ˈfɪtnɛsˌʃtuːdi̯o/",
+      "meaningsEnglish": [
+        "gym"
+      ],
+      "domainTags": [
+        "Sport",
+        "Places"
+      ],
+      "definitionGerman": "Ein Ort, an dem man mit Geräten Sport macht.",
+      "exampleGerman": "Am Abend gehe ich ins Fitnessstudio.",
+      "exampleEnglish": "In the evening I go to the gym.",
+      "sectionIds": [
+        "p01",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_fruehstueck",
+      "word": "Frühstück",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Frühstücke",
+      "ipa": "/ˈfʁyːʃtʏk/",
+      "meaningsEnglish": [
+        "breakfast"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Das Essen am Morgen.",
+      "exampleGerman": "Zum Frühstück esse ich Müsli mit Obst.",
+      "exampleEnglish": "For breakfast I eat muesli with fruit.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_hunger",
+      "word": "Hunger",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "ipa": "/ˈhʊŋɐ/",
+      "meaningsEnglish": [
+        "hunger"
+      ],
+      "domainTags": [
+        "Food",
+        "Body"
+      ],
+      "definitionGerman": "Das Gefühl, wenn man essen muss.",
+      "exampleGerman": "Ich habe großen Hunger.",
+      "exampleEnglish": "I am very hungry.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_essen",
+      "word": "essen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈɛsn̩/",
+      "meaningsEnglish": [
+        "to eat"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Nahrung in den Mund nehmen und schlucken.",
+      "exampleGerman": "Am Mittag esse ich einen Salat.",
+      "exampleEnglish": "At midday I eat a salad.",
+      "sectionIds": [
+        "p01",
+        "p03",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_trinken",
+      "word": "trinken",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈtʁɪŋkn̩/",
+      "meaningsEnglish": [
+        "to drink"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Flüssigkeit in den Mund nehmen und schlucken.",
+      "exampleGerman": "Trink jeden Tag viel Wasser.",
+      "exampleEnglish": "Drink plenty of water every day.",
+      "sectionIds": [
+        "p01",
+        "p03",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_experiment",
+      "word": "Experiment",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Experimente",
+      "ipa": "/ɛkspeʁiˈmɛnt/",
+      "meaningsEnglish": [
+        "experiment"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "Ein Test über eine Zeit, um etwas Neues zu lernen.",
+      "exampleGerman": "Das Experiment dauert acht Wochen.",
+      "exampleEnglish": "The experiment lasts eight weeks.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_wichtig",
+      "word": "wichtig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈvɪçtɪç/",
+      "meaningsEnglish": [
+        "important"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "So, dass es viel bedeutet.",
+      "exampleGerman": "Sport ist wichtig für die Gesundheit.",
+      "exampleEnglish": "Sport is important for health.",
+      "sectionIds": [
+        "p02",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_langweilig",
+      "word": "langweilig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈlaŋvaɪ̯lɪç/",
+      "meaningsEnglish": [
+        "boring"
+      ],
+      "domainTags": [
+        "Feelings"
+      ],
+      "definitionGerman": "Nicht interessant.",
+      "exampleGerman": "Am Abend ist es manchmal langweilig.",
+      "exampleEnglish": "In the evening it is sometimes boring.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_gefaehrlich",
+      "word": "gefährlich",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ɡəˈfɛːɐ̯lɪç/",
+      "meaningsEnglish": [
+        "dangerous"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "So, dass es Schaden machen kann.",
+      "exampleGerman": "Zu viel Sport ist gefährlich.",
+      "exampleEnglish": "Too much sport is dangerous.",
+      "sectionIds": [
+        "p02",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_vermissen",
+      "word": "vermissen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/fɛɐ̯ˈmɪsn̩/",
+      "meaningsEnglish": [
+        "to miss"
+      ],
+      "domainTags": [
+        "Feelings"
+      ],
+      "definitionGerman": "Traurig sein, weil eine Person nicht da ist.",
+      "exampleGerman": "Meine Freunde vermissen mich am Abend.",
+      "exampleEnglish": "My friends miss me in the evening.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_muede",
+      "word": "müde",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈmyːdə/",
+      "meaningsEnglish": [
+        "tired"
+      ],
+      "domainTags": [
+        "Feelings",
+        "Health"
+      ],
+      "definitionGerman": "So, dass man schlafen möchte.",
+      "exampleGerman": "Am Abend bin ich müde.",
+      "exampleEnglish": "In the evening I am tired.",
+      "sectionIds": [
+        "p02",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_aufstehen",
+      "word": "aufstehen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈaʊ̯fˌʃteːən/",
+      "meaningsEnglish": [
+        "to get up"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Aus dem Bett kommen.",
+      "exampleGerman": "Ich stehe um sechs Uhr auf.",
+      "exampleEnglish": "I get up at six o'clock.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_anziehen",
+      "word": "anziehen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈantsiːən/",
+      "meaningsEnglish": [
+        "to put on"
+      ],
+      "domainTags": [
+        "Clothing"
+      ],
+      "definitionGerman": "Kleidung an den Körper tun.",
+      "exampleGerman": "Zieh die Sportschuhe an!",
+      "exampleEnglish": "Put your trainers on!",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_laufen",
+      "word": "laufen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈlaʊ̯fn̩/",
+      "meaningsEnglish": [
+        "to run",
+        "to walk"
+      ],
+      "domainTags": [
+        "Sport"
+      ],
+      "definitionGerman": "Sich schnell mit den Beinen bewegen.",
+      "exampleGerman": "Lauf zehn Minuten!",
+      "exampleEnglish": "Run for ten minutes!",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_rausgehen",
+      "word": "rausgehen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈʁaʊ̯sˌɡeːən/",
+      "meaningsEnglish": [
+        "to go outside"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Nach draußen gehen.",
+      "exampleGerman": "Geh raus an die frische Luft!",
+      "exampleEnglish": "Go outside into the fresh air!",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_holen",
+      "word": "holen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈhoːlən/",
+      "meaningsEnglish": [
+        "to fetch",
+        "to get"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Etwas nehmen und zu einer Person bringen.",
+      "exampleGerman": "Hol ein Glas Wasser!",
+      "exampleEnglish": "Fetch a glass of water!",
+      "sectionIds": [
+        "p03",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_fenster",
+      "word": "Fenster",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Fenster",
+      "ipa": "/ˈfɛnstɐ/",
+      "meaningsEnglish": [
+        "window"
+      ],
+      "domainTags": [
+        "Places"
+      ],
+      "definitionGerman": "Die Öffnung in der Wand mit Glas.",
+      "exampleGerman": "Mach bitte das Fenster auf!",
+      "exampleEnglish": "Please open the window!",
+      "sectionIds": [
+        "p03",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_sportschuhe",
+      "word": "Sportschuhe",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Sportschuhe",
+      "ipa": "/ˈʃpɔʁtʃuːə/",
+      "meaningsEnglish": [
+        "trainers",
+        "sports shoes"
+      ],
+      "domainTags": [
+        "Clothing",
+        "Sport"
+      ],
+      "definitionGerman": "Schuhe für den Sport.",
+      "exampleGerman": "Zieh die Sportschuhe an!",
+      "exampleEnglish": "Put your trainers on!",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_kopf",
+      "word": "Kopf",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Köpfe",
+      "ipa": "/kɔp͡f/",
+      "meaningsEnglish": [
+        "head"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Der obere Teil des Körpers.",
+      "exampleGerman": "Mein Kopf tut weh.",
+      "exampleEnglish": "My head hurts.",
+      "sectionIds": [
+        "p04",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_hals",
+      "word": "Hals",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Hälse",
+      "ipa": "/hals/",
+      "meaningsEnglish": [
+        "neck",
+        "throat"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Der Teil zwischen Kopf und Körper.",
+      "exampleGerman": "Mein Hals tut weh.",
+      "exampleEnglish": "My throat hurts.",
+      "sectionIds": [
+        "p04",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_ruecken",
+      "word": "Rücken",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Rücken",
+      "ipa": "/ˈʁʏkn̩/",
+      "meaningsEnglish": [
+        "back"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Die hintere Seite des Körpers.",
+      "exampleGerman": "Mein Rücken tut weh.",
+      "exampleEnglish": "My back hurts.",
+      "sectionIds": [
+        "p04",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_bauch",
+      "word": "Bauch",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Bäuche",
+      "ipa": "/baʊ̯x/",
+      "meaningsEnglish": [
+        "stomach",
+        "belly"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Der vordere Teil des Körpers unten.",
+      "exampleGerman": "Ich habe Bauchschmerzen.",
+      "exampleEnglish": "I have stomach ache.",
+      "sectionIds": [
+        "p04",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_arm",
+      "word": "Arm",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Arme",
+      "ipa": "/aʁm/",
+      "meaningsEnglish": [
+        "arm"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Der Körperteil zwischen Schulter und Hand.",
+      "exampleGerman": "Ich kann den Arm nicht bewegen.",
+      "exampleEnglish": "I cannot move my arm.",
+      "sectionIds": [
+        "p04",
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_hand",
+      "word": "Hand",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Hände",
+      "ipa": "/hant/",
+      "meaningsEnglish": [
+        "hand"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Der Körperteil am Ende des Arms.",
+      "exampleGerman": "Wasch dir die Hände!",
+      "exampleEnglish": "Wash your hands!",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_bein",
+      "word": "Bein",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Beine",
+      "ipa": "/baɪ̯n/",
+      "meaningsEnglish": [
+        "leg"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Der Körperteil zum Gehen.",
+      "exampleGerman": "Sie darf das Bein nur wenig bewegen.",
+      "exampleEnglish": "She may only move her leg a little.",
+      "sectionIds": [
+        "p04",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_knie",
+      "word": "Knie",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Knie",
+      "ipa": "/kniː/",
+      "meaningsEnglish": [
+        "knee"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Der Körperteil in der Mitte des Beins.",
+      "exampleGerman": "Mein Knie ist verletzt.",
+      "exampleEnglish": "My knee is injured.",
+      "sectionIds": [
+        "p04",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_groesse",
+      "word": "Größe",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Größen",
+      "ipa": "/ˈɡʁøːsə/",
+      "meaningsEnglish": [
+        "height",
+        "size"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Wie groß jemand oder etwas ist.",
+      "exampleGerman": "Wie ist deine Größe?",
+      "exampleEnglish": "What is your height?",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_gewicht",
+      "word": "Gewicht",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Gewichte",
+      "ipa": "/ɡəˈvɪçt/",
+      "meaningsEnglish": [
+        "weight"
+      ],
+      "domainTags": [
+        "Body"
+      ],
+      "definitionGerman": "Wie schwer jemand oder etwas ist.",
+      "exampleGerman": "Mein Gewicht ist siebzig Kilo.",
+      "exampleEnglish": "My weight is seventy kilos.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_unfall",
+      "word": "Unfall",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Unfälle",
+      "ipa": "/ˈʊnfal/",
+      "meaningsEnglish": [
+        "accident"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "Etwas Schlimmes, das plötzlich passiert.",
+      "exampleGerman": "Ich hatte einen Unfall mit dem Fahrrad.",
+      "exampleEnglish": "I had an accident with my bike.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_verletzt",
+      "word": "verletzt",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/fɛɐ̯ˈlɛt͡st/",
+      "meaningsEnglish": [
+        "injured"
+      ],
+      "domainTags": [
+        "Health",
+        "Body"
+      ],
+      "definitionGerman": "So, dass ein Körperteil kaputt ist und weh tut.",
+      "exampleGerman": "Mein Knie ist verletzt.",
+      "exampleEnglish": "My knee is injured.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_wunde",
+      "word": "Wunde",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Wunden",
+      "ipa": "/ˈvʊndə/",
+      "meaningsEnglish": [
+        "wound"
+      ],
+      "domainTags": [
+        "Health",
+        "Body"
+      ],
+      "definitionGerman": "Eine kleine Verletzung auf der Haut.",
+      "exampleGerman": "Die Wunde muss sauber sein.",
+      "exampleEnglish": "The wound must be clean.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_verband",
+      "word": "Verband",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Verbände",
+      "ipa": "/fɛɐ̯ˈbant/",
+      "meaningsEnglish": [
+        "bandage",
+        "dressing"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "Ein Tuch um eine Verletzung.",
+      "exampleGerman": "Die Ärztin macht einen Verband.",
+      "exampleEnglish": "The doctor puts on a bandage.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_salbe",
+      "word": "Salbe",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Salben",
+      "ipa": "/ˈzalbm̩/",
+      "meaningsEnglish": [
+        "ointment"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "Eine Creme für die Haut.",
+      "exampleGerman": "Ich hole die Salbe aus der Apotheke.",
+      "exampleEnglish": "I get the ointment from the pharmacy.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_rezept",
+      "word": "Rezept",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Rezepte",
+      "ipa": "/ʁeˈt͡sɛpt/",
+      "meaningsEnglish": [
+        "prescription",
+        "recipe"
+      ],
+      "domainTags": [
+        "Health",
+        "Food"
+      ],
+      "definitionGerman": "Ein Papier vom Arzt für Medikamente.",
+      "exampleGerman": "Sie bekommt ein Rezept für eine Salbe.",
+      "exampleEnglish": "She gets a prescription for an ointment.",
+      "sectionIds": [
+        "p05",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_apotheke",
+      "word": "Apotheke",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Apotheken",
+      "ipa": "/apoˈteːkə/",
+      "meaningsEnglish": [
+        "pharmacy"
+      ],
+      "domainTags": [
+        "Health",
+        "Places"
+      ],
+      "definitionGerman": "Ein Geschäft für Medikamente.",
+      "exampleGerman": "Die Apotheke ist neben dem Arzt.",
+      "exampleEnglish": "The pharmacy is next to the doctor's.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_bewegen",
+      "word": "bewegen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/bəˈveːɡn̩/",
+      "meaningsEnglish": [
+        "to move"
+      ],
+      "domainTags": [
+        "Body",
+        "Health"
+      ],
+      "definitionGerman": "Den Körper oder ein Körperteil in eine andere Position bringen.",
+      "exampleGerman": "Bewegen Sie das Bein nur wenig!",
+      "exampleEnglish": "Only move your leg a little!",
+      "sectionIds": [
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_arzt",
+      "word": "Arzt",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Ärzte",
+      "ipa": "/aːɐ̯t͡st/",
+      "meaningsEnglish": [
+        "doctor"
+      ],
+      "domainTags": [
+        "Health",
+        "Jobs"
+      ],
+      "definitionGerman": "Eine Person, die kranke Menschen untersucht.",
+      "exampleGerman": "Ich gehe zum Arzt.",
+      "exampleEnglish": "I am going to the doctor.",
+      "sectionIds": [
+        "p06",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_krank",
+      "word": "krank",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/kʁaŋk/",
+      "meaningsEnglish": [
+        "ill",
+        "sick"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "So, dass der Körper nicht gesund ist.",
+      "exampleGerman": "Ich bin krank und bleibe zu Hause.",
+      "exampleEnglish": "I am ill and staying at home.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_fieber",
+      "word": "Fieber",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "ipa": "/ˈfiːbɐ/",
+      "meaningsEnglish": [
+        "fever"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "Sehr hohe Temperatur im Körper.",
+      "exampleGerman": "Er hat Fieber.",
+      "exampleEnglish": "He has a fever.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_husten",
+      "word": "husten",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈhuːstn̩/",
+      "meaningsEnglish": [
+        "to cough"
+      ],
+      "domainTags": [
+        "Health",
+        "Body"
+      ],
+      "definitionGerman": "Luft schnell und laut aus dem Hals stoßen.",
+      "exampleGerman": "Sie hustet jeden Abend.",
+      "exampleEnglish": "She coughs every evening.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_schmerzen",
+      "word": "Schmerzen",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Schmerzen",
+      "ipa": "/ˈʃmɛʁt͡sn̩/",
+      "meaningsEnglish": [
+        "pain"
+      ],
+      "domainTags": [
+        "Health",
+        "Body"
+      ],
+      "definitionGerman": "Ein starkes Gefühl im Körper, wenn etwas verletzt ist.",
+      "exampleGerman": "Haben Sie Schmerzen?",
+      "exampleEnglish": "Do you have pain?",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_tablette",
+      "word": "Tablette",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Tabletten",
+      "ipa": "/taˈblɛtə/",
+      "meaningsEnglish": [
+        "tablet",
+        "pill"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "Ein kleines Medikament zum Schlucken.",
+      "exampleGerman": "Nehmen Sie zwei Tabletten am Tag.",
+      "exampleEnglish": "Take two tablets a day.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_rauchen",
+      "word": "rauchen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈʁaʊ̯xn̩/",
+      "meaningsEnglish": [
+        "to smoke"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "Tabak mit Feuer in den Mund nehmen.",
+      "exampleGerman": "Sie dürfen nicht rauchen.",
+      "exampleEnglish": "You are not allowed to smoke.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_krankenhaus",
+      "word": "Krankenhaus",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Krankenhäuser",
+      "ipa": "/ˈkʁaŋkn̩ˌhaʊ̯s/",
+      "meaningsEnglish": [
+        "hospital"
+      ],
+      "domainTags": [
+        "Health",
+        "Places"
+      ],
+      "definitionGerman": "Ein großes Haus für kranke Menschen.",
+      "exampleGerman": "Er muss ins Krankenhaus gehen.",
+      "exampleEnglish": "He has to go to hospital.",
+      "sectionIds": [
+        "p06",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_hausmittel",
+      "word": "Hausmittel",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Hausmittel",
+      "ipa": "/ˈhaʊ̯sˌmɪtl̩/",
+      "meaningsEnglish": [
+        "home remedy"
+      ],
+      "domainTags": [
+        "Health"
+      ],
+      "definitionGerman": "Ein einfaches Mittel gegen Krankheit, oft aus der Küche.",
+      "exampleGerman": "Meine Oma kennt viele Hausmittel.",
+      "exampleEnglish": "My grandma knows many home remedies.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_honig",
+      "word": "Honig",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "ipa": "/ˈhoːnɪç/",
+      "meaningsEnglish": [
+        "honey"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Ein süßes Produkt von Bienen.",
+      "exampleGerman": "Ich trinke heiße Milch mit Honig.",
+      "exampleEnglish": "I drink hot milk with honey.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_tee",
+      "word": "Tee",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Tees",
+      "ipa": "/teː/",
+      "meaningsEnglish": [
+        "tea"
+      ],
+      "domainTags": [
+        "Food",
+        "Health"
+      ],
+      "definitionGerman": "Ein heißes Getränk aus Blättern.",
+      "exampleGerman": "Trink viel Tee!",
+      "exampleEnglish": "Drink plenty of tea!",
+      "sectionIds": [
+        "p06",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_zwiebel",
+      "word": "Zwiebel",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Zwiebeln",
+      "ipa": "/ˈt͡sviːbl̩/",
+      "meaningsEnglish": [
+        "onion"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Ein Gemüse mit einer starken Haut, außen braun.",
+      "exampleGerman": "Für die Suppe brauchst du eine Zwiebel.",
+      "exampleEnglish": "For the soup you need an onion.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_tipp",
+      "word": "Tipp",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Tipps",
+      "ipa": "/tɪp/",
+      "meaningsEnglish": [
+        "tip",
+        "piece of advice"
+      ],
+      "domainTags": [
+        "Health",
+        "Communication"
+      ],
+      "definitionGerman": "Ein kleiner Rat, der hilft.",
+      "exampleGerman": "Hast du einen Tipp gegen Kopfschmerzen?",
+      "exampleEnglish": "Do you have a tip for headaches?",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_beruf",
+      "word": "Beruf",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Berufe",
+      "ipa": "/bəˈʁuːf/",
+      "meaningsEnglish": [
+        "profession",
+        "job"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Die Arbeit, die man gelernt hat.",
+      "exampleGerman": "Was ist dein Beruf?",
+      "exampleEnglish": "What is your job?",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_krankenpfleger",
+      "word": "Krankenpfleger",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Krankenpfleger",
+      "ipa": "/ˈkʁaŋkn̩ˌp͡flɛːɡɐ/",
+      "meaningsEnglish": [
+        "nurse"
+      ],
+      "domainTags": [
+        "Jobs",
+        "Health"
+      ],
+      "definitionGerman": "Eine Person, die kranken Menschen im Krankenhaus hilft.",
+      "exampleGerman": "Der Krankenpfleger wechselt die Verbände.",
+      "exampleEnglish": "The nurse changes the bandages.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_notarzt",
+      "word": "Notarzt",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Notärzte",
+      "ipa": "/ˈnoːtˌʔaːɐ̯t͡st/",
+      "meaningsEnglish": [
+        "emergency doctor"
+      ],
+      "domainTags": [
+        "Jobs",
+        "Health"
+      ],
+      "definitionGerman": "Ein Arzt, der schnell bei einem Unfall hilft.",
+      "exampleGerman": "Der Notarzt kommt sofort.",
+      "exampleEnglish": "The emergency doctor comes immediately.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_physiotherapeut",
+      "word": "Physiotherapeut",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Physiotherapeuten",
+      "ipa": "/fyzi̯oteʁaˈpɔɪ̯t/",
+      "meaningsEnglish": [
+        "physiotherapist"
+      ],
+      "domainTags": [
+        "Jobs",
+        "Health"
+      ],
+      "definitionGerman": "Eine Person, die mit Patienten Übungen macht.",
+      "exampleGerman": "Der Physiotherapeut zeigt mir Übungen für den Rücken.",
+      "exampleEnglish": "The physiotherapist shows me exercises for my back.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_kissen",
+      "word": "Kissen",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Kissen",
+      "ipa": "/ˈkɪsn̩/",
+      "meaningsEnglish": [
+        "cushion",
+        "pillow"
+      ],
+      "domainTags": [
+        "Home"
+      ],
+      "definitionGerman": "Ein weiches Ding für den Kopf im Bett oder auf dem Sofa.",
+      "exampleGerman": "Hol mir bitte ein Kissen!",
+      "exampleEnglish": "Please fetch me a cushion!",
+      "sectionIds": [
+        "p09"
+      ]
+    },
+    {
+      "id": "w_decke",
+      "word": "Decke",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Decken",
+      "ipa": "/ˈdɛkə/",
+      "meaningsEnglish": [
+        "blanket"
+      ],
+      "domainTags": [
+        "Home"
+      ],
+      "definitionGerman": "Eine warme Sache für den Körper.",
+      "exampleGerman": "Max holt eine Decke.",
+      "exampleEnglish": "Max fetches a blanket.",
+      "sectionIds": [
+        "p09"
+      ]
+    },
+    {
+      "id": "w_zeitschrift",
+      "word": "Zeitschrift",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Zeitschriften",
+      "ipa": "/ˈt͡saɪ̯tˌʃʁɪft/",
+      "meaningsEnglish": [
+        "magazine"
+      ],
+      "domainTags": [
+        "Leisure"
+      ],
+      "definitionGerman": "Ein Heft mit Bildern und Texten, das regelmäßig kommt.",
+      "exampleGerman": "Anna bringt Luca eine Zeitschrift.",
+      "exampleEnglish": "Anna brings Luca a magazine.",
+      "sectionIds": [
+        "p09"
+      ]
+    },
+    {
+      "id": "w_helfen",
+      "word": "helfen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈhɛlfn̩/",
+      "meaningsEnglish": [
+        "to help"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Für eine Person etwas tun, damit sie es leichter hat.",
+      "exampleGerman": "Die Freunde helfen Luca.",
+      "exampleEnglish": "The friends help Luca.",
+      "sectionIds": [
+        "p09"
+      ]
+    }
+  ]
+}

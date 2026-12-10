@@ -1,0 +1,1295 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_07",
+  "words": [
+    {
+      "id": "w_arbeit",
+      "word": "Arbeit",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Arbeiten",
+      "ipa": "/ˈaʁbaɪ̯t/",
+      "meaningsEnglish": [
+        "work",
+        "job"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Das, was man beruflich macht.",
+      "exampleGerman": "Meine Arbeit beginnt um acht Uhr.",
+      "exampleEnglish": "My work starts at eight.",
+      "sectionIds": [
+        "p01",
+        "p10"
+      ]
+    },
+    {
+      "id": "w_firma",
+      "word": "Firma",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Firmen",
+      "ipa": "/ˈfɪʁma/",
+      "meaningsEnglish": [
+        "company",
+        "firm"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Ein Betrieb, in dem Menschen arbeiten.",
+      "exampleGerman": "Die Firma ist klein, aber es ist immer viel los.",
+      "exampleEnglish": "The company is small, but there is always a lot going on.",
+      "sectionIds": [
+        "p01",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_buero",
+      "word": "Büro",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Büros",
+      "ipa": "/byˈʁoː/",
+      "meaningsEnglish": [
+        "office"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Ein Raum, in dem man am Schreibtisch arbeitet.",
+      "exampleGerman": "Um halb acht bin ich im Büro.",
+      "exampleEnglish": "At half past seven I am in the office.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_kollege",
+      "word": "Kollege",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Kollegen",
+      "ipa": "/kɔˈleːɡə/",
+      "meaningsEnglish": [
+        "colleague (male)"
+      ],
+      "domainTags": [
+        "Work",
+        "People"
+      ],
+      "definitionGerman": "Ein Mann, der mit Ihnen in derselben Firma arbeitet.",
+      "exampleGerman": "Mein Kollege erklärt mir die Datei.",
+      "exampleEnglish": "My colleague explains the file to me.",
+      "sectionIds": [
+        "p01",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_kollegin",
+      "word": "Kollegin",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Kolleginnen",
+      "ipa": "/kɔˈleːɡɪn/",
+      "meaningsEnglish": [
+        "colleague (female)"
+      ],
+      "domainTags": [
+        "Work",
+        "People"
+      ],
+      "definitionGerman": "Eine Frau, die mit Ihnen in derselben Firma arbeitet.",
+      "exampleGerman": "Ich grüße eine Kollegin.",
+      "exampleEnglish": "I greet a colleague.",
+      "sectionIds": [
+        "p01",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_chef",
+      "word": "Chef",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Chefs",
+      "ipa": "/ʃɛf/",
+      "meaningsEnglish": [
+        "boss (male)"
+      ],
+      "domainTags": [
+        "Work",
+        "People"
+      ],
+      "definitionGerman": "Der Mann, der in einer Firma bestimmt, was gemacht wird.",
+      "exampleGerman": "Ich gehe zum Chef.",
+      "exampleEnglish": "I am going to the boss.",
+      "sectionIds": [
+        "p04",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_chefin",
+      "word": "Chefin",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Chefinnen",
+      "ipa": "/ˈʃɛfɪn/",
+      "meaningsEnglish": [
+        "boss (female)"
+      ],
+      "domainTags": [
+        "Work",
+        "People"
+      ],
+      "definitionGerman": "Die Frau, die in einer Firma bestimmt, was gemacht wird.",
+      "exampleGerman": "Sie spricht mit der Chefin.",
+      "exampleEnglish": "She is speaking to the boss.",
+      "sectionIds": [
+        "p04",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_praktikum",
+      "word": "Praktikum",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Praktika",
+      "ipa": "/ˈpʁaktikʊm/",
+      "meaningsEnglish": [
+        "internship",
+        "work placement"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Eine Zeit, in der man in einer Firma arbeitet, um den Beruf zu lernen.",
+      "exampleGerman": "Laura macht ein Praktikum in Köln.",
+      "exampleEnglish": "Laura is doing an internship in Cologne.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_termin",
+      "word": "Termin",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Termine",
+      "ipa": "/tɛʁˈmiːn/",
+      "meaningsEnglish": [
+        "appointment"
+      ],
+      "domainTags": [
+        "Work",
+        "Time"
+      ],
+      "definitionGerman": "Eine feste Zeit, zu der man jemanden trifft.",
+      "exampleGerman": "Wir haben einen Termin bei der Firma Pohl.",
+      "exampleEnglish": "We have an appointment at the Pohl company.",
+      "sectionIds": [
+        "p02",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_besprechung",
+      "word": "Besprechung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Besprechungen",
+      "ipa": "/bəˈʃpʁɛçʊŋ/",
+      "meaningsEnglish": [
+        "meeting",
+        "discussion"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Ein Treffen, bei dem Menschen über die Arbeit sprechen.",
+      "exampleGerman": "Am Vormittag haben wir eine Besprechung.",
+      "exampleEnglish": "In the morning we have a meeting.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_pause",
+      "word": "Pause",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Pausen",
+      "ipa": "/ˈpaʊ̯zə/",
+      "meaningsEnglish": [
+        "break"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Eine kurze Zeit, in der man nicht arbeitet.",
+      "exampleGerman": "Um zehn mache ich eine Pause.",
+      "exampleEnglish": "At ten I take a break.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_paket",
+      "word": "Paket",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Pakete",
+      "ipa": "/paˈkeːt/",
+      "meaningsEnglish": [
+        "parcel",
+        "package"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Etwas, das in Papier oder Karton verpackt ist.",
+      "exampleGerman": "Adnan nimmt ein Paket an.",
+      "exampleEnglish": "Adnan accepts a parcel.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_kindergarten",
+      "word": "Kindergarten",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Kindergärten",
+      "ipa": "/ˈkɪndɐɡaʁtn̩/",
+      "meaningsEnglish": [
+        "kindergarten",
+        "nursery"
+      ],
+      "domainTags": [
+        "Family",
+        "Places"
+      ],
+      "definitionGerman": "Ein Ort, an dem kleine Kinder tagsüber spielen und lernen.",
+      "exampleGerman": "Er bringt das Kind in den Kindergarten.",
+      "exampleEnglish": "He takes the child to kindergarten.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_kunde",
+      "word": "Kunde",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Kunden",
+      "ipa": "/ˈkʊndə/",
+      "meaningsEnglish": [
+        "customer",
+        "client"
+      ],
+      "domainTags": [
+        "Work",
+        "People"
+      ],
+      "definitionGerman": "Eine Person, die bei einer Firma etwas kauft.",
+      "exampleGerman": "Sie telefoniert mit einem Kunden.",
+      "exampleEnglish": "She is on the phone with a customer.",
+      "sectionIds": [
+        "p03",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_bank",
+      "word": "Bank",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Banken",
+      "ipa": "/baŋk/",
+      "meaningsEnglish": [
+        "bank"
+      ],
+      "domainTags": [
+        "Places"
+      ],
+      "definitionGerman": "Ein Ort, an dem man Geld bekommt oder Geld bringt.",
+      "exampleGerman": "Ich muss zur Bank gehen.",
+      "exampleEnglish": "I have to go to the bank.",
+      "sectionIds": [
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_post",
+      "word": "Post",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "ipa": "/pɔst/",
+      "meaningsEnglish": [
+        "post office",
+        "mail"
+      ],
+      "domainTags": [
+        "Places"
+      ],
+      "definitionGerman": "Ein Ort, an dem man Briefe und Pakete abgibt.",
+      "exampleGerman": "Danach gehe ich zur Post.",
+      "exampleEnglish": "After that I am going to the post office.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_bahnhof",
+      "word": "Bahnhof",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Bahnhöfe",
+      "ipa": "/ˈbaːnhoːf/",
+      "meaningsEnglish": [
+        "train station"
+      ],
+      "domainTags": [
+        "Places"
+      ],
+      "definitionGerman": "Ein Ort, an dem Züge fahren und halten.",
+      "exampleGerman": "Wir fahren zum Bahnhof.",
+      "exampleEnglish": "We are driving to the station.",
+      "sectionIds": [
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_brief",
+      "word": "Brief",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Briefe",
+      "ipa": "/bʁiːf/",
+      "meaningsEnglish": [
+        "letter"
+      ],
+      "domainTags": [
+        "Letters"
+      ],
+      "definitionGerman": "Eine schriftliche Nachricht, die man in einem Umschlag schickt.",
+      "exampleGerman": "Der Brief ist von Frau Arends.",
+      "exampleEnglish": "The letter is from Ms Arends.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_anrede",
+      "word": "Anrede",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Anreden",
+      "ipa": "/ˈanʁeːdə/",
+      "meaningsEnglish": [
+        "salutation",
+        "form of address"
+      ],
+      "domainTags": [
+        "Letters"
+      ],
+      "definitionGerman": "Die Worte am Anfang eines Briefes, mit denen man die Person anspricht.",
+      "exampleGerman": "Die Anrede steht oben im Brief.",
+      "exampleEnglish": "The salutation is at the top of the letter.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_betreff",
+      "word": "Betreff",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "ipa": "/bəˈtʁɛf/",
+      "meaningsEnglish": [
+        "subject line"
+      ],
+      "domainTags": [
+        "Letters"
+      ],
+      "definitionGerman": "Die kurze Zeile, die sagt, worum es in dem Brief geht.",
+      "exampleGerman": "Der Betreff sagt, worum es geht.",
+      "exampleEnglish": "The subject line says what it is about.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_gruss",
+      "word": "Gruß",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Grüße",
+      "ipa": "/ɡʁuːs/",
+      "meaningsEnglish": [
+        "greeting",
+        "closing"
+      ],
+      "domainTags": [
+        "Letters"
+      ],
+      "definitionGerman": "Die Worte am Ende eines Briefes, zum Beispiel »Viele Grüße«.",
+      "exampleGerman": "Mit freundlichen Grüßen endet der Brief.",
+      "exampleEnglish": "The letter ends with kind regards.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_unterschrift",
+      "word": "Unterschrift",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Unterschriften",
+      "ipa": "/ˈʊntɐʃʁɪft/",
+      "meaningsEnglish": [
+        "signature"
+      ],
+      "domainTags": [
+        "Letters"
+      ],
+      "definitionGerman": "Der eigene Name, den man mit der Hand unter einen Brief schreibt.",
+      "exampleGerman": "Die Unterschrift steht unten.",
+      "exampleEnglish": "The signature is at the bottom.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_adresse",
+      "word": "Adresse",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Adressen",
+      "ipa": "/aˈdʁɛsə/",
+      "meaningsEnglish": [
+        "address"
+      ],
+      "domainTags": [
+        "Letters"
+      ],
+      "definitionGerman": "Straße, Hausnummer und Stadt, wo jemand wohnt.",
+      "exampleGerman": "Die Adresse steht oben links.",
+      "exampleEnglish": "The address is at the top left.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_datum",
+      "word": "Datum",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Daten",
+      "ipa": "/ˈdaːtʊm/",
+      "meaningsEnglish": [
+        "date"
+      ],
+      "domainTags": [
+        "Letters",
+        "Time"
+      ],
+      "definitionGerman": "Der Tag, zum Beispiel der 3. Juni.",
+      "exampleGerman": "Das Datum steht über dem Betreff.",
+      "exampleEnglish": "The date is above the subject line.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_einladung",
+      "word": "Einladung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Einladungen",
+      "ipa": "/ˈaɪ̯nlaːdʊŋ/",
+      "meaningsEnglish": [
+        "invitation"
+      ],
+      "domainTags": [
+        "Letters",
+        "Leisure"
+      ],
+      "definitionGerman": "Die Bitte, zu einem Fest oder Treffen zu kommen.",
+      "exampleGerman": "Der Brief ist eine Einladung zum Sommerfest.",
+      "exampleEnglish": "The letter is an invitation to the summer party.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_wetter",
+      "word": "Wetter",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "ipa": "/ˈvɛtɐ/",
+      "meaningsEnglish": [
+        "weather"
+      ],
+      "domainTags": [
+        "SmallTalk"
+      ],
+      "definitionGerman": "Sonne, Regen und Wind draußen.",
+      "exampleGerman": "Das Wetter ist heute schön.",
+      "exampleEnglish": "The weather is nice today.",
+      "sectionIds": [
+        "p08",
+        "p10"
+      ]
+    },
+    {
+      "id": "w_wochenende",
+      "word": "Wochenende",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Wochenenden",
+      "ipa": "/ˈvoːxn̩ˌɛndə/",
+      "meaningsEnglish": [
+        "weekend"
+      ],
+      "domainTags": [
+        "SmallTalk",
+        "Time"
+      ],
+      "definitionGerman": "Samstag und Sonntag.",
+      "exampleGerman": "Was machen Sie am Wochenende?",
+      "exampleEnglish": "What are you doing at the weekend?",
+      "sectionIds": [
+        "p08",
+        "p10"
+      ]
+    },
+    {
+      "id": "w_sport",
+      "word": "Sport",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "ipa": "/ʃpɔʁt/",
+      "meaningsEnglish": [
+        "sport"
+      ],
+      "domainTags": [
+        "SmallTalk",
+        "Leisure"
+      ],
+      "definitionGerman": "Bewegung wie Fußball, Tennis oder Schwimmen.",
+      "exampleGerman": "Mögen Sie Sport?",
+      "exampleEnglish": "Do you like sport?",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_thema",
+      "word": "Thema",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Themen",
+      "ipa": "/ˈteːma/",
+      "meaningsEnglish": [
+        "topic",
+        "subject"
+      ],
+      "domainTags": [
+        "SmallTalk"
+      ],
+      "definitionGerman": "Das, worüber man spricht.",
+      "exampleGerman": "Das Wetter ist ein gutes Thema.",
+      "exampleEnglish": "The weather is a good topic.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_netz",
+      "word": "Netz",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Netze",
+      "ipa": "/nɛt͡s/",
+      "meaningsEnglish": [
+        "network",
+        "signal"
+      ],
+      "domainTags": [
+        "Technology"
+      ],
+      "definitionGerman": "Das Signal für das Handy oder den Computer.",
+      "exampleGerman": "Ich habe kein Netz.",
+      "exampleEnglish": "I have no signal.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_akku",
+      "word": "Akku",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Akkus",
+      "ipa": "/ˈaku/",
+      "meaningsEnglish": [
+        "battery"
+      ],
+      "domainTags": [
+        "Technology"
+      ],
+      "definitionGerman": "Der Teil im Handy oder Laptop, der Strom speichert.",
+      "exampleGerman": "Mein Akku ist leer.",
+      "exampleEnglish": "My battery is empty.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_passwort",
+      "word": "Passwort",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Passwörter",
+      "ipa": "/ˈpasvɔʁt/",
+      "meaningsEnglish": [
+        "password"
+      ],
+      "domainTags": [
+        "Technology"
+      ],
+      "definitionGerman": "Eine geheime Wortfolge, mit der man sich am Computer anmeldet.",
+      "exampleGerman": "Zuerst gibt er das Passwort ein.",
+      "exampleEnglish": "First he enters the password.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_datei",
+      "word": "Datei",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Dateien",
+      "ipa": "/daˈtaɪ̯/",
+      "meaningsEnglish": [
+        "file"
+      ],
+      "domainTags": [
+        "Technology"
+      ],
+      "definitionGerman": "Ein Dokument auf dem Computer.",
+      "exampleGerman": "Dann öffnet er die Datei.",
+      "exampleEnglish": "Then he opens the file.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_drucker",
+      "word": "Drucker",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Drucker",
+      "ipa": "/ˈdʁʊkɐ/",
+      "meaningsEnglish": [
+        "printer"
+      ],
+      "domainTags": [
+        "Technology",
+        "Work"
+      ],
+      "definitionGerman": "Ein Gerät, das Texte auf Papier bringt.",
+      "exampleGerman": "Der Drucker ist aus.",
+      "exampleEnglish": "The printer is off.",
+      "sectionIds": [
+        "p06",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_arbeiten",
+      "word": "arbeiten",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈaʁbaɪ̯tn̩/",
+      "meaningsEnglish": [
+        "to work"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Beruflich etwas tun.",
+      "exampleGerman": "Ich arbeite am Computer.",
+      "exampleEnglish": "I work at the computer.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_bringen",
+      "word": "bringen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈbʁɪŋən/",
+      "meaningsEnglish": [
+        "to bring",
+        "to take someone somewhere"
+      ],
+      "domainTags": [
+        "Work",
+        "Family"
+      ],
+      "definitionGerman": "Etwas oder jemanden an einen Ort bringen.",
+      "exampleGerman": "Ich bringe das Kind in den Kindergarten.",
+      "exampleEnglish": "I take the child to kindergarten.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_annehmen",
+      "word": "annehmen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈanneːmən/",
+      "meaningsEnglish": [
+        "to accept",
+        "to take in"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Etwas von jemandem bekommen und behalten.",
+      "exampleGerman": "Er nimmt ein Paket an.",
+      "exampleEnglish": "He accepts a parcel.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_mitnehmen",
+      "word": "mitnehmen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈmɪtneːmən/",
+      "meaningsEnglish": [
+        "to take along",
+        "to get to go"
+      ],
+      "domainTags": [
+        "Work",
+        "Food"
+      ],
+      "definitionGerman": "Etwas mit an einen anderen Ort nehmen.",
+      "exampleGerman": "Ich nehme einen Kaffee mit.",
+      "exampleEnglish": "I get a coffee to take away.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_gruessen",
+      "word": "grüßen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈɡʁyːsn̩/",
+      "meaningsEnglish": [
+        "to greet"
+      ],
+      "domainTags": [
+        "Work",
+        "People"
+      ],
+      "definitionGerman": "Hallo oder guten Tag sagen.",
+      "exampleGerman": "Ich grüße meine Kollegin.",
+      "exampleEnglish": "I greet my colleague.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_helfen",
+      "word": "helfen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈhɛlfn̩/",
+      "meaningsEnglish": [
+        "to help"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Für jemanden etwas tun.",
+      "exampleGerman": "Er hilft beim Ticketkauf.",
+      "exampleEnglish": "He helps at the ticket counter.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_sprechen",
+      "word": "sprechen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈʃpʁɛçn̩/",
+      "meaningsEnglish": [
+        "to speak",
+        "to talk"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Worte zu jemandem sagen.",
+      "exampleGerman": "Mit wem sprichst du?",
+      "exampleEnglish": "Who are you talking to?",
+      "sectionIds": [
+        "p04",
+        "p10"
+      ]
+    },
+    {
+      "id": "w_telefonieren",
+      "word": "telefonieren",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/telefoˈniːʁən/",
+      "meaningsEnglish": [
+        "to phone",
+        "to make a call"
+      ],
+      "domainTags": [
+        "Work",
+        "Communication"
+      ],
+      "definitionGerman": "Mit jemandem am Telefon sprechen.",
+      "exampleGerman": "Ich telefoniere gern mit Kunden.",
+      "exampleEnglish": "I like talking to customers on the phone.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_drucken",
+      "word": "drucken",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈdʁʊkn̩/",
+      "meaningsEnglish": [
+        "to print"
+      ],
+      "domainTags": [
+        "Technology",
+        "Work"
+      ],
+      "definitionGerman": "Einen Text auf Papier bringen.",
+      "exampleGerman": "Kannst du den Text drucken?",
+      "exampleEnglish": "Can you print the text?",
+      "sectionIds": [
+        "p06",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_oeffnen",
+      "word": "öffnen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈœfnən/",
+      "meaningsEnglish": [
+        "to open"
+      ],
+      "domainTags": [
+        "Technology"
+      ],
+      "definitionGerman": "Etwas aufmachen.",
+      "exampleGerman": "Sie öffnet die Datei.",
+      "exampleEnglish": "She opens the file.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_speichern",
+      "word": "speichern",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈʃpaɪ̯çɐn/",
+      "meaningsEnglish": [
+        "to save"
+      ],
+      "domainTags": [
+        "Technology"
+      ],
+      "definitionGerman": "Etwas im Computer behalten.",
+      "exampleGerman": "Er speichert den Text.",
+      "exampleEnglish": "He saves the text.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_hochfahren",
+      "word": "hochfahren",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈhoːxfaːʁən/",
+      "meaningsEnglish": [
+        "to start up",
+        "to boot"
+      ],
+      "domainTags": [
+        "Technology"
+      ],
+      "definitionGerman": "Einen Computer starten.",
+      "exampleGerman": "Zuerst fährt Tom den Computer hoch.",
+      "exampleEnglish": "First Tom starts up the computer.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_abholen",
+      "word": "abholen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈaphoːlən/",
+      "meaningsEnglish": [
+        "to pick up",
+        "to collect"
+      ],
+      "domainTags": [
+        "Work",
+        "Family"
+      ],
+      "definitionGerman": "An einen Ort gehen und jemanden oder etwas mitnehmen.",
+      "exampleGerman": "Ich hole dich um drei ab.",
+      "exampleEnglish": "I will pick you up at three.",
+      "sectionIds": [
+        "p02",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_muessen",
+      "word": "müssen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈmʏsn̩/",
+      "meaningsEnglish": [
+        "must",
+        "to have to"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Etwas ist wichtig und man muss es tun.",
+      "exampleGerman": "Ich muss heute lange arbeiten.",
+      "exampleEnglish": "I have to work late today.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_antworten",
+      "word": "antworten",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈantvɔʁtn̩/",
+      "meaningsEnglish": [
+        "to answer",
+        "to reply"
+      ],
+      "domainTags": [
+        "Communication",
+        "Letters"
+      ],
+      "definitionGerman": "Auf eine Frage oder einen Brief schreiben oder sprechen.",
+      "exampleGerman": "Bitte antworten Sie kurz.",
+      "exampleEnglish": "Please reply briefly.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_zuerst",
+      "word": "zuerst",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/t͡suˈeːɐ̯st/",
+      "meaningsEnglish": [
+        "first",
+        "at first"
+      ],
+      "domainTags": [
+        "Time"
+      ],
+      "definitionGerman": "Am Anfang, vor allen anderen Dingen.",
+      "exampleGerman": "Zuerst gehe ich zur Bank.",
+      "exampleEnglish": "First I am going to the bank.",
+      "sectionIds": [
+        "p06",
+        "p09",
+        "p10"
+      ]
+    },
+    {
+      "id": "w_dann",
+      "word": "dann",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/dan/",
+      "meaningsEnglish": [
+        "then",
+        "after that"
+      ],
+      "domainTags": [
+        "Time"
+      ],
+      "definitionGerman": "Nach dem ersten Ding.",
+      "exampleGerman": "Dann gehe ich zur Post.",
+      "exampleEnglish": "Then I am going to the post office.",
+      "sectionIds": [
+        "p06",
+        "p09",
+        "p10"
+      ]
+    },
+    {
+      "id": "w_mit",
+      "word": "mit",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/mɪt/",
+      "meaningsEnglish": [
+        "with"
+      ],
+      "domainTags": [
+        "Grammar"
+      ],
+      "definitionGerman": "Zusammen mit einer Person oder einem Ding.",
+      "exampleGerman": "Ich fahre mit dem Bus.",
+      "exampleEnglish": "I go by bus.",
+      "sectionIds": [
+        "p04",
+        "p05",
+        "p10"
+      ]
+    },
+    {
+      "id": "w_bei",
+      "word": "bei",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/baɪ̯/",
+      "meaningsEnglish": [
+        "at",
+        "with",
+        "at someone's place"
+      ],
+      "domainTags": [
+        "Places"
+      ],
+      "definitionGerman": "An dem Ort, wo eine Person arbeitet oder wohnt.",
+      "exampleGerman": "Sie ist beim Chef.",
+      "exampleEnglish": "She is with the boss.",
+      "sectionIds": [
+        "p05",
+        "p10"
+      ]
+    },
+    {
+      "id": "w_zu",
+      "word": "zu",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/t͡suː/",
+      "meaningsEnglish": [
+        "to",
+        "towards"
+      ],
+      "domainTags": [
+        "Places"
+      ],
+      "definitionGerman": "In Richtung von einer Person oder einem Ort.",
+      "exampleGerman": "Ich gehe zum Arzt.",
+      "exampleEnglish": "I am going to the doctor.",
+      "sectionIds": [
+        "p05",
+        "p10"
+      ]
+    },
+    {
+      "id": "w_aus",
+      "word": "aus",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/aʊ̯s/",
+      "meaningsEnglish": [
+        "out of",
+        "from"
+      ],
+      "domainTags": [
+        "Places"
+      ],
+      "definitionGerman": "Von innen nach außen.",
+      "exampleGerman": "Er kommt aus dem Büro.",
+      "exampleEnglish": "He is coming out of the office.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_von",
+      "word": "von",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/fɔn/",
+      "meaningsEnglish": [
+        "from",
+        "of"
+      ],
+      "domainTags": [
+        "Places"
+      ],
+      "definitionGerman": "Der Ort, an dem etwas beginnt.",
+      "exampleGerman": "Sie kommt vom Chef.",
+      "exampleEnglish": "She is coming from the boss.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_lustig",
+      "word": "lustig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈlʊstɪç/",
+      "meaningsEnglish": [
+        "funny"
+      ],
+      "domainTags": [
+        "People"
+      ],
+      "definitionGerman": "So, dass man lachen muss.",
+      "exampleGerman": "Die Besprechung ist oft lustig.",
+      "exampleEnglish": "The meeting is often funny.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_nett",
+      "word": "nett",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/nɛt/",
+      "meaningsEnglish": [
+        "nice",
+        "kind"
+      ],
+      "domainTags": [
+        "People"
+      ],
+      "definitionGerman": "Freundlich und hilfsbereit.",
+      "exampleGerman": "Meine Kollegen sind nett.",
+      "exampleEnglish": "My colleagues are nice.",
+      "sectionIds": [
+        "p03"
+      ]
+    }
+  ]
+}

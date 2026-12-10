@@ -1,0 +1,1316 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_12",
+  "words": [
+    {
+      "id": "w_urlaub",
+      "word": "Urlaub",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Urlaube",
+      "ipa": "/ˈuːɐ̯laʊ̯p/",
+      "meaningsEnglish": [
+        "holiday",
+        "vacation"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Die Zeit, in der man nicht arbeitet und an einen anderen Ort fährt.",
+      "exampleGerman": "Im Sommer machen wir Urlaub am Meer.",
+      "exampleEnglish": "In summer we go on holiday by the sea.",
+      "sectionIds": [
+        "p01",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_strand",
+      "word": "Strand",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Strände",
+      "ipa": "/ʃtʁant/",
+      "meaningsEnglish": [
+        "beach"
+      ],
+      "domainTags": [
+        "Travel",
+        "Nature"
+      ],
+      "definitionGerman": "Der Ort am Meer, wo Sand ist und man liegen kann.",
+      "exampleGerman": "Am Strand liegen wir in der Sonne.",
+      "exampleEnglish": "On the beach we lie in the sun.",
+      "sectionIds": [
+        "p01",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_meer",
+      "word": "Meer",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Meere",
+      "ipa": "/meːɐ̯/",
+      "meaningsEnglish": [
+        "sea"
+      ],
+      "domainTags": [
+        "Travel",
+        "Nature"
+      ],
+      "definitionGerman": "Großes Wasser mit Salz. Man kann darin schwimmen.",
+      "exampleGerman": "Wir fahren an die Nordsee und schwimmen im Meer.",
+      "exampleEnglish": "We go to the North Sea and swim in the sea.",
+      "sectionIds": [
+        "p01",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_gepaeck",
+      "word": "Gepäck",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "ipa": "/ɡəˈpɛk/",
+      "meaningsEnglish": [
+        "luggage",
+        "baggage"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Die Taschen und Koffer, die man auf eine Reise mitnimmt.",
+      "exampleGerman": "Unser Gepäck steht schon im Flur.",
+      "exampleEnglish": "Our luggage is already in the hall.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_koffer",
+      "word": "Koffer",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Koffer",
+      "ipa": "/ˈkɔfɐ/",
+      "meaningsEnglish": [
+        "suitcase"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Eine feste Tasche für die Reise. Sie hat einen Griff.",
+      "exampleGerman": "Mein Koffer ist schwarz und sehr schwer.",
+      "exampleEnglish": "My suitcase is black and very heavy.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_zelt",
+      "word": "Zelt",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Zelte",
+      "ipa": "/tsɛlt/",
+      "meaningsEnglish": [
+        "tent"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Ein Haus aus Stoff. Man schläft darin beim Camping.",
+      "exampleGerman": "Wir schlafen im Zelt am See.",
+      "exampleEnglish": "We sleep in a tent by the lake.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_schlafsack",
+      "word": "Schlafsack",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Schlafsäcke",
+      "ipa": "/ˈʃlaːfzak/",
+      "meaningsEnglish": [
+        "sleeping bag"
+      ],
+      "domainTags": [
+        "Travel",
+        "Camping"
+      ],
+      "definitionGerman": "Eine warme Tasche zum Schlafen beim Camping.",
+      "exampleGerman": "Im Zelt brauche ich einen Schlafsack.",
+      "exampleEnglish": "In the tent I need a sleeping bag.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_handtuch",
+      "word": "Handtuch",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Handtücher",
+      "ipa": "/ˈhanttuːx/",
+      "meaningsEnglish": [
+        "towel"
+      ],
+      "domainTags": [
+        "Travel",
+        "Daily Life"
+      ],
+      "definitionGerman": "Ein Tuch aus Stoff. Man trocknet sich damit ab.",
+      "exampleGerman": "Das Handtuch ist noch im Bad.",
+      "exampleEnglish": "The towel is still in the bathroom.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_sonnencreme",
+      "word": "Sonnencreme",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Sonnencremes",
+      "ipa": "/ˈzɔnənkʁeːm/",
+      "meaningsEnglish": [
+        "sun cream",
+        "sunscreen"
+      ],
+      "domainTags": [
+        "Travel",
+        "Health"
+      ],
+      "definitionGerman": "Eine Creme für die Haut. Man braucht sie in der Sonne.",
+      "exampleGerman": "Nimm die Sonnencreme mit, es wird heiß.",
+      "exampleEnglish": "Take the sun cream with you, it is going to be hot.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_regenjacke",
+      "word": "Regenjacke",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Regenjacken",
+      "ipa": "/ˈʁeːɡn̩jakə/",
+      "meaningsEnglish": [
+        "rain jacket",
+        "raincoat"
+      ],
+      "domainTags": [
+        "Travel",
+        "Clothes"
+      ],
+      "definitionGerman": "Eine Jacke für Regenwetter. Sie ist wasserdicht.",
+      "exampleGerman": "Im April brauche ich eine Regenjacke.",
+      "exampleEnglish": "In April I need a rain jacket.",
+      "sectionIds": [
+        "p01",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_regenschirm",
+      "word": "Regenschirm",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Regenschirme",
+      "ipa": "/ˈʁeːɡn̩ʃɪʁm/",
+      "meaningsEnglish": [
+        "umbrella"
+      ],
+      "domainTags": [
+        "Travel",
+        "Weather"
+      ],
+      "definitionGerman": "Ein Ding aus Stoff und Metall. Man öffnet es im Regen.",
+      "exampleGerman": "Es regnet. Hast du einen Regenschirm?",
+      "exampleEnglish": "It is raining. Do you have an umbrella?",
+      "sectionIds": [
+        "p01",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_packen",
+      "word": "packen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈpakn̩/",
+      "meaningsEnglish": [
+        "to pack"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Sachen in eine Tasche oder einen Koffer legen.",
+      "exampleGerman": "Ich packe heute Abend meinen Koffer.",
+      "exampleEnglish": "I am packing my suitcase tonight.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_einpacken",
+      "word": "einpacken",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈaɪ̯npakn̩/",
+      "meaningsEnglish": [
+        "to pack",
+        "to put in"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Etwas in eine Tasche legen, um es mitzunehmen.",
+      "exampleGerman": "Ich packe eine Hose und einen Pulli ein.",
+      "exampleEnglish": "I pack a pair of trousers and a jumper.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_hose",
+      "word": "Hose",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Hosen",
+      "ipa": "/ˈhoːzə/",
+      "meaningsEnglish": [
+        "trousers",
+        "pants"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Ein Kleidungsstück für die Beine.",
+      "exampleGerman": "Diese Hose ist zu lang für mich.",
+      "exampleEnglish": "These trousers are too long for me.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_pulli",
+      "word": "Pulli",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Pullis",
+      "ipa": "/ˈpʊli/",
+      "meaningsEnglish": [
+        "jumper",
+        "sweater"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Ein warmes Kleidungsstück für den Oberkörper.",
+      "exampleGerman": "Abends ist es kalt, nimm einen Pulli mit.",
+      "exampleEnglish": "It is cold in the evening, take a jumper.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_schuh",
+      "word": "Schuh",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Schuhe",
+      "ipa": "/ʃuː/",
+      "meaningsEnglish": [
+        "shoe"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Man trägt ihn am Fuß.",
+      "exampleGerman": "Meine Schuhe sind nass.",
+      "exampleEnglish": "My shoes are wet.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_reisetasche",
+      "word": "Reisetasche",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Reisetaschen",
+      "ipa": "/ˈʁaɪ̯zətaʃə/",
+      "meaningsEnglish": [
+        "travel bag",
+        "holdall"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Eine große weiche Tasche für die Reise.",
+      "exampleGerman": "Die Reisetasche steht auf dem Bett.",
+      "exampleEnglish": "The travel bag is on the bed.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_stadt",
+      "word": "Stadt",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Städte",
+      "ipa": "/ʃtat/",
+      "meaningsEnglish": [
+        "city",
+        "town"
+      ],
+      "domainTags": [
+        "Places"
+      ],
+      "definitionGerman": "Ein großer Ort mit vielen Häusern und Straßen.",
+      "exampleGerman": "Basel ist eine schöne Stadt.",
+      "exampleEnglish": "Basel is a beautiful city.",
+      "sectionIds": [
+        "p03",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_museum",
+      "word": "Museum",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Museen",
+      "ipa": "/muˈzeːʊm/",
+      "meaningsEnglish": [
+        "museum"
+      ],
+      "domainTags": [
+        "Culture",
+        "Places"
+      ],
+      "definitionGerman": "Ein Haus, in dem man Kunst oder alte Dinge sieht.",
+      "exampleGerman": "Am Nachmittag besichtigen wir ein Museum.",
+      "exampleEnglish": "In the afternoon we visit a museum.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_altstadt",
+      "word": "Altstadt",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Altstädte",
+      "ipa": "/ˈaltʃtat/",
+      "meaningsEnglish": [
+        "old town",
+        "historic centre"
+      ],
+      "domainTags": [
+        "Places",
+        "Travel"
+      ],
+      "definitionGerman": "Der alte Teil einer Stadt mit engen Straßen.",
+      "exampleGerman": "In der Altstadt gibt es kleine Cafés.",
+      "exampleEnglish": "In the old town there are small cafés.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_stadtfuehrung",
+      "word": "Stadtführung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Stadtführungen",
+      "ipa": "/ˈʃtatfyːʁʊŋ/",
+      "meaningsEnglish": [
+        "city tour",
+        "guided tour"
+      ],
+      "domainTags": [
+        "Travel",
+        "Culture"
+      ],
+      "definitionGerman": "Eine Tour durch die Stadt mit einer Person, die viel erklärt.",
+      "exampleGerman": "Die Stadtführung dauert zwei Stunden.",
+      "exampleEnglish": "The city tour lasts two hours.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_besichtigen",
+      "word": "besichtigen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/bəˈzɪçtɪɡn̩/",
+      "meaningsEnglish": [
+        "to visit",
+        "to view"
+      ],
+      "domainTags": [
+        "Travel",
+        "Culture"
+      ],
+      "definitionGerman": "Etwas anschauen, zum Beispiel ein Museum oder eine Stadt.",
+      "exampleGerman": "Wir besichtigen die Altstadt.",
+      "exampleEnglish": "We visit the old town.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_sehenswuerdigkeit",
+      "word": "Sehenswürdigkeit",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Sehenswürdigkeiten",
+      "ipa": "/ˈzeːənsvʏʁdɪçkaɪ̯t/",
+      "meaningsEnglish": [
+        "sight",
+        "attraction"
+      ],
+      "domainTags": [
+        "Travel",
+        "Culture"
+      ],
+      "definitionGerman": "Ein Ort in einer Stadt, den viele Touristen sehen wollen.",
+      "exampleGerman": "Der Dom ist die bekannteste Sehenswürdigkeit der Stadt.",
+      "exampleEnglish": "The cathedral is the city's best-known sight.",
+      "sectionIds": [
+        "p03",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_man",
+      "word": "man",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/man/",
+      "meaningsEnglish": [
+        "one",
+        "you",
+        "people in general"
+      ],
+      "domainTags": [
+        "Grammar"
+      ],
+      "definitionGerman": "Ein Pronomen für Menschen allgemein. Das Verb steht in der 3. Person Singular.",
+      "exampleGerman": "In Basel kann man sehr viel machen.",
+      "exampleEnglish": "In Basel you can do a lot.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_dann",
+      "word": "dann",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/dan/",
+      "meaningsEnglish": [
+        "then",
+        "after that"
+      ],
+      "domainTags": [
+        "Time",
+        "Connectors"
+      ],
+      "definitionGerman": "Zu dieser Zeit danach. Es zeigt die Reihenfolge.",
+      "exampleGerman": "Dann gehen wir ins Museum.",
+      "exampleEnglish": "Then we go to the museum.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_tram",
+      "word": "Tram",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Trams",
+      "ipa": "/tʁam/",
+      "meaningsEnglish": [
+        "tram"
+      ],
+      "domainTags": [
+        "Transport",
+        "Travel"
+      ],
+      "definitionGerman": "Ein Fahrzeug in der Stadt. Es fährt auf Schienen.",
+      "exampleGerman": "Wir fahren mit der Tram zum Bahnhof.",
+      "exampleEnglish": "We take the tram to the station.",
+      "sectionIds": [
+        "p03",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_weg",
+      "word": "Weg",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Wege",
+      "ipa": "/veːk/",
+      "meaningsEnglish": [
+        "way",
+        "route",
+        "path"
+      ],
+      "domainTags": [
+        "Transport",
+        "Places"
+      ],
+      "definitionGerman": "Die Strecke von einem Ort zu einem anderen.",
+      "exampleGerman": "Der Weg zum Museum ist nicht weit.",
+      "exampleEnglish": "The way to the museum is not far.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_haltestelle",
+      "word": "Haltestelle",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Haltestellen",
+      "ipa": "/ˈhaltəʃtɛlə/",
+      "meaningsEnglish": [
+        "stop"
+      ],
+      "domainTags": [
+        "Transport"
+      ],
+      "definitionGerman": "Der Ort, wo die Tram oder der Bus hält.",
+      "exampleGerman": "Sie steigen an der Haltestelle Marktplatz aus.",
+      "exampleEnglish": "You get off at the Marktplatz stop.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_einsteigen",
+      "word": "einsteigen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈaɪ̯nʃtaɪ̯ɡn̩/",
+      "meaningsEnglish": [
+        "to get on",
+        "to board"
+      ],
+      "domainTags": [
+        "Transport"
+      ],
+      "definitionGerman": "In ein Fahrzeug gehen.",
+      "exampleGerman": "Am Bahnhof steigen wir in die Tram ein.",
+      "exampleEnglish": "At the station we get on the tram.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_umsteigen",
+      "word": "umsteigen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈʊmʃtaɪ̯ɡn̩/",
+      "meaningsEnglish": [
+        "to change (trains",
+        "buses)"
+      ],
+      "domainTags": [
+        "Transport"
+      ],
+      "definitionGerman": "Von einem Fahrzeug in ein anderes gehen.",
+      "exampleGerman": "Am Marktplatz steigen Sie um.",
+      "exampleEnglish": "You change at the market square.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_postkarte",
+      "word": "Postkarte",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Postkarten",
+      "ipa": "/ˈpɔstkaʁtə/",
+      "meaningsEnglish": [
+        "postcard"
+      ],
+      "domainTags": [
+        "Travel",
+        "Communication"
+      ],
+      "definitionGerman": "Eine Karte mit einem Bild. Man schreibt sie im Urlaub und schickt sie mit der Post.",
+      "exampleGerman": "Ich schreibe eine Postkarte aus Basel.",
+      "exampleEnglish": "I am writing a postcard from Basel.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_viele_gruesse",
+      "word": "viele Grüße",
+      "partOfSpeech": "PHRASE",
+      "level": "A1",
+      "ipa": "/ˈfiːlə ˈɡʁyːsə/",
+      "meaningsEnglish": [
+        "many greetings",
+        "best wishes"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Ein Gruß am Ende von einer Postkarte oder E-Mail.",
+      "exampleGerman": "Bis bald und viele Grüße aus Basel!",
+      "exampleEnglish": "See you soon and many greetings from Basel!",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_denn",
+      "word": "denn",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/dɛn/",
+      "meaningsEnglish": [
+        "because",
+        "for"
+      ],
+      "domainTags": [
+        "Connectors",
+        "Grammar"
+      ],
+      "definitionGerman": "Ein Wort, das zwei Sätze verbindet. Es gibt den Grund an.",
+      "exampleGerman": "Die Stadt ist toll, denn man kann viel machen.",
+      "exampleEnglish": "The city is great because there is a lot to do.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_reisebericht",
+      "word": "Reisebericht",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Reiseberichte",
+      "ipa": "/ˈʁaɪ̯zəbəʁɪçt/",
+      "meaningsEnglish": [
+        "travel report"
+      ],
+      "domainTags": [
+        "Travel",
+        "Communication"
+      ],
+      "definitionGerman": "Ein Text über eine Reise. Man schreibt, was man gesehen und gemacht hat.",
+      "exampleGerman": "Ihr Reisebericht ist sehr lustig.",
+      "exampleEnglish": "Her travel report is very funny.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_jugendherberge",
+      "word": "Jugendherberge",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Jugendherbergen",
+      "ipa": "/ˈjuːɡn̩thɛʁbɛʁɡə/",
+      "meaningsEnglish": [
+        "youth hostel"
+      ],
+      "domainTags": [
+        "Travel",
+        "Accommodation"
+      ],
+      "definitionGerman": "Ein günstiges Hotel für junge Leute und Familien.",
+      "exampleGerman": "Wir haben in einer Jugendherberge übernachtet.",
+      "exampleEnglish": "We stayed in a youth hostel.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_uebernachten",
+      "word": "übernachten",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/yːbɐˈnaxtn̩/",
+      "meaningsEnglish": [
+        "to stay overnight"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "In der Nacht an einem Ort schlafen, nicht zu Hause.",
+      "exampleGerman": "Wir übernachten zwei Nächte in Basel.",
+      "exampleEnglish": "We are staying two nights in Basel.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_wer",
+      "word": "wer",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/veːɐ̯/",
+      "meaningsEnglish": [
+        "who"
+      ],
+      "domainTags": [
+        "Questions",
+        "Grammar"
+      ],
+      "definitionGerman": "Fragewort für eine Person im Nominativ.",
+      "exampleGerman": "Wer hat dir geholfen?",
+      "exampleEnglish": "Who helped you?",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_wen",
+      "word": "wen",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/veːn/",
+      "meaningsEnglish": [
+        "whom (accusative)"
+      ],
+      "domainTags": [
+        "Questions",
+        "Grammar"
+      ],
+      "definitionGerman": "Fragewort für eine Person im Akkusativ.",
+      "exampleGerman": "Wen hast du gefragt?",
+      "exampleEnglish": "Whom did you ask?",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_wem",
+      "word": "wem",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/veːm/",
+      "meaningsEnglish": [
+        "whom (dative)"
+      ],
+      "domainTags": [
+        "Questions",
+        "Grammar"
+      ],
+      "definitionGerman": "Fragewort für eine Person im Dativ.",
+      "exampleGerman": "Wem hast du geholfen?",
+      "exampleEnglish": "Whom did you help?",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_was",
+      "word": "was",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/vas/",
+      "meaningsEnglish": [
+        "what"
+      ],
+      "domainTags": [
+        "Questions",
+        "Grammar"
+      ],
+      "definitionGerman": "Fragewort für eine Sache.",
+      "exampleGerman": "Was hast du in Basel gemacht?",
+      "exampleEnglish": "What did you do in Basel?",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_zug",
+      "word": "Zug",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Züge",
+      "ipa": "/tsuːk/",
+      "meaningsEnglish": [
+        "train"
+      ],
+      "domainTags": [
+        "Transport",
+        "Travel"
+      ],
+      "definitionGerman": "Ein Fahrzeug auf Schienen. Es fährt von Bahnhof zu Bahnhof.",
+      "exampleGerman": "Wir fahren mit dem Zug nach Hause.",
+      "exampleEnglish": "We go home by train.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_reise",
+      "word": "Reise",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Reisen",
+      "ipa": "/ˈʁaɪ̯zə/",
+      "meaningsEnglish": [
+        "trip",
+        "journey"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Die Zeit, in der man zu einem anderen Ort fährt.",
+      "exampleGerman": "Die Reise dauert drei Tage.",
+      "exampleEnglish": "The trip takes three days.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_vor",
+      "word": "vor",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/foːɐ̯/",
+      "meaningsEnglish": [
+        "before",
+        "ago"
+      ],
+      "domainTags": [
+        "Time",
+        "Prepositions"
+      ],
+      "definitionGerman": "Eine Präposition mit Dativ. Sie zeigt eine Zeit früher als jetzt.",
+      "exampleGerman": "Vor der Reise kaufe ich einen Koffer.",
+      "exampleEnglish": "Before the trip I buy a suitcase.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_nach",
+      "word": "nach",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/naːx/",
+      "meaningsEnglish": [
+        "after",
+        "to"
+      ],
+      "domainTags": [
+        "Time",
+        "Prepositions"
+      ],
+      "definitionGerman": "Eine Präposition mit Dativ. Sie zeigt eine Zeit danach.",
+      "exampleGerman": "Nach dem Frühstück fahren wir los.",
+      "exampleEnglish": "After breakfast we set off.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_seit",
+      "word": "seit",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/zaɪ̯t/",
+      "meaningsEnglish": [
+        "since",
+        "for"
+      ],
+      "domainTags": [
+        "Time",
+        "Prepositions"
+      ],
+      "definitionGerman": "Eine Präposition mit Dativ. Sie zeigt: von dann bis jetzt.",
+      "exampleGerman": "Seit einer Woche sind wir wieder zu Hause.",
+      "exampleEnglish": "We have been home for a week.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_ab",
+      "word": "ab",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/ap/",
+      "meaningsEnglish": [
+        "from",
+        "starting"
+      ],
+      "domainTags": [
+        "Time",
+        "Prepositions"
+      ],
+      "definitionGerman": "Eine Präposition mit Dativ. Sie zeigt: von diesem Moment an.",
+      "exampleGerman": "Ab morgen scheint die Sonne.",
+      "exampleEnglish": "From tomorrow the sun will shine.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_wetter",
+      "word": "Wetter",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "ipa": "/ˈvɛtɐ/",
+      "meaningsEnglish": [
+        "weather"
+      ],
+      "domainTags": [
+        "Weather"
+      ],
+      "definitionGerman": "Sonne, Regen, Wind und Temperatur an einem Tag.",
+      "exampleGerman": "Das Wetter ist heute sehr schön.",
+      "exampleEnglish": "The weather is very nice today.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_sonne",
+      "word": "Sonne",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Sonnen",
+      "ipa": "/ˈzɔnə/",
+      "meaningsEnglish": [
+        "sun"
+      ],
+      "domainTags": [
+        "Weather",
+        "Nature"
+      ],
+      "definitionGerman": "Der helle Stern am Himmel. Sie scheint am Tag.",
+      "exampleGerman": "Die Sonne scheint und es ist warm.",
+      "exampleEnglish": "The sun is shining and it is warm.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_regen",
+      "word": "Regen",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "ipa": "/ˈʁeːɡn̩/",
+      "meaningsEnglish": [
+        "rain"
+      ],
+      "domainTags": [
+        "Weather"
+      ],
+      "definitionGerman": "Wasser, das vom Himmel kommt.",
+      "exampleGerman": "Der Regen hört leider nicht auf.",
+      "exampleEnglish": "The rain unfortunately does not stop.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_schnee",
+      "word": "Schnee",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "ipa": "/ʃneː/",
+      "meaningsEnglish": [
+        "snow"
+      ],
+      "domainTags": [
+        "Weather"
+      ],
+      "definitionGerman": "Weißer, kalter Regen. Er fällt im Winter.",
+      "exampleGerman": "Im Januar liegt hier viel Schnee.",
+      "exampleEnglish": "In January there is a lot of snow here.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_wind",
+      "word": "Wind",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Winde",
+      "ipa": "/vɪnt/",
+      "meaningsEnglish": [
+        "wind"
+      ],
+      "domainTags": [
+        "Weather"
+      ],
+      "definitionGerman": "Luft, die sich bewegt.",
+      "exampleGerman": "Am Meer ist oft Wind.",
+      "exampleEnglish": "There is often wind by the sea.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_heiss",
+      "word": "heiß",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/haɪ̯s/",
+      "meaningsEnglish": [
+        "hot"
+      ],
+      "domainTags": [
+        "Weather"
+      ],
+      "definitionGerman": "Sehr warm. Das Gegenteil von kalt.",
+      "exampleGerman": "Im Sommer ist es hier sehr heiß.",
+      "exampleEnglish": "In summer it is very hot here.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_jahreszeit",
+      "word": "Jahreszeit",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Jahreszeiten",
+      "ipa": "/ˈjaːʁəstsaɪ̯t/",
+      "meaningsEnglish": [
+        "season"
+      ],
+      "domainTags": [
+        "Weather",
+        "Time"
+      ],
+      "definitionGerman": "Frühling, Sommer, Herbst oder Winter.",
+      "exampleGerman": "Der Herbst ist meine Lieblingsjahreszeit.",
+      "exampleEnglish": "Autumn is my favourite season.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_reiseziel",
+      "word": "Reiseziel",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Reiseziele",
+      "ipa": "/ˈʁaɪ̯zətsiːl/",
+      "meaningsEnglish": [
+        "destination"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Der Ort, an den man in Urlaub fährt.",
+      "exampleGerman": "Unser Reiseziel ist die Ostsee.",
+      "exampleEnglish": "Our destination is the Baltic Sea.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_berg",
+      "word": "Berg",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Berge",
+      "ipa": "/bɛʁk/",
+      "meaningsEnglish": [
+        "mountain"
+      ],
+      "domainTags": [
+        "Nature",
+        "Travel"
+      ],
+      "definitionGerman": "Großes Land, das hoch ist. Man kann darauf wandern.",
+      "exampleGerman": "Im Urlaub wandern wir in den Bergen.",
+      "exampleEnglish": "On holiday we hike in the mountains.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_landschaft",
+      "word": "Landschaft",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Landschaften",
+      "ipa": "/ˈlantʃaft/",
+      "meaningsEnglish": [
+        "landscape",
+        "scenery"
+      ],
+      "domainTags": [
+        "Nature",
+        "Travel"
+      ],
+      "definitionGerman": "Die Natur um einen Ort: Berge, Felder und Wälder.",
+      "exampleGerman": "Die Landschaft an der Ostsee ist wunderschön.",
+      "exampleEnglish": "The landscape on the Baltic coast is beautiful.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_bauernhof",
+      "word": "Bauernhof",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Bauernhöfe",
+      "ipa": "/ˈbaʊ̯ɐnhoːf/",
+      "meaningsEnglish": [
+        "farm"
+      ],
+      "domainTags": [
+        "Travel",
+        "Places"
+      ],
+      "definitionGerman": "Ein Ort auf dem Land mit Tieren und Feldern.",
+      "exampleGerman": "Die Kinder spielen gern auf dem Bauernhof.",
+      "exampleEnglish": "The children like playing on the farm.",
+      "sectionIds": [
+        "p09"
+      ]
+    },
+    {
+      "id": "w_ruhig",
+      "word": "ruhig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈʁuːɪç/",
+      "meaningsEnglish": [
+        "quiet",
+        "calm"
+      ],
+      "domainTags": [
+        "Places",
+        "Feelings"
+      ],
+      "definitionGerman": "Ohne Lärm. Es ist still.",
+      "exampleGerman": "Auf dem Land ist es sehr ruhig.",
+      "exampleEnglish": "In the countryside it is very quiet.",
+      "sectionIds": [
+        "p09"
+      ]
+    },
+    {
+      "id": "w_langweilig",
+      "word": "langweilig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈlaŋvaɪ̯lɪç/",
+      "meaningsEnglish": [
+        "boring"
+      ],
+      "domainTags": [
+        "Feelings"
+      ],
+      "definitionGerman": "Nicht interessant. Man hat nichts zu tun.",
+      "exampleGerman": "Am ersten Tag war es ein bisschen langweilig.",
+      "exampleEnglish": "On the first day it was a little boring.",
+      "sectionIds": [
+        "p09"
+      ]
+    }
+  ]
+}

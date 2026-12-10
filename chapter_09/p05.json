@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "id": "p05",
+  "title": "Wo steht denn das?",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p05_g1",
+      "ruleHeadline": "Wo? — in + Dativ",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The same room can be described with two questions. {{de:Wohin?}} asks about a movement and takes the accusative; {{de:Wo?}} asks about a position and takes the dative. Nothing moved, so the article changes instead.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wo steht der Schrank? — Im Flur. · Wo ist das Sofa? — Im Wohnzimmer. · Wo ist die Lampe? — In der Küche. · Wo sind die Bücher? — In den Regalen.\n"
+        },
+        {
+          "lang": "en",
+          "text": "In the dative, {{de:der}} and {{de:das}} both become {{de:dem}}, and {{de:die}} becomes {{de:der}}. The plural adds {{de:-n}} to the noun as well: {{de:die Regale}} becomes {{de:in den Regalen}}. That plural ending is easy to forget and easy to hear. {{de:im}} is the contraction of {{de:in}} and {{de:dem}} — Germans almost always say {{de:im Flur}}, not {{de:in dem Flur}} — and the same contraction family gives you {{de:ins}} for movement.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Nine prepositions work this way: {{de:an}}, {{de:auf}}, {{de:hinter}}, {{de:in}}, {{de:neben}}, {{de:über}}, {{de:unter}}, {{de:vor}}, {{de:zwischen}}. With {{de:Wo}} they all take the dative, so the picture hangs {{de:über dem Sofa}} and the carpet lies {{de:unter dem Tisch}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Das Bild hängt über dem Sofa. · Der Teppich liegt unter dem Tisch. · Die Lampe steht neben dem Schrank. · Die Katze sitzt auf dem Sofa.\n"
+        }
+      ],
+      "englishBridge": "English uses one word for in; German changes the article to show whether something moves or rests.",
+      "targetSentenceGerman": "Das Bild hängt an der Wand über dem Sofa.",
+      "targetSentenceEnglish": "The picture hangs on the wall above the sofa.",
+      "examples": [
+        {
+          "german": "Der Kühlschrank steht in der Küche.",
+          "english": "The fridge is in the kitchen."
+        },
+        {
+          "german": "Das Bett ist im Schlafzimmer.",
+          "english": "The bed is in the bedroom."
+        },
+        {
+          "german": "Das Regal steht im Flur.",
+          "english": "The shelf is in the hallway."
+        },
+        {
+          "german": "Die Bücher sind in den Regalen.",
+          "english": "The books are on the shelves."
+        },
+        {
+          "german": "Das Bild hängt an der Wand.",
+          "english": "The picture hangs on the wall."
+        },
+        {
+          "german": "Der Teppich liegt unter dem Tisch.",
+          "english": "The carpet is under the table."
+        },
+        {
+          "german": "Die Lampe hängt über dem Tisch.",
+          "english": "The lamp hangs above the table."
+        },
+        {
+          "german": "Die Stühle stehen neben dem Tisch.",
+          "english": "The chairs are next to the table."
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p05_ex1",
+      "title": "Die Wohnung von Jule und Ben",
+      "items": [
+        {
+          "german": "Im Wohnzimmer steht das Sofa an der Wand.",
+          "english": "In the living room the sofa stands against the wall."
+        },
+        {
+          "german": "Der Tisch steht vor dem Sofa.",
+          "english": "The table stands in front of the sofa."
+        },
+        {
+          "german": "Der Teppich liegt zwischen dem Tisch und dem Regal.",
+          "english": "The carpet lies between the table and the shelf."
+        },
+        {
+          "german": "Im Schlafzimmer steht das Bett unter dem Fenster.",
+          "english": "In the bedroom the bed stands under the window."
+        },
+        {
+          "german": "Die Lampe hängt neben dem Bett.",
+          "english": "The lamp hangs next to the bed."
+        },
+        {
+          "german": "Im Bad ist das Waschbecken an der Tür.",
+          "english": "In the bathroom the washbasin is by the door."
+        },
+        {
+          "german": "Im Flur steht der Schrank hinter der Tür.",
+          "english": "In the hallway the wardrobe stands behind the door."
+        },
+        {
+          "german": "Auf dem Balkon stehen zwei Stühle und ein Tisch.",
+          "english": "On the balcony there are two chairs and a table."
+        }
+      ]
+    }
+  ]
+}

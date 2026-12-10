@@ -1,0 +1,166 @@
+{
+  "id": "p01",
+  "title": "Die Verabredung",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p01_n1",
+      "title": "Worum es in dieser Lektion geht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "This lesson is about clothes and the conversations that happen around them: what you wear to work, to sport and to a party, how you ask for a size and a colour in a shop, how you say that something fits or suits you, and how you tell somebody that they look good. You will also learn to report what happened yesterday.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two small tools carry the whole chapter. The dative names the person something pleases or fits — {{de:mir}}, {{de:dir}}, {{de:ihm}} — and the participle names what is already done — {{de:gekauft}}, {{de:anprobiert}}. Both appear in the story below before they are explained, so read it first for the situation and let the forms wash over you.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Heute Abend treffe ich Lena. Aber was ziehe ich nur an? · Das Hemd ist zu weit, die Hose ist zu kurz, und die Jacke gefällt mir nicht.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Look at the last sentence again. The jacket is the thing, and {{de:mir}} is the person it does not please. English says I do not like it and hides the person inside the subject; German keeps the person visible as a separate word. That small difference is the heart of pages three to five.\n"
+        }
+      ]
+    },
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p01_d1",
+      "headline": "Die Verabredung",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Jonas has an appointment tonight and nothing to wear. His flatmate Mia is honest, the shop assistant is patient, and the evening ends better than it starts. Read once for what happens, then again for the phrases you would use yourself.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The story has ten beats, like a comic: the wardrobe at home, the shop, the mirror, the compliment. Read them in that order and the German follows the pictures in your head.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Jonas",
+          "german": "Heute Abend treffe ich Lena. Aber was ziehe ich nur an?",
+          "english": "I am meeting Lena tonight. But what on earth do I wear?"
+        },
+        {
+          "speaker": "Mia",
+          "german": "Das Hemd ist zu weit und die Hose ist zu kurz.",
+          "english": "The shirt is too loose and the trousers are too short."
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Du hast recht. Ich brauche neue Kleidung. Ich gehe ins Kaufhaus.",
+          "english": "You are right. I need new clothes. I am going to the department store."
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "Guten Tag. Kann ich Ihnen helfen?",
+          "english": "Good afternoon. Can I help you?"
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Ja, bitte. Ich suche eine Jacke für heute Abend.",
+          "english": "Yes, please. I am looking for a jacket for tonight."
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "Wie gefällt Ihnen diese Jacke hier?",
+          "english": "How do you like this jacket here?"
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Sie gefällt mir sehr gut. Aber sie ist zu teuer.",
+          "english": "I like it very much. But it is too expensive."
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "Der Mantel dort kostet nur 79 Euro. Und er ist warm.",
+          "english": "The coat over there costs only 79 euros. And it is warm."
+        },
+        {
+          "speaker": "Jonas",
+          "german": "Der Mantel passt mir gut. Ich nehme ihn.",
+          "english": "The coat fits me well. I will take it."
+        },
+        {
+          "speaker": "Verkäuferin",
+          "german": "Sehr gern. Das Hemd steht Ihnen auch sehr gut.",
+          "english": "With pleasure. The shirt suits you very well too."
+        },
+        {
+          "speaker": "Mia",
+          "german": "Du siehst toll aus! Viel Spaß heute Abend!",
+          "english": "You look great! Have fun tonight!"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p01_ex1",
+      "title": "Sätze aus der Geschichte",
+      "items": [
+        {
+          "german": "Was ziehe ich nur an?",
+          "english": "What on earth do I wear?"
+        },
+        {
+          "german": "Das Hemd ist zu weit und die Hose ist zu kurz.",
+          "english": "The shirt is too loose and the trousers are too short."
+        },
+        {
+          "german": "Ich brauche neue Kleidung.",
+          "english": "I need new clothes."
+        },
+        {
+          "german": "Kann ich Ihnen helfen?",
+          "english": "Can I help you?"
+        },
+        {
+          "german": "Wie gefällt Ihnen diese Jacke?",
+          "english": "How do you like this jacket?"
+        },
+        {
+          "german": "Sie gefällt mir, aber sie ist zu teuer.",
+          "english": "I like it, but it is too expensive."
+        },
+        {
+          "german": "Der Mantel passt mir gut.",
+          "english": "The coat fits me well."
+        },
+        {
+          "german": "Du siehst toll aus!",
+          "english": "You look great!"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p01_v1",
+      "title": "Die Geschichte in Wörtern",
+      "wordIds": [
+        "w_kleidung",
+        "w_jacke",
+        "w_kaufhaus",
+        "w_einkaufen",
+        "w_suchen",
+        "w_gefallen",
+        "w_kosten",
+        "w_teuer",
+        "w_guenstig",
+        "w_weit",
+        "w_kurz",
+        "w_was_anziehen"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}
