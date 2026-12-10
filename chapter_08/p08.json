@@ -1,0 +1,119 @@
+{
+  "id": "p08",
+  "title": "Berufe im Krankenhaus",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p08_r1",
+      "headline": "Wer arbeitet im Krankenhaus?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Four people describe their work in one or two sentences each. Read them and picture the place: who is outside at an accident, who is in the exercise room, who is at the bedside, who is in the laboratory?\n"
+        },
+        {
+          "lang": "de",
+          "text": "Notarzt: Bei einem Unfall muss ich ruhig bleiben. Ich helfe sofort und bringe die Patienten ins Krankenhaus. · Physiotherapeutin: Ich war Sportlerin und oft verletzt. Jetzt zeige ich Patienten Übungen für den Rücken und die Beine. · Krankenpfleger: Ich helfe den Patienten beim Waschen, gebe ihnen die Medikamente und wechsle die Verbände. · Laborantin: Im Labor untersuche ich das Blut. Die Ärzte bekommen dann das Ergebnis.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The emergency doctor stays calm at an accident, helps immediately and takes the patients to hospital. The physiotherapist was a sportswoman and was often injured herself; now she shows patients exercises for their back and legs. The nurse helps patients wash, gives them their medication and changes the bandages. The laboratory assistant examines blood in the lab, and the doctors then receive the result.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Four jobs, four verbs that carry the whole description: {{de:helfen}}, {{de:zeigen}}, {{de:wechseln}}, {{de:untersuchen}}. If you can say what a person does all day, you can describe almost any job at this level.\n"
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "USAGE",
+      "id": "p08_n1",
+      "title": "Lange Wörter lesen — zerlegen und kombinieren",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "German loves to build a long word out of short ones. You do not need to learn {{de:Krankenhaus}} as a block: it is {{de:krank}} plus {{de:das Haus}}, a house for sick people. The last part of the word decides both the meaning and the article.\n"
+        },
+        {
+          "lang": "de",
+          "text": "der Zahn + die Ärztin = die Zahnärztin · der Bauch + die Schmerzen = die Bauchschmerzen · krank + das Haus = das Krankenhaus\n"
+        },
+        {
+          "lang": "en",
+          "text": "So {{de:die Zahnärztin}} is feminine because {{de:die Ärztin}} is feminine, and {{de:das Krankenhaus}} is neuter because {{de:das Haus}} is neuter. When a long word appears in a text, cover the first half with your finger and read the second half first. The context around it — a doctor, a patient, a laboratory — will do the rest.\n"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p08_v1",
+      "title": "Berufe und Klinik",
+      "wordIds": [
+        "w_beruf",
+        "w_krankenpfleger",
+        "w_notarzt",
+        "w_physiotherapeut",
+        "w_krankenhaus",
+        "w_arzt"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p08_q1",
+      "points": 3,
+      "topic": "Berufe im Krankenhaus",
+      "prompt": "Match each job with what the person does.",
+      "pairs": [
+        {
+          "german": "der Notarzt",
+          "english": "helps immediately at an accident"
+        },
+        {
+          "german": "die Physiotherapeutin",
+          "english": "shows exercises for the back"
+        },
+        {
+          "german": "der Krankenpfleger",
+          "english": "changes the bandages"
+        },
+        {
+          "german": "die Laborantin",
+          "english": "examines the blood"
+        },
+        {
+          "german": "der Arzt",
+          "english": "writes a prescription"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p08_q2",
+      "points": 2,
+      "topic": "Komposita",
+      "passage": "Das Wort »Zahnärztin« besteht aus »Zahn« und »Ärztin«.",
+      "prompt": "Which article does the compound noun take?",
+      "options": [
+        "die",
+        "der",
+        "das"
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The last part of a compound decides the gender. Ärztin is feminine, so Zahnärztin is feminine too, whatever the first part looks like.\n",
+      "concept": {
+        "title": "Der Artikel im Kompositum",
+        "rule": "In a German compound noun the last part carries the gender and the article. Read the word from the end: die Ärztin makes die Zahnärztin, das Haus makes das Krankenhaus.\n",
+        "exampleGerman": "die Zahnärztin — die Bauchschmerzen — das Krankenhaus",
+        "exampleEnglish": "the dentist — the stomach ache — the hospital"
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

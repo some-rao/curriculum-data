@@ -1,0 +1,157 @@
+{
+  "id": "p04",
+  "title": "Der Weg und die Postkarte",
+  "version": 1,
+  "estimatedMin": 11,
+  "blocks": [
+    {
+      "type": "NOTE",
+      "variant": "USAGE",
+      "id": "p04_n1",
+      "title": "Mit der Tram durch die Stadt",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Three verbs get you anywhere: {{de:einsteigen}} (get on), {{de:umsteigen}} (change) and {{de:aussteigen}} (get off). All three are separable, so in a main clause the prefix travels to the end and the station name sits in the middle. The word for the stop is {{de:die Haltestelle}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Sie steigen am Bahnhof in die Tram Nummer 8 ein. Am Marktplatz steigen Sie um. Sie steigen an der Haltestelle Museum aus.\n"
+        },
+        {
+          "lang": "en",
+          "text": "You get on tram 8 at the station, change at the market square and get off at the Museum stop. Two more phrases make the description complete: {{de:Zum Museum fährt man mit der Tram}} — you take the tram to the museum — and {{de:ohne Umsteigen}}, which means the line takes you there directly.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Notice that the destination takes {{de:zum}} or {{de:zur}}: {{de:zum Bahnhof}}, {{de:zur Altstadt}}. The preposition already contains the article, so nothing else is needed before the noun.\n"
+        }
+      ]
+    },
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p04_r1",
+      "headline": "Viele Grüße aus Basel",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A postcard has five moves and almost no room: a greeting, where you are and how it is, what you have done, what comes next, and a closing line. Read this one and find each move — the whole text is shorter than a shopping list.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Liebe Tante Ruth, lieber Onkel Peter, viele Grüße aus Basel! Die Stadt ist wunderschön. Gestern haben wir die Altstadt besichtigt und eine Stadtführung gemacht. Heute regnet es, also gehen wir ins Museum. Morgen fahren wir mit der Tram zum Zoo. Bis bald und viele Grüße, Marla und Jonas.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Dear Aunt Ruth, dear Uncle Peter, many greetings from Basel. The city is beautiful. Yesterday we visited the old town and went on a city tour. Today it is raining, so we are going to the museum. Tomorrow we are taking the tram to the zoo. See you soon and many greetings, Marla and Jonas.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The postcard needs only two tenses: the Perfekt for what is finished ({{de:haben besichtigt}}, {{de:haben gemacht}}) and the present for today and tomorrow. A greeting in the dative opens it — {{de:Liebe Tante Ruth}}, {{de:Lieber Onkel Peter}} — and {{de:viele Grüße}} closes it.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p04_ex1",
+      "title": "Die Postkarte, Zeile für Zeile",
+      "items": [
+        {
+          "german": "Liebe Tante Ruth, lieber Onkel Peter,",
+          "english": "Dear Aunt Ruth, dear Uncle Peter,"
+        },
+        {
+          "german": "viele Grüße aus Basel!",
+          "english": "many greetings from Basel!"
+        },
+        {
+          "german": "Die Stadt ist wunderschön.",
+          "english": "The city is beautiful."
+        },
+        {
+          "german": "Gestern haben wir die Altstadt besichtigt.",
+          "english": "Yesterday we visited the old town."
+        },
+        {
+          "german": "Heute regnet es, also gehen wir ins Museum.",
+          "english": "Today it is raining, so we are going to the museum."
+        },
+        {
+          "german": "Morgen fahren wir mit der Tram zum Zoo.",
+          "english": "Tomorrow we are taking the tram to the zoo."
+        },
+        {
+          "german": "Bis bald und viele Grüße",
+          "english": "See you soon and many greetings"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p04_g1",
+      "ruleHeadline": "Sätze verbinden mit denn",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "{{de:denn}} joins two main clauses and gives the reason for the first one. It is a coordinating conjunction, so nothing in the second clause moves: subject, verb, then the rest, exactly as if the clause stood alone.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Die Stadt ist toll, denn man kann viel machen. Ich mag das Museum, denn die Kunst gefällt mir.\n"
+        },
+        {
+          "lang": "en",
+          "text": "That is the whole rule, and it is also the difference from {{de:weil}}. {{de:Weil}} is a subordinating conjunction and sends the verb to the end; {{de:denn}} leaves the verb in position two. Learners often copy the wrong order across, so learn the pair as a pair.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Put a comma before {{de:denn}}, and do not use it to open a sentence on its own. In a postcard or a report it is the easiest way to add a reason without building a second sentence.\n"
+        }
+      ],
+      "englishBridge": "English because covers both jobs. German splits them — denn keeps the clause straight, weil bends it.",
+      "targetSentenceGerman": "Die Stadt ist toll, denn man kann viel machen.",
+      "targetSentenceEnglish": "The city is great because there is a lot to do.",
+      "examples": [
+        {
+          "german": "Die Stadt ist toll, denn man kann viel machen.",
+          "english": "The city is great because there is a lot to do."
+        },
+        {
+          "german": "Ich mag das Museum, denn die Kunst gefällt mir.",
+          "english": "I like the museum because I like the art."
+        },
+        {
+          "german": "Wir essen viel, denn das Essen ist gut.",
+          "english": "We eat a lot because the food is good."
+        },
+        {
+          "german": "Abends sind wir müde, denn wir laufen viel.",
+          "english": "In the evening we are tired because we walk a lot."
+        },
+        {
+          "german": "Wir fahren mit der Tram, denn der Weg ist weit.",
+          "english": "We take the tram because the way is long."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p04_v1",
+      "title": "Weg, Haltestelle und Postkarte",
+      "wordIds": [
+        "w_weg",
+        "w_haltestelle",
+        "w_einsteigen",
+        "w_umsteigen",
+        "w_postkarte",
+        "w_viele_gruesse",
+        "w_denn"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

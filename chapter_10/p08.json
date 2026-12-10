@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 2,
+  "id": "p08",
+  "title": "Jobs rund ums Jahr",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p08_l1",
+      "headline": "Drei Jobs, drei Jahreszeiten",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Some jobs exist for six weeks and then disappear: a Christmas market, a sailing school, a summer festival. Read the three short texts and collect four facts for each one — where, when, what the person does, and how they feel about the money.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The numbers are the easiest thing to catch and the easiest thing to mix up. Underline every number first, then read the sentence around it. Twelve thousand visitors, four weeks and five years are not the same kind of number.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Mia — Weihnachtsmarkt",
+          "german": "Seit fünf Jahren arbeite ich im Winter auf dem Weihnachtsmarkt. Ich verkaufe Glühwein und Stollen. Der Markt dauert vier Wochen, von Ende November bis zum 23. Dezember. Jedes Jahr kommen viele Besucher aus dem Ausland. Ich verdiene nicht viel, aber die Arbeit macht Spaß.",
+          "english": "I have worked at the Christmas market in winter for five years. I sell mulled wine and stollen. The market lasts four weeks, from the end of November to 23 December. Every year many visitors come from abroad. I do not earn much, but the work is fun."
+        },
+        {
+          "speaker": "Ben — Segelschule",
+          "german": "Ich bin Segellehrer. Von Mai bis September arbeite ich jeden Tag am See. Ich zeige den Gästen das Boot und erkläre den Wind. Die Arbeit ist anstrengend, aber ich bin den ganzen Tag draußen.",
+          "english": "I am a sailing instructor. From May to September I work at the lake every day. I show the guests the boat and explain the wind. The work is exhausting, but I am outside all day."
+        },
+        {
+          "speaker": "Lena — Festival",
+          "german": "Im Sommer arbeite ich auf einem Festival in den Bergen. Ich bin Kellnerin in einem Zelt. Jedes Jahr kommen 12.000 Menschen. Der Job ist stressig, aber ich verdiene gut.",
+          "english": "In summer I work at a festival in the mountains. I am a waitress in a tent. Every year 12,000 people come. The job is stressful, but I earn well."
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "EXAMPLE_BOX",
+      "id": "p08_ex1",
+      "title": "Wer sagt was?",
+      "items": [
+        {
+          "german": "Ich bin den ganzen Tag draußen.",
+          "english": "Ben, the sailing instructor — I am outside all day."
+        },
+        {
+          "german": "Der Job ist stressig, aber ich verdiene gut.",
+          "english": "Lena, the festival waitress — the job is stressful, but I earn well."
+        },
+        {
+          "german": "Die Arbeit macht Spaß, aber ich bekomme nicht viel Geld.",
+          "english": "Mia, the market seller — the work is fun, but I do not get much money."
+        },
+        {
+          "german": "Ich arbeite im Winter auf dem Weihnachtsmarkt.",
+          "english": "Mia — I work at the Christmas market in winter."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p08_v1",
+      "title": "Saisonjobs und was sie bringen",
+      "wordIds": [
+        "w_koch",
+        "w_kellner",
+        "w_verkaufen",
+        "w_dauern",
+        "w_urlaub",
+        "w_kunde",
+        "w_verdienen",
+        "w_anstrengend",
+        "w_freundlich"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p08_q1",
+      "points": 2,
+      "topic": "Zahlen im Text verstehen",
+      "passage": "Von Mai bis September arbeite ich jeden Tag am See.",
+      "prompt": "When does Ben work at the lake?",
+      "options": [
+        "From May to September.",
+        "From November to December.",
+        "All year round."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The pair for from and to marks the two ends of a period. May to September is the summer season; November and December belong to Mia's Christmas market. Reading the name in front of the quote tells you whose calendar you are in.\n",
+      "concept": {
+        "title": "von … bis",
+        "rule": "The pair for from and to gives the start and the end of a period, whether it is months, days or hours.\n",
+        "exampleGerman": "Ich arbeite von Mai bis September am See.",
+        "exampleEnglish": "I work at the lake from May to September."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p08_q2",
+      "points": 3,
+      "topic": "Wörter aus den drei Texten",
+      "prompt": "Match the words from the three texts.",
+      "pairs": [
+        {
+          "german": "der Weihnachtsmarkt",
+          "english": "Christmas market"
+        },
+        {
+          "german": "die Segelschule",
+          "english": "sailing school"
+        },
+        {
+          "german": "das Zelt",
+          "english": "tent"
+        },
+        {
+          "german": "der Besucher",
+          "english": "visitor"
+        },
+        {
+          "german": "draußen",
+          "english": "outside"
+        },
+        {
+          "german": "die Berge",
+          "english": "mountains"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "p07",
+  "title": "Kneipen, Cafés und Strandbars",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p07_r1",
+      "headline": "Wo man in D-A-CH sitzt",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A short reading about four kinds of place where people meet. You do not have to understand every adjective. Read for four facts only: where it is, when it is open, what you can drink, and whether you may bring your own food.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Das Kaffeehaus ist alt und ruhig. Man sitzt lange am Tisch, liest Zeitung und bestellt einen Kaffee. Ein Kuchen gehört dazu, und niemand schickt dich nach einer Stunde weg.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Die Kneipe ist das Gegenteil: klein, laut und am Abend voll. In Wien heißt sie Beisl, in der Schweiz Beiz. Man trinkt Bier oder Wein und isst oft nur eine kleine Suppe.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Im Sommer sitzen viele Menschen im Biergarten. Man trinkt Bier unter Bäumen und darf das Essen selbst mitbringen.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Die Strandbar liegt an einem Fluss oder an einem See. Sie ist nur im Sommer geöffnet und schließt bei Regen.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Four places, four different habits. The café wants you to stay, the pub wants you to talk, the beer garden wants you outside, and the beach bar wants good weather. That contrast is the whole text — the details only decorate it.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Which one would you visit? A useful answer names the place and gives one reason: {{de:Ich möchte gern ein Kaffeehaus besuchen, weil man dort lange sitzen kann.}} You do not need {{de:weil}} yet; two short sentences do the same job.\n"
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "CULTURE",
+      "id": "p07_n1",
+      "title": "Lesen, ohne alles zu verstehen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A text in a foreign language is not a vocabulary test. Decide before you read what you are looking for, then let your eye jump to the words that answer it: a time, a price, a place, a name. The rest of the sentence can stay fuzzy.\n"
+        },
+        {
+          "lang": "en",
+          "text": "In this text the useful words are {{de:alt}}, {{de:ruhig}}, {{de:klein}}, {{de:laut}}, {{de:im Sommer}} and {{de:bei Regen}}. Everything else is decoration around them.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wien: Beisl · Schweiz: Beiz · Deutschland: Kneipe\n"
+        },
+        {
+          "lang": "en",
+          "text": "The three countries of the German-speaking area do not always use the same word for the same thing. A pub is a {{de:Kneipe}} in Germany, a {{de:Beisl}} in Vienna and a {{de:Beiz}} in Switzerland. Recognising the regional word is enough; you do not have to use it yourself.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p07_ex1",
+      "title": "Die vier Lokale in Sätzen",
+      "items": [
+        {
+          "german": "Das Kaffeehaus ist alt und ruhig.",
+          "english": "The coffee house is old and quiet."
+        },
+        {
+          "german": "Man sitzt lange am Tisch und liest Zeitung.",
+          "english": "You sit at the table for a long time and read the newspaper."
+        },
+        {
+          "german": "Die Kneipe ist klein, laut und am Abend voll.",
+          "english": "The pub is small, loud and full in the evening."
+        },
+        {
+          "german": "Man trinkt Bier oder Wein und isst oft nur eine kleine Suppe.",
+          "english": "You drink beer or wine and often eat only a small soup."
+        },
+        {
+          "german": "In Wien heißt die Kneipe Beisl.",
+          "english": "In Vienna the pub is called a Beisl."
+        },
+        {
+          "german": "Im Biergarten darf man das Essen selbst mitbringen.",
+          "english": "In the beer garden you may bring your own food."
+        },
+        {
+          "german": "Im Sommer sitzen viele Menschen im Biergarten.",
+          "english": "In summer many people sit in the beer garden."
+        },
+        {
+          "german": "Die Strandbar ist nur im Sommer geöffnet.",
+          "english": "The beach bar is only open in summer."
+        },
+        {
+          "german": "Sie schließt bei Regen.",
+          "english": "It closes when it rains."
+        },
+        {
+          "german": "Welches Lokal möchtest du besuchen?",
+          "english": "Which place would you like to visit?"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p07_v1",
+      "title": "Lokale in D-A-CH",
+      "wordIds": [
+        "w_cafe",
+        "w_kneipe",
+        "w_biergarten",
+        "w_strandbar"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

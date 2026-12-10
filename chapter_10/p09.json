@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 2,
+  "id": "p09",
+  "title": "Die Stellenanzeige",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p09_l1",
+      "headline": "Eine Anzeige und eine Nachricht",
+      "paragraphs": [
+        {
+          "lang": "de",
+          "text": "STUDENTENJOB: Produkte zeigen und Kunden beraten. Wir suchen eine freundliche Person für unseren Stand im Einkaufszentrum. Du zeigst unser Produkt und sprichst mit vielen Kunden. Arbeitszeiten: Montag bis Freitag, 11 bis 16 Uhr. Bezahlung: 14 Euro pro Stunde. Schick uns deine Bewerbung an jobs@beispiel.de\n"
+        },
+        {
+          "lang": "en",
+          "text": "Every advert has the same five things: who they want, what you do, when you work, what they pay, and where to send the application. This one says: they want a friendly person for their stand in a shopping centre, you show the product and speak to many customers, the hours are Monday to Friday from eleven to four, and the pay is fourteen euros an hour. Read every number with its label attached — 11 and 16 are times, 14 is money.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Seit einer Woche arbeite ich hier. Eigentlich ist es nicht schlecht: Ich habe mit vielen Leuten gesprochen und das hat Spaß gemacht. Das Geld ist nicht so gut, aber ich habe keinen Stress. Toll sind die Arbeitszeiten: von elf bis vier. Am Morgen kann ich lange schlafen. Nur das Kostüm ist hässlich und zu warm.\n"
+        },
+        {
+          "lang": "en",
+          "text": "That is Max one week later: he has spoken with many people and enjoyed it, the pay is not great but there is no stress, the hours let him sleep in, and only the costume is ugly and too warm. Two things he likes, two he does not. The Perfekt carries the experience; the present carries his opinion.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "die Anzeige",
+          "english": "the advert"
+        },
+        {
+          "german": "die Bewerbung",
+          "english": "the application"
+        },
+        {
+          "german": "der Kunde",
+          "english": "the customer"
+        },
+        {
+          "german": "die Arbeitszeiten",
+          "english": "the working hours"
+        },
+        {
+          "german": "die Bezahlung",
+          "english": "the pay"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "EXAMPLE_BOX",
+      "id": "p09_ex1",
+      "title": "Sätze aus der Anzeige und aus der Nachricht",
+      "items": [
+        {
+          "german": "Du zeigst unser Produkt und sprichst mit vielen Kunden.",
+          "english": "You show our product and speak to many customers."
+        },
+        {
+          "german": "Schick uns deine Bewerbung.",
+          "english": "Send us your application."
+        },
+        {
+          "german": "Ich habe mit vielen Leuten gesprochen.",
+          "english": "I spoke with many people."
+        },
+        {
+          "german": "Das Geld ist nicht so gut, aber ich habe keinen Stress.",
+          "english": "The pay is not great, but I have no stress."
+        },
+        {
+          "german": "Am Morgen kann ich lange schlafen.",
+          "english": "In the morning I can sleep in."
+        },
+        {
+          "german": "Nur das Kostüm ist hässlich und zu warm.",
+          "english": "Only the costume is ugly and too warm."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p09_v1",
+      "title": "Anzeige, Bewerbung, erster Arbeitstag",
+      "wordIds": [
+        "w_praktikum",
+        "w_bewerbung",
+        "w_stelle",
+        "w_anzeige",
+        "w_projekt",
+        "w_kunde",
+        "w_zeigen",
+        "w_verkaufen",
+        "w_geld"
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p09_n1",
+      "title": "Vor dem Gespräch",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "An interview starts before you enter the room. Choose your clothes the evening before, look up the company, and find the way on a map so that you arrive ten minutes early rather than ten minutes late.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Kleidung wählen · Informationen über die Firma suchen · den Weg recherchieren · pünktlich kommen\n"
+        },
+        {
+          "lang": "en",
+          "text": "Prepare two sentences about yourself as well: what you have done and what you can do. {{de:Ich habe drei Jahre im Restaurant gearbeitet.}} is a whole answer in one line, and the Perfekt makes it sound like an experience rather than a hope.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p09_q1",
+      "points": 2,
+      "topic": "Eine Anzeige lesen",
+      "passage": "Bezahlung — 14 Euro pro Stunde. Arbeitszeiten — Montag bis Freitag, 11 bis 16 Uhr.",
+      "prompt": "How much does the job pay?",
+      "options": [
+        "14 euros an hour.",
+        "11 euros an hour.",
+        "16 euros an hour."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The label in front of a number tells you what it measures. The word for pay introduces money, the word for working hours introduces times. 11 and 16 are the start and the end of the working day, not money.\n",
+      "concept": {
+        "title": "Zahlen in einer Anzeige lesen",
+        "rule": "Read the label before the number: the word for pay introduces money, the word for working hours introduces times, and the pair for from and to gives the start and the end of the day.\n",
+        "exampleGerman": "Die Bezahlung ist 14 Euro pro Stunde.",
+        "exampleEnglish": "The pay is 14 euros an hour."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p09_q2",
+      "points": 3,
+      "topic": "Wörter aus der Anzeige",
+      "prompt": "Match the words from the advert with their meanings.",
+      "pairs": [
+        {
+          "german": "die Bewerbung",
+          "english": "application"
+        },
+        {
+          "german": "die Bezahlung",
+          "english": "pay"
+        },
+        {
+          "german": "die Arbeitszeiten",
+          "english": "working hours"
+        },
+        {
+          "german": "der Stand",
+          "english": "stand"
+        },
+        {
+          "german": "das Kostüm",
+          "english": "costume"
+        },
+        {
+          "german": "der Kunde",
+          "english": "customer"
+        }
+      ]
+    }
+  ]
+}

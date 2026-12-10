@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "id": "p02",
+  "title": "Mein Lieblingszimmer",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p02_r1",
+      "headline": "Vier Lieblingsorte",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Four people answer the same question: where in your flat are you happiest? Read the texts once for the room, then again for the reason. The reason is always a small, concrete thing — a desk by the window, a table with six chairs, a plant in the sun.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Mein Lieblingszimmer ist das Arbeitszimmer. Es ist klein, aber sehr hell. Mein Schreibtisch steht am Fenster. Dort schreibe ich am Morgen und höre Musik. Am Abend ist das Zimmer ruhig, das finde ich gut.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich bin besonders gern in der Küche. Die Küche ist sehr wichtig in unserer Wohnung. Am Abend koche ich dort und wir essen zusammen. Der Tisch ist groß, sechs Personen haben Platz. Dann ist es laut, aber schön laut.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Mein Lieblingsplatz ist der Balkon. Er ist nicht groß, aber er ist grün: viele Pflanzen und ein Tisch. Im Sommer trinke ich dort Tee und lese die Zeitung. Die Straße ist laut, aber auf dem Balkon ist es ruhig.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Das Wohnzimmer mag ich auch sehr. Das Sofa ist alt, aber gemütlich. Wir sehen dort Filme und sprechen über den Tag. Der Teppich ist blau, und an der Wand hängt ein Bild. Ich wohne gern hier.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Notice the shape all four texts share: the room, one detail that proves it, then what the person does there. When you answer the question yourself, use the same three steps. The frame below gives you the first two.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "das Arbeitszimmer",
+          "english": "the study"
+        },
+        {
+          "german": "Der Schreibtisch steht am Fenster.",
+          "english": "The desk is by the window."
+        },
+        {
+          "german": "Der Tisch ist groß, sechs Personen haben Platz.",
+          "english": "The table is big; six people fit around it."
+        },
+        {
+          "german": "an der Wand hängt ein Bild",
+          "english": "a picture hangs on the wall"
+        }
+      ]
+    },
+    {
+      "type": "PATTERN",
+      "variant": "FORMULA",
+      "id": "p02_pat1",
+      "title": "Mein Lieblingszimmer ist …",
+      "formula": "Mein Lieblingszimmer ist + [Raum]. Dort + [Verb] + ich gern.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The frame has two halves. The first names the room after {{de:ist}}. The second begins with {{de:dort}} and puts the verb right behind it, because {{de:dort}} now holds position one — the same rule you know from time phrases.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Mein Lieblingszimmer ist die Küche. Dort koche ich gern. · Mein Lieblingszimmer ist das Wohnzimmer. Dort lese ich gern.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Swap the room and the activity and you can answer for any flat, including your own. If you prefer a place outside, use {{de:Mein Lieblingsplatz ist …}} — a balcony and a corner by the window are places too.\n"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Mein Lieblingszimmer ist das Arbeitszimmer. Dort arbeite ich gern.",
+          "english": "My favourite room is the study. I like working there."
+        },
+        {
+          "german": "Mein Lieblingszimmer ist die Küche. Dort koche ich gern.",
+          "english": "My favourite room is the kitchen. I like cooking there."
+        },
+        {
+          "german": "Mein Lieblingsplatz ist der Balkon. Dort lese ich gern.",
+          "english": "My favourite place is the balcony. I like reading there."
+        },
+        {
+          "german": "Mein Lieblingszimmer ist das Wohnzimmer. Dort sehe ich gern Filme.",
+          "english": "My favourite room is the living room. I like watching films there."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p02_v1",
+      "title": "Lieblingsorte",
+      "wordIds": [
+        "w_balkon",
+        "w_terrasse",
+        "w_fenster",
+        "w_teppich",
+        "w_schreibtisch",
+        "w_lampe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "p01",
+  "title": "Fit und gesund: Annikas Tagebuch",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p01_n1",
+      "title": "Worum es in dieser Lektion geht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "This lesson is about the body and how you look after it. You will read a health diary, learn the words for body parts, describe what hurts at the doctor's, understand instructions and pass them on to somebody else.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Annika is thirty-four, works in an office and wants to change her daily habits for eight weeks. Her diary opens the lesson because it is full of the sentences you need: {{de:Ich esse viel Obst}}, {{de:Ich trinke viel Wasser}}, {{de:Ich jogge dreimal pro Woche}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich esse viel Obst und wenig Süßigkeiten. Ich trinke jeden Tag viel Wasser. Ich jogge dreimal pro Woche. Am Abend gehe ich früh ins Bett.\n"
+        },
+        {
+          "lang": "en",
+          "text": "By the last page you can name the parts of the body, say where it hurts, tell the doctor what happened and give simple advice to a friend. The grammar behind all of that is small: the imperative and three modal verbs.\n"
+        }
+      ]
+    },
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p01_r1",
+      "headline": "Acht Wochen gesund — Annikas Tagebuch",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Read the diary once for the story, not for every word. Annika writes about food, sport and sleep, and each entry is only a few lines long. Watch the dates: they tell you how far the experiment has gone.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Montag, 3. März. Heute beginnt mein Experiment: acht Wochen gesund leben. Ich esse dreimal am Tag und trinke viel Wasser. Die Schokolade kommt in den Schrank — für später.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Mittwoch, 5. März. Um halb sieben jogge ich im Park. Danach dusche ich und frühstücke. Ich bin fit für den Tag.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Montag, 10. März. Mittags esse ich nur einen Salat. Am Abend koche ich eine Suppe. Ich habe oft Hunger, aber ich mache weiter.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Sonntag, 30. März. Ich bin oft müde, aber ich schlafe gut. Meine Nachbarin sagt: »Du siehst gut aus!«\n"
+        },
+        {
+          "lang": "de",
+          "text": "Sonntag, 20. April. Noch eine Woche. Ich habe viel Obst gegessen und wenig Süßigkeiten. Das Experiment ist nicht leicht, aber es hilft.\n"
+        },
+        {
+          "lang": "en",
+          "text": "On 3 March Annika starts her eight-week experiment. She eats three times a day, drinks a lot of water and puts the chocolate in the cupboard. On 5 March she jogs in the park at half past six, then showers and has breakfast. A week later she eats only a salad at midday and cooks a soup in the evening; she is often hungry but carries on. At the end of March she is often tired, but she sleeps well, and her neighbour says she looks good. On 20 April, with one week to go, she has eaten a lot of fruit and few sweets.\n"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p01_v1",
+      "title": "Gesund leben",
+      "wordIds": [
+        "w_gesund",
+        "w_suessigkeiten",
+        "w_joggen",
+        "w_fitnessstudio",
+        "w_fruehstueck",
+        "w_hunger",
+        "w_essen",
+        "w_trinken",
+        "w_experiment"
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p01_ex1",
+      "title": "Gesund leben — was kann man machen?",
+      "items": [
+        {
+          "german": "Viel Obst und Gemüse essen.",
+          "english": "Eat plenty of fruit and vegetables."
+        },
+        {
+          "german": "Wenig Süßigkeiten essen.",
+          "english": "Eat few sweets."
+        },
+        {
+          "german": "Jeden Tag spazieren gehen.",
+          "english": "Go for a walk every day."
+        },
+        {
+          "german": "Dreimal pro Woche Sport machen.",
+          "english": "Do sport three times a week."
+        },
+        {
+          "german": "Viel Wasser trinken.",
+          "english": "Drink plenty of water."
+        },
+        {
+          "german": "Früh ins Bett gehen.",
+          "english": "Go to bed early."
+        },
+        {
+          "german": "Am Wochenende Fahrrad fahren.",
+          "english": "Cycle at the weekend."
+        },
+        {
+          "german": "Nicht so viel sitzen.",
+          "english": "Do not sit so much."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

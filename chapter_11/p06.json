@@ -1,0 +1,187 @@
+{
+  "id": "p06",
+  "title": "Im Kaufhaus",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p06_d1",
+      "headline": "Wo finde ich …?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A department store is a building full of answers to one question: {{de:Wo finde ich …?}} In the dialogue a customer is looking for three very different things, and the assistant sends her to three different floors.\n"
+        },
+        {
+          "lang": "en",
+          "text": "You do not need to understand the whole answer. Listen for the floor first — {{de:Erdgeschoss}}, {{de:Untergeschoss}}, {{de:vierter Stock}} — and only then for the department. That is how you find your way in a real store too.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Kundin",
+          "german": "Entschuldigung, wo finde ich Parfüm?",
+          "english": "Excuse me, where do I find perfume?"
+        },
+        {
+          "speaker": "Verkäufer",
+          "german": "Parfüm gibt es im Erdgeschoss, bei der Kosmetik.",
+          "english": "Perfume is on the ground floor, in cosmetics."
+        },
+        {
+          "speaker": "Kundin",
+          "german": "Danke. Und wo gibt es Tee?",
+          "english": "Thank you. And where is tea?"
+        },
+        {
+          "speaker": "Verkäufer",
+          "german": "Lebensmittel finden Sie im Untergeschoss.",
+          "english": "You will find food in the basement."
+        },
+        {
+          "speaker": "Kundin",
+          "german": "Ich suche auch noch einen USB-Stick.",
+          "english": "I am also looking for a USB stick."
+        },
+        {
+          "speaker": "Verkäufer",
+          "german": "Technik finden Sie im vierten Stock.",
+          "english": "You will find electronics on the fourth floor."
+        },
+        {
+          "speaker": "Kundin",
+          "german": "Im vierten Stock. Und die Kasse?",
+          "english": "On the fourth floor. And the checkout?"
+        },
+        {
+          "speaker": "Verkäufer",
+          "german": "Die Kasse ist auch im vierten Stock, gleich links.",
+          "english": "The checkout is on the fourth floor too, immediately on the left."
+        },
+        {
+          "speaker": "Kundin",
+          "german": "Vielen Dank für Ihre Hilfe!",
+          "english": "Thank you very much for your help!"
+        },
+        {
+          "speaker": "Verkäufer",
+          "german": "Gern. Schönen Tag noch!",
+          "english": "You're welcome. Have a nice day!"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p06_ex1",
+      "title": "Im Kaufhaus fragen und antworten",
+      "items": [
+        {
+          "german": "Entschuldigung, wo finde ich Parfüm?",
+          "english": "Excuse me, where do I find perfume?"
+        },
+        {
+          "german": "Wo gibt es hier Tee?",
+          "english": "Where is tea here?"
+        },
+        {
+          "german": "Ich suche einen USB-Stick.",
+          "english": "I am looking for a USB stick."
+        },
+        {
+          "german": "Haben Sie auch Kameras?",
+          "english": "Do you also have cameras?"
+        },
+        {
+          "german": "Das gibt es im Erdgeschoss.",
+          "english": "That is on the ground floor."
+        },
+        {
+          "german": "Technik finden Sie im vierten Stock.",
+          "english": "You will find electronics on the fourth floor."
+        },
+        {
+          "german": "Tut mir leid, das haben wir nicht.",
+          "english": "I am sorry, we do not have that."
+        },
+        {
+          "german": "Danke für Ihre Hilfe!",
+          "english": "Thank you for your help!"
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "USAGE",
+      "id": "p06_n1",
+      "title": "Ein Kaufhaus lesen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "German counts floors differently from English. The {{de:Erdgeschoss}} is the level you walk into from the street, the {{de:Untergeschoss}} is below it, and the first floor above the street is {{de:der erste Stock}}. A shop that says {{de:im dritten Stock}} means three flights up, not two.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Signs are built out of word parts you already know. {{de:Foto}} plus {{de:Zubehör}} gives the photo department; {{de:Sport}} plus {{de:Kleidung}} gives sportswear; {{de:Schreibwaren}} is everything for writing. Look for the part you recognise instead of reading the whole word.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Erdgeschoss: Kosmetik, Uhren, Schmuck, Bücher · Erster Stock: Damenmode, Schuhe · Vierter Stock: Computer, Technik, Kasse · Untergeschoss: Lebensmittel, Küche\n"
+        },
+        {
+          "lang": "en",
+          "text": "If you cannot find a floor at all, the phrase {{de:Wo finde ich …?}} is enough. Nobody expects a full sentence in a department store, and {{de:Entschuldigung}} at the front makes it polite.\n"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p06_v1",
+      "title": "Im Kaufhaus",
+      "wordIds": [
+        "w_kaufhaus",
+        "w_stock",
+        "w_erdgeschoss",
+        "w_kasse",
+        "w_suchen",
+        "w_finden",
+        "w_helfen",
+        "w_tasche"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p06_q1",
+      "points": 3,
+      "topic": "Orientierung im Kaufhaus",
+      "prompt": "Match the German phrase with its meaning.",
+      "pairs": [
+        {
+          "german": "im Erdgeschoss",
+          "english": "on the ground floor"
+        },
+        {
+          "german": "im Untergeschoss",
+          "english": "in the basement"
+        },
+        {
+          "german": "im dritten Stock",
+          "english": "on the third floor"
+        },
+        {
+          "german": "an der Kasse",
+          "english": "at the checkout"
+        },
+        {
+          "german": "Tut mir leid, das haben wir nicht.",
+          "english": "I am sorry, we do not have that."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

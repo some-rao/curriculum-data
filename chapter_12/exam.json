@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_12",
+  "title": "Kapitel 12 - Goethe-Test",
+  "timeLimitMin": 12,
+  "passPercent": 70,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "q0_intro",
+      "headline": "Kurz wiederholen",
+      "bodyGerman": "Letzte Woche waren Jonas und seine Schwester in Hamburg. Sie haben in einer Jugendherberge übernachtet. Am ersten Tag haben sie die Altstadt besichtigt und eine Stadtführung gemacht. Am Abend hat es geregnet, denn das Wetter war schlecht. Am nächsten Tag haben sie mit der Tram das Museum gefunden.\n",
+      "bodyEnglish": "Read the short report once, then answer the questions. Each question saves a concept you can look up later.\n"
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q1",
+      "points": 2,
+      "topic": "Pronomen man",
+      "passage": "Sie sprechen über das Angebot in Ihrer Stadt.",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Man kann in der Altstadt gut essen.",
+        "Man können in der Altstadt gut essen.",
+        "Man isst in der Altstadt gut können."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "man behaves like er or sie, so the verb takes the third person singular ending. können would need a plural subject, and the third option puts the infinitive in the wrong place.\n",
+      "concept": {
+        "title": "man + 3. Person Singular",
+        "rule": "man means people in general and always takes the verb in the third person singular, exactly like er, sie and es.\n",
+        "exampleGerman": "Man kann in der Altstadt gut essen.",
+        "exampleEnglish": "You can eat well in the old town."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q2",
+      "points": 3,
+      "topic": "Fragewörter",
+      "prompt": "Fill the gap with wer, wen, wem or was.",
+      "items": [
+        {
+          "sentence": "___ hat dir in Hamburg geholfen? — Ein Taxifahrer.",
+          "answers": [
+            "Wer"
+          ],
+          "hint": "die Person, die hilft (Nominativ)"
+        },
+        {
+          "sentence": "___ hast du gefragt? — Den Taxifahrer.",
+          "answers": [
+            "Wen"
+          ],
+          "hint": "die Person, die man fragt (Akkusativ)"
+        },
+        {
+          "sentence": "___ hat der Taxifahrer geholfen? — Meiner Schwester.",
+          "answers": [
+            "Wem"
+          ],
+          "hint": "helfen + Dativ"
+        },
+        {
+          "sentence": "___ habt ihr am Wochenende gemacht? — Wir haben Museen besucht.",
+          "answers": [
+            "Was"
+          ],
+          "hint": "eine Sache"
+        }
+      ],
+      "explanationEnglish": "The answer's article tells you the case. Den Taxifahrer is accusative, so the question is wen; meiner Schwester is dative, so the question is wem; a thing takes was in both nominative and accusative.\n",
+      "concept": {
+        "title": "Wer, Wen, Wem, Was",
+        "rule": "Wer asks for the subject, wen for the accusative object and wem for the dative object. For things, was covers nominative and accusative.\n",
+        "exampleGerman": "Wem hat der Taxifahrer geholfen? — Meiner Schwester.",
+        "exampleEnglish": "Whom did the taxi driver help? — My sister."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "q3",
+      "points": 3,
+      "topic": "Reisen",
+      "prompt": "Match the German words with their English meanings.",
+      "pairs": [
+        {
+          "german": "die Jugendherberge",
+          "english": "youth hostel"
+        },
+        {
+          "german": "übernachten",
+          "english": "to stay overnight"
+        },
+        {
+          "german": "der Reisebericht",
+          "english": "travel report"
+        },
+        {
+          "german": "die Sehenswürdigkeit",
+          "english": "sight"
+        },
+        {
+          "german": "der Koffer",
+          "english": "suitcase"
+        },
+        {
+          "german": "das Wetter",
+          "english": "weather"
+        }
+      ],
+      "explanationEnglish": "These six words carry most of a travel report: where you slept, what you wrote, what you saw, what you carried and whether the sky was kind to you.\n",
+      "concept": {
+        "title": "Wortschatz Reisen",
+        "rule": "A travel report needs the place you slept, the things you visited and a comment on the weather. Learn the nouns with their article.\n",
+        "exampleGerman": "Wir haben in einer Jugendherberge übernachtet.",
+        "exampleEnglish": "We stayed in a youth hostel."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "q4",
+      "points": 3,
+      "topic": "Sätze verbinden mit denn",
+      "prompt": "Put the sentence in order.",
+      "builder": {
+        "fixedPrefix": "Ich mag das Museum,",
+        "solutionWords": [
+          "denn",
+          "die",
+          "Kunst",
+          "gefällt",
+          "mir"
+        ],
+        "wordPool": [
+          "denn",
+          "die",
+          "Kunst",
+          "gefällt",
+          "mir",
+          "weil",
+          "ist"
+        ]
+      },
+      "explanationEnglish": "denn opens the second main clause and the verb stays in position two, directly after the subject. weil would send gefällt to the end, so it cannot fill this gap.\n",
+      "concept": {
+        "title": "denn hält die Wortstellung",
+        "rule": "denn joins two main clauses and gives a reason. The second clause keeps normal word order; unlike weil, denn does not move the verb to the end.\n",
+        "exampleGerman": "Ich mag das Museum, denn die Kunst gefällt mir.",
+        "exampleEnglish": "I like the museum because I like the art."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q5",
+      "points": 2,
+      "topic": "Zeitangaben mit Dativ",
+      "passage": "Sie erzählen von Ihrer Reise.",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Seit einer Woche sind wir wieder zu Hause.",
+        "Seit eine Woche sind wir wieder zu Hause.",
+        "Seit einem Woche sind wir wieder zu Hause."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "seit takes the dative. Woche is feminine, and the feminine dative article is einer. eine is nominative or accusative, and einem belongs to masculine or neuter nouns.\n",
+      "concept": {
+        "title": "seit + Dativ",
+        "rule": "seit is followed by the dative: seit einer Woche, seit einem Monat, seit dem Sommer.\n",
+        "exampleGerman": "Seit einer Woche sind wir wieder zu Hause.",
+        "exampleEnglish": "We have been home for a week."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q6",
+      "points": 4,
+      "topic": "Urlaub und Wetter",
+      "prompt": "Fill each gap with one word.",
+      "items": [
+        {
+          "sentence": "Im August ___ wir an die Ostsee.",
+          "answers": [
+            "fahren"
+          ],
+          "hint": "wir + fahren"
+        },
+        {
+          "sentence": "Es ___ und ist kalt.",
+          "answers": [
+            "regnet"
+          ],
+          "hint": "Regen"
+        },
+        {
+          "sentence": "Die Sonne ___ und es ist warm.",
+          "answers": [
+            "scheint"
+          ],
+          "hint": "Sonne"
+        },
+        {
+          "sentence": "Wir haben 18 ___.",
+          "answers": [
+            "Grad"
+          ],
+          "hint": "Temperatur"
+        },
+        {
+          "sentence": "Sie steigen am Bahnhof ___ die Tram ein.",
+          "answers": [
+            "in"
+          ],
+          "hint": "einsteigen in + Akkusativ"
+        }
+      ],
+      "explanationEnglish": "The weather sentences are impersonal: es regnet, es schneit, die Sonne scheint. The last item repeats the pattern for getting on a vehicle: einsteigen in plus the accusative.\n",
+      "concept": {
+        "title": "Wetter und unterwegs",
+        "rule": "Weather is usually described with es plus a verb or es ist plus an adjective. For transport, einsteigen in takes the accusative.\n",
+        "exampleGerman": "Es regnet, aber die Sonne scheint später.",
+        "exampleEnglish": "It is raining, but the sun will shine later."
+      }
+    }
+  ]
+}

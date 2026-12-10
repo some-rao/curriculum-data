@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 2,
+  "id": "p04",
+  "title": "Mit wem muss ich sprechen?",
+  "version": 1,
+  "estimatedMin": 10,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p04_d1",
+      "headline": "Drei Fragen an einem Montag",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Laura has three things to organise: a day off, a customer visit and a birthday party. Each one begins with the same question — {{de:Mit wem muss ich sprechen?}} — and each answer names a person. That is why the little word {{de:mit}} appears in almost every line.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Listen for the difference between a person and a place. Laura speaks {{de:mit der Chefin}}, but the boss is {{de:beim Kunden}}; the team travels {{de:mit dem Bus}} and meets {{de:im Stadtpark}}. The next page turns those phrases into a rule.\n"
+        },
+        {
+          "lang": "de",
+          "text": "»Mit wem muss ich sprechen?« · »Mit der Chefin.« · »Sie ist heute beim Kunden.«\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "Mit wem muss ich sprechen?",
+          "english": "Who do I have to speak to?"
+        },
+        {
+          "german": "einen Tag frei brauchen",
+          "english": "to need a day off"
+        },
+        {
+          "german": "mit den Kollegen feiern",
+          "english": "to celebrate with the colleagues"
+        },
+        {
+          "german": "mit dem Bus fahren",
+          "english": "to go by bus"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Laura",
+          "german": "Adnan, ich brauche nächste Woche einen Tag frei. Mit wem muss ich sprechen?",
+          "english": "Adnan, I need a day off next week. Who do I have to speak to?"
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Mit der Chefin. Sie ist heute aber beim Kunden.",
+          "english": "The boss. But today she is at the customer's."
+        },
+        {
+          "speaker": "Laura",
+          "german": "Und wann kommt sie zurück?",
+          "english": "And when is she coming back?"
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Gegen vier. Ach, und am Dienstag möchte sie mit dir zum Kunden fahren.",
+          "english": "Around four. Oh, and on Tuesday she wants to go to the customer with you."
+        },
+        {
+          "speaker": "Laura",
+          "german": "Gut. Ich möchte auch mit den Kollegen meinen Geburtstag feiern. Ist das im Büro möglich?",
+          "english": "Good. I would also like to celebrate my birthday with my colleagues. Is that possible in the office?"
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Klar, wir feiern oft in der Küche. Und das Sommerfest ist auch bald.",
+          "english": "Sure, we often celebrate in the kitchen. And the summer party is soon too."
+        },
+        {
+          "speaker": "Laura",
+          "german": "Wann ist das Sommerfest?",
+          "english": "When is the summer party?"
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Am 12. Juli. Wir fahren mit dem Bus zum Stadtpark.",
+          "english": "On 12 July. We are going by bus to the city park."
+        },
+        {
+          "speaker": "Laura",
+          "german": "Super. Dann spreche ich morgen mit der Chefin.",
+          "english": "Great. Then I'll speak to the boss tomorrow."
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Mach das. Viel Glück!",
+          "english": "Do that. Good luck!"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p04_g1",
+      "ruleHeadline": "Der Dativ: mit wem?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "When you do something with a person or a thing, German puts the noun in the dative. The question is {{de:mit wem?}}, never {{de:mit wer?}}, and the article changes with the gender: {{de:der}} becomes {{de:dem}}, {{de:das}} also becomes {{de:dem}}, and {{de:die}} becomes {{de:der}}.\n"
+        },
+        {
+          "lang": "en",
+          "text": "In the plural the article becomes {{de:den}}, and most nouns add an {{de:-n}} at the end: {{de:die Kollegen}} becomes {{de:mit den Kollegen}}, {{de:die Mitarbeiter}} becomes {{de:mit den Mitarbeitern}}. If the plural already ends in -n or -s, there is nothing to add.\n"
+        },
+        {
+          "lang": "de",
+          "text": "mit dem Chef · mit der Chefin · mit dem Taxi · mit der Bahn · mit den Kollegen · mit den Mitarbeitern · mit einem Freund · mit einer Freundin\n"
+        },
+        {
+          "lang": "en",
+          "text": "The indefinite articles follow the same pattern: {{de:ein}} becomes {{de:einem}} for masculine and neuter, {{de:eine}} becomes {{de:einer}} for feminine. So Laura travels {{de:mit einem Freund und einer Freundin}} — one form for him, one for her.\n"
+        }
+      ],
+      "englishBridge": "English keeps one form for with; German changes the article behind it. Learn the article together with the noun and the dative follows.\n",
+      "targetSentenceGerman": "Laura fährt mit einem Freund und einer Freundin zum Stadtpark.",
+      "targetSentenceEnglish": "Laura goes to the city park with a male friend and a female friend.",
+      "examples": [
+        {
+          "german": "mit dem Chef",
+          "english": "with the boss"
+        },
+        {
+          "german": "mit der Chefin",
+          "english": "with the boss (female)"
+        },
+        {
+          "german": "mit dem Taxi",
+          "english": "by taxi"
+        },
+        {
+          "german": "mit der Bahn",
+          "english": "by train"
+        },
+        {
+          "german": "mit den Kollegen",
+          "english": "with the colleagues"
+        },
+        {
+          "german": "mit den Mitarbeitern",
+          "english": "with the employees"
+        },
+        {
+          "german": "mit einem Freund",
+          "english": "with a friend"
+        },
+        {
+          "german": "mit einer Freundin",
+          "english": "with a friend (female)"
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "USAGE",
+      "id": "p04_n1",
+      "title": "Aussprache: s, ss, sch und st",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "An {{de:s}} before a vowel is voiced at the start of a word or a syllable and sounds like the English z: {{de:sagen}}, {{de:Sommer}}, {{de:sie}}, {{de:lesen}}. Keep the tongue low and let the voice hum.\n"
+        },
+        {
+          "lang": "de",
+          "text": "sagen · Sommer · sie · lesen · essen · heiß\n"
+        },
+        {
+          "lang": "en",
+          "text": "Double {{de:ss}} and the letter {{de:ß}} are always voiceless, like the s in English sun. The combination {{de:sch}} is the sh sound: {{de:sprechen}}, {{de:Schule}}. And {{de:st}} at the start of a word or a syllable is spoken sh-t — {{de:Stadt}}, {{de:Stress}}, {{de:verstehen}}, {{de:Frühstück}} — while inside or at the end of a word it stays st: {{de:Fest}}, {{de:Obst}}, {{de:lustig}}, {{de:Dienstag}}.\n"
+        }
+      ]
+    }
+  ]
+}

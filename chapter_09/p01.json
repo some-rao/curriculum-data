@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "id": "p01",
+  "title": "Räume und Möbel",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p01_n1",
+      "title": "Worum es in Lektion 9 geht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "This lesson is about the place where you live. You will name the rooms, the furniture and the colours, read flat adverts, describe a flat, say where things stand, and talk about how you live and what you like about it. By the last page you can write a short text about your own home.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The first two pages give you the words. Look at the rooms as a map: the hallway connects them, the kitchen and the bathroom are wet rooms, the living room and the bedroom are where you spend your evening and your night. Furniture is easier to remember when you link it to a room — {{de:der Herd}} belongs to the kitchen, {{de:das Bett}} to the bedroom.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Die Wohnung hat eine Küche, ein Bad, ein Schlafzimmer, ein Wohnzimmer und einen Flur.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The flat has a kitchen, a bathroom, a bedroom, a living room and a hallway.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Read that sentence once for the rooms and once for the articles: {{de:die Küche}}, {{de:das Bad}}, {{de:das Schlafzimmer}}, {{de:das Wohnzimmer}}, {{de:der Flur}}. The article is part of the word from now on. Learn the two together and half of this lesson is already done.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p01_ex1",
+      "title": "Was ist in der Küche?",
+      "items": [
+        {
+          "german": "In der Küche steht der Herd.",
+          "english": "The cooker is in the kitchen."
+        },
+        {
+          "german": "Der Kühlschrank steht auch in der Küche.",
+          "english": "The fridge is in the kitchen too."
+        },
+        {
+          "german": "In der Küche stehen ein Tisch und zwei Stühle.",
+          "english": "There is a table and two chairs in the kitchen."
+        },
+        {
+          "german": "Im Wohnzimmer steht ein Sofa.",
+          "english": "There is a sofa in the living room."
+        },
+        {
+          "german": "Das Sofa ist rot.",
+          "english": "The sofa is red."
+        },
+        {
+          "german": "Im Schlafzimmer steht das Bett.",
+          "english": "The bed is in the bedroom."
+        },
+        {
+          "german": "Im Flur steht ein Regal.",
+          "english": "There is a shelf in the hallway."
+        },
+        {
+          "german": "Im Bad hängt ein Spiegel.",
+          "english": "There is a mirror in the bathroom."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p01_v1",
+      "title": "Räume und Möbel",
+      "wordIds": [
+        "w_wohnung",
+        "w_kueche",
+        "w_bad",
+        "w_schlafzimmer",
+        "w_wohnzimmer",
+        "w_arbeitszimmer",
+        "w_kinderzimmer",
+        "w_flur",
+        "w_herd",
+        "w_kuehlschrank",
+        "w_schrank",
+        "w_sofa",
+        "w_bett",
+        "w_tisch",
+        "w_stuhl",
+        "w_regal",
+        "w_lampe",
+        "w_schreibtisch"
+      ]
+    }
+  ]
+}

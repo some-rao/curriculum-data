@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_10",
+  "words": [
+    {
+      "id": "w_beruf",
+      "word": "Beruf",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Berufe",
+      "ipa": "/bəˈʁuːf/",
+      "meaningsEnglish": [
+        "profession",
+        "job"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Die Arbeit, die man gelernt hat und jeden Tag macht.",
+      "exampleGerman": "Was sind Sie von Beruf?",
+      "exampleEnglish": "What is your profession?",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_arbeit",
+      "word": "Arbeit",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Arbeiten",
+      "ipa": "/ˈaʁbaɪ̯t/",
+      "meaningsEnglish": [
+        "work",
+        "job"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Das, was man beruflich macht.",
+      "exampleGerman": "Die Arbeit macht Spaß.",
+      "exampleEnglish": "The work is fun.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_stelle",
+      "word": "Stelle",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Stellen",
+      "ipa": "/ˈʃtɛlə/",
+      "meaningsEnglish": [
+        "position",
+        "job"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Ein Job in einer Firma.",
+      "exampleGerman": "Ich habe eine neue Stelle.",
+      "exampleEnglish": "I have a new job.",
+      "sectionIds": [
+        "p05",
+        "p07",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_firma",
+      "word": "Firma",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Firmen",
+      "ipa": "/ˈfɪʁma/",
+      "meaningsEnglish": [
+        "company",
+        "firm"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Eine Organisation, in der Menschen arbeiten.",
+      "exampleGerman": "Die Firma sucht eine Kellnerin.",
+      "exampleEnglish": "The company is looking for a waitress.",
+      "sectionIds": [
+        "p02",
+        "p05",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_anzeige",
+      "word": "Anzeige",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Anzeigen",
+      "ipa": "/ˈantsaɪ̯ɡə/",
+      "meaningsEnglish": [
+        "advertisement",
+        "ad"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Ein Text in der Zeitung oder im Internet, der eine Stelle anbietet.",
+      "exampleGerman": "Ich habe die Anzeige im Internet gelesen.",
+      "exampleEnglish": "I read the advert on the internet.",
+      "sectionIds": [
+        "p05",
+        "p07",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_bewerbung",
+      "word": "Bewerbung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Bewerbungen",
+      "ipa": "/bəˈvɛʁbʊŋ/",
+      "meaningsEnglish": [
+        "application"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Die Papiere und der Brief, die man für eine Stelle schickt.",
+      "exampleGerman": "Ich habe meine Bewerbung geschickt.",
+      "exampleEnglish": "I sent my application.",
+      "sectionIds": [
+        "p05",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_chef",
+      "word": "Chef",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Chefs",
+      "ipa": "/ʃɛf/",
+      "meaningsEnglish": [
+        "boss",
+        "manager"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Die Person, die in einer Firma die Entscheidungen macht.",
+      "exampleGerman": "Der Chef ist freundlich.",
+      "exampleEnglish": "The boss is friendly.",
+      "sectionIds": [
+        "p02",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_kollege",
+      "word": "Kollege",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Kollegen",
+      "ipa": "/kɔˈleːɡə/",
+      "meaningsEnglish": [
+        "colleague"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Eine Person, mit der man zusammen arbeitet.",
+      "exampleGerman": "Meine Kollegen sind nett.",
+      "exampleEnglish": "My colleagues are nice.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_kellner",
+      "word": "Kellner",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Kellner",
+      "ipa": "/ˈkɛlnɐ/",
+      "meaningsEnglish": [
+        "waiter"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Die Person, die im Restaurant Essen und Getränke bringt.",
+      "exampleGerman": "Der Kellner arbeitet im Restaurant.",
+      "exampleEnglish": "The waiter works in the restaurant.",
+      "sectionIds": [
+        "p01",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_koch",
+      "word": "Koch",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Köche",
+      "ipa": "/kɔx/",
+      "meaningsEnglish": [
+        "cook",
+        "chef"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Die Person, die im Restaurant das Essen macht.",
+      "exampleGerman": "Der Koch arbeitet in der Küche.",
+      "exampleEnglish": "The cook works in the kitchen.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_architekt",
+      "word": "Architekt",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Architekten",
+      "ipa": "/aʁçiˈtɛkt/",
+      "meaningsEnglish": [
+        "architect"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Die Person, die Häuser plant.",
+      "exampleGerman": "Der Architekt plant ein Haus.",
+      "exampleEnglish": "The architect plans a house.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_reisefuehrer",
+      "word": "Reiseführer",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Reiseführer",
+      "ipa": "/ˈʁaɪ̯zəfyːʁɐ/",
+      "meaningsEnglish": [
+        "tour guide"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Die Person, die Gästen eine Stadt zeigt.",
+      "exampleGerman": "Der Reiseführer zeigt eine Stadt.",
+      "exampleEnglish": "The tour guide shows a city.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_erzieher",
+      "word": "Erzieher",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Erzieher",
+      "ipa": "/ɛɐ̯ˈtsiːɐ/",
+      "meaningsEnglish": [
+        "nursery teacher",
+        "educator"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Die Person, die in der Kita Kinder betreut.",
+      "exampleGerman": "Die Erzieherin betreut Kinder.",
+      "exampleEnglish": "The nursery teacher looks after children.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_informatiker",
+      "word": "Informatiker",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Informatiker",
+      "ipa": "/ɪnfɔʁˈmaːtɪkɐ/",
+      "meaningsEnglish": [
+        "IT specialist",
+        "computer scientist"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Die Person, die mit Computern und Programmen arbeitet.",
+      "exampleGerman": "Der Informatiker arbeitet am Computer.",
+      "exampleEnglish": "The IT specialist works at the computer.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_kuenstler",
+      "word": "Künstler",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Künstler",
+      "ipa": "/ˈkʏnstlɐ/",
+      "meaningsEnglish": [
+        "artist"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Die Person, die Bilder malt oder Musik macht.",
+      "exampleGerman": "Der Künstler malt Bilder.",
+      "exampleEnglish": "The artist paints pictures.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_segellehrer",
+      "word": "Segellehrer",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Segellehrer",
+      "ipa": "/ˈzeːɡl̩ˌleːʁɐ/",
+      "meaningsEnglish": [
+        "sailing instructor"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Die Person, die anderen das Segeln zeigt.",
+      "exampleGerman": "Der Segellehrer arbeitet am See.",
+      "exampleEnglish": "The sailing instructor works at the lake.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_student",
+      "word": "Student",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Studenten",
+      "ipa": "/ʃtuˈdɛnt/",
+      "meaningsEnglish": [
+        "student"
+      ],
+      "domainTags": [
+        "Study"
+      ],
+      "definitionGerman": "Die Person, die an der Uni lernt.",
+      "exampleGerman": "Der Student lernt für eine Prüfung.",
+      "exampleEnglish": "The student is studying for an exam.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_praktikum",
+      "word": "Praktikum",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Praktika",
+      "ipa": "/ˈpʁaktikʊm/",
+      "meaningsEnglish": [
+        "internship"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Eine kurze Zeit, in der man eine Firma kennenlernt und dort arbeitet.",
+      "exampleGerman": "Ich mache ein Praktikum in einer Firma.",
+      "exampleEnglish": "I am doing an internship at a company.",
+      "sectionIds": [
+        "p09"
+      ]
+    },
+    {
+      "id": "w_besprechung",
+      "word": "Besprechung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Besprechungen",
+      "ipa": "/bəˈʃpʁɛçʊŋ/",
+      "meaningsEnglish": [
+        "meeting"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Ein Termin mit Kollegen, um über die Arbeit zu sprechen.",
+      "exampleGerman": "Ich hatte eine Besprechung mit der Chefin.",
+      "exampleEnglish": "I had a meeting with the boss.",
+      "sectionIds": [
+        "p03",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_pause",
+      "word": "Pause",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Pausen",
+      "ipa": "/ˈpaʊ̯zə/",
+      "meaningsEnglish": [
+        "break"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Eine kurze Zeit, in der man nicht arbeitet.",
+      "exampleGerman": "Ich habe keine Pause gemacht.",
+      "exampleEnglish": "I did not take a break.",
+      "sectionIds": [
+        "p03",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_urlaub",
+      "word": "Urlaub",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Urlaube",
+      "ipa": "/ˈuːɐ̯laʊ̯p/",
+      "meaningsEnglish": [
+        "holiday",
+        "vacation"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Die Zeit, in der man nicht arbeitet und reist.",
+      "exampleGerman": "Im Urlaub habe ich viel gelesen.",
+      "exampleEnglish": "On holiday I read a lot.",
+      "sectionIds": [
+        "p06",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_geld",
+      "word": "Geld",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Gelder",
+      "ipa": "/ɡɛlt/",
+      "meaningsEnglish": [
+        "money"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Das, was man für die Arbeit bekommt und im Geschäft braucht.",
+      "exampleGerman": "Ich verdiene nicht so viel Geld.",
+      "exampleEnglish": "I do not earn that much money.",
+      "sectionIds": [
+        "p02",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_telefon",
+      "word": "Telefon",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Telefone",
+      "ipa": "/teleˈfoːn/",
+      "meaningsEnglish": [
+        "telephone"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Ein Gerät, mit dem man spricht, wenn man nicht zusammen ist.",
+      "exampleGerman": "Das Telefon klingelt.",
+      "exampleEnglish": "The telephone is ringing.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_projekt",
+      "word": "Projekt",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Projekte",
+      "ipa": "/pʁoˈjɛkt/",
+      "meaningsEnglish": [
+        "project"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Eine Arbeit, die man zusammen plant und macht.",
+      "exampleGerman": "Wir haben ein Projekt geplant.",
+      "exampleEnglish": "We planned a project.",
+      "sectionIds": [
+        "p06",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_kunde",
+      "word": "Kunde",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Kunden",
+      "ipa": "/ˈkʊndə/",
+      "meaningsEnglish": [
+        "customer",
+        "client"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Eine Person, die in einer Firma etwas kauft.",
+      "exampleGerman": "Ich habe mit vielen Kunden gesprochen.",
+      "exampleEnglish": "I spoke with many customers.",
+      "sectionIds": [
+        "p06",
+        "p08",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_pruefung",
+      "word": "Prüfung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Prüfungen",
+      "ipa": "/ˈpʁyːfʊŋ/",
+      "meaningsEnglish": [
+        "exam"
+      ],
+      "domainTags": [
+        "Study"
+      ],
+      "definitionGerman": "Ein Test am Ende eines Kurses.",
+      "exampleGerman": "Der Student lernt für eine Prüfung.",
+      "exampleEnglish": "The student is studying for an exam.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_frage",
+      "word": "Frage",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Fragen",
+      "ipa": "/ˈfʁaːɡə/",
+      "meaningsEnglish": [
+        "question"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Ein Satz, mit dem man etwas wissen möchte.",
+      "exampleGerman": "Ich habe eine Frage zu der Anzeige.",
+      "exampleEnglish": "I have a question about the advert.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_arbeiten",
+      "word": "arbeiten",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈaʁbaɪ̯tən/",
+      "meaningsEnglish": [
+        "to work"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Eine Arbeit machen.",
+      "exampleGerman": "Ich habe den ganzen Tag gearbeitet.",
+      "exampleEnglish": "I worked all day.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_machen",
+      "word": "machen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈmaxən/",
+      "meaningsEnglish": [
+        "to do",
+        "to make"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Etwas tun.",
+      "exampleGerman": "Ich habe eine Pause gemacht.",
+      "exampleEnglish": "I took a break.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_planen",
+      "word": "planen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈplaːnən/",
+      "meaningsEnglish": [
+        "to plan"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Überlegen, was man machen will, und es aufschreiben.",
+      "exampleGerman": "Wir haben die Präsentation geplant.",
+      "exampleEnglish": "We planned the presentation.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_holen",
+      "word": "holen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈhoːlən/",
+      "meaningsEnglish": [
+        "to fetch",
+        "to get"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Kurz weggehen und etwas mitbringen.",
+      "exampleGerman": "Ich habe schnell eine Pizza geholt.",
+      "exampleEnglish": "I quickly got a pizza.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_reden",
+      "word": "reden",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈʁeːdən/",
+      "meaningsEnglish": [
+        "to talk"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Mit jemandem sprechen.",
+      "exampleGerman": "Der Professor hat zwei Stunden geredet.",
+      "exampleEnglish": "The professor talked for two hours.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_lernen",
+      "word": "lernen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈlɛʁnən/",
+      "meaningsEnglish": [
+        "to learn",
+        "to study"
+      ],
+      "domainTags": [
+        "Study"
+      ],
+      "definitionGerman": "Etwas Neues wissen wollen und es üben.",
+      "exampleGerman": "Ich habe sechs Stunden gelernt.",
+      "exampleEnglish": "I studied for six hours.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_finden",
+      "word": "finden",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈfɪndən/",
+      "meaningsEnglish": [
+        "to find"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Etwas suchen und dann sehen.",
+      "exampleGerman": "Ich habe die Stelle im Internet gefunden.",
+      "exampleEnglish": "I found the job on the internet.",
+      "sectionIds": [
+        "p04",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_treffen",
+      "word": "treffen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈtʁɛfən/",
+      "meaningsEnglish": [
+        "to meet"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Mit einer Person zusammenkommen.",
+      "exampleGerman": "Ich habe meine Kollegen getroffen.",
+      "exampleEnglish": "I met my colleagues.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_bleiben",
+      "word": "bleiben",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈblaɪ̯bən/",
+      "meaningsEnglish": [
+        "to stay"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "An einem Ort nicht weggehen.",
+      "exampleGerman": "Wir sind zwei Tage geblieben.",
+      "exampleEnglish": "We stayed for two days.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_gehen",
+      "word": "gehen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈɡeːən/",
+      "meaningsEnglish": [
+        "to go"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Zu Fuß an einen anderen Ort gehen.",
+      "exampleGerman": "Ich bin zur Agentur gegangen.",
+      "exampleEnglish": "I went to the agency.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_kommen",
+      "word": "kommen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈkɔmən/",
+      "meaningsEnglish": [
+        "to come"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "An einen Ort gehen, wo eine andere Person ist.",
+      "exampleGerman": "Ich bin nach Hamburg gekommen.",
+      "exampleEnglish": "I came to Hamburg.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_fahren",
+      "word": "fahren",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈfaːʁən/",
+      "meaningsEnglish": [
+        "to drive",
+        "to go"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Mit dem Auto, dem Bus oder dem Fahrrad an einen Ort fahren.",
+      "exampleGerman": "Ich bin nach Berlin gefahren.",
+      "exampleEnglish": "I drove to Berlin.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_fliegen",
+      "word": "fliegen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈfliːɡən/",
+      "meaningsEnglish": [
+        "to fly"
+      ],
+      "domainTags": [
+        "Travel"
+      ],
+      "definitionGerman": "Mit dem Flugzeug an einen Ort fahren.",
+      "exampleGerman": "Sie ist nach Spanien geflogen.",
+      "exampleEnglish": "She flew to Spain.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_nehmen",
+      "word": "nehmen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈneːmən/",
+      "meaningsEnglish": [
+        "to take"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Etwas mit der Hand zu sich holen.",
+      "exampleGerman": "Ich habe den Bus genommen.",
+      "exampleEnglish": "I took the bus.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_sehen",
+      "word": "sehen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈzeːən/",
+      "meaningsEnglish": [
+        "to see"
+      ],
+      "domainTags": [
+        "Daily Life"
+      ],
+      "definitionGerman": "Mit den Augen wahrnehmen.",
+      "exampleGerman": "Ich habe den Film gesehen.",
+      "exampleEnglish": "I saw the film.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_sprechen",
+      "word": "sprechen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈʃpʁɛçən/",
+      "meaningsEnglish": [
+        "to speak"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Mit dem Mund Wörter sagen.",
+      "exampleGerman": "Ich habe mit der Chefin gesprochen.",
+      "exampleEnglish": "I spoke with the boss.",
+      "sectionIds": [
+        "p04",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_essen",
+      "word": "essen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈɛsən/",
+      "meaningsEnglish": [
+        "to eat"
+      ],
+      "domainTags": [
+        "Food"
+      ],
+      "definitionGerman": "Nahrung in den Mund nehmen und schlucken.",
+      "exampleGerman": "Wir haben um acht Uhr gegessen.",
+      "exampleEnglish": "We ate at eight.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_schreiben",
+      "word": "schreiben",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈʃʁaɪ̯bən/",
+      "meaningsEnglish": [
+        "to write"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Wörter mit der Hand oder am Computer machen.",
+      "exampleGerman": "Ich habe ein Angebot geschrieben.",
+      "exampleEnglish": "I wrote a quote.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_telefonieren",
+      "word": "telefonieren",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/telefoˈniːʁən/",
+      "meaningsEnglish": [
+        "to phone",
+        "to make a phone call"
+      ],
+      "domainTags": [
+        "Communication"
+      ],
+      "definitionGerman": "Mit dem Telefon mit jemandem sprechen.",
+      "exampleGerman": "Ich habe zwei Stunden telefoniert.",
+      "exampleEnglish": "I was on the phone for two hours.",
+      "sectionIds": [
+        "p04",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_studieren",
+      "word": "studieren",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ʃtuˈdiːʁən/",
+      "meaningsEnglish": [
+        "to study at university"
+      ],
+      "domainTags": [
+        "Study"
+      ],
+      "definitionGerman": "An der Uni lernen.",
+      "exampleGerman": "Er hat in Mainz studiert.",
+      "exampleEnglish": "He studied in Mainz.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_recherchieren",
+      "word": "recherchieren",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ʁeʃɛʁˈʃiːʁən/",
+      "meaningsEnglish": [
+        "to research"
+      ],
+      "domainTags": [
+        "Study",
+        "Work"
+      ],
+      "definitionGerman": "Informationen zu einem Thema suchen.",
+      "exampleGerman": "Tina hat für ein Seminar recherchiert.",
+      "exampleEnglish": "Tina did research for a seminar.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_verdienen",
+      "word": "verdienen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/fɛɐ̯ˈdiːnən/",
+      "meaningsEnglish": [
+        "to earn"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Geld für die Arbeit bekommen.",
+      "exampleGerman": "Ich verdiene zwölf Euro pro Stunde.",
+      "exampleEnglish": "I earn twelve euros an hour.",
+      "sectionIds": [
+        "p02",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_betreuen",
+      "word": "betreuen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/bəˈtʁɔʏ̯ən/",
+      "meaningsEnglish": [
+        "to look after"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Auf Kinder oder Gäste aufpassen und ihnen helfen.",
+      "exampleGerman": "Sie betreut die Kinder in der Kita.",
+      "exampleEnglish": "She looks after the children at the nursery.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_segeln",
+      "word": "segeln",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈzeːɡl̩n/",
+      "meaningsEnglish": [
+        "to sail"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Jobs"
+      ],
+      "definitionGerman": "Mit einem Boot mit Wind auf dem Wasser fahren.",
+      "exampleGerman": "Im Sommer segeln wir jeden Tag.",
+      "exampleEnglish": "In summer we sail every day.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_malen",
+      "word": "malen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈmaːlən/",
+      "meaningsEnglish": [
+        "to paint",
+        "to draw"
+      ],
+      "domainTags": [
+        "Leisure",
+        "Jobs"
+      ],
+      "definitionGerman": "Mit Farbe und Pinsel ein Bild machen.",
+      "exampleGerman": "Der Künstler malt ein Bild.",
+      "exampleEnglish": "The artist paints a picture.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_zeigen",
+      "word": "zeigen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈtsaɪ̯ɡən/",
+      "meaningsEnglish": [
+        "to show"
+      ],
+      "domainTags": [
+        "Jobs"
+      ],
+      "definitionGerman": "Jemandem etwas sehen lassen.",
+      "exampleGerman": "Du zeigst unser Produkt.",
+      "exampleEnglish": "You show our product.",
+      "sectionIds": [
+        "p09"
+      ]
+    },
+    {
+      "id": "w_verkaufen",
+      "word": "verkaufen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/fɛɐ̯ˈkaʊ̯fən/",
+      "meaningsEnglish": [
+        "to sell"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "Etwas für Geld an eine Person geben.",
+      "exampleGerman": "Sie verkauft Glühwein und Stollen.",
+      "exampleEnglish": "She sells mulled wine and stollen.",
+      "sectionIds": [
+        "p08",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_dauern",
+      "word": "dauern",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈdaʊ̯ɐn/",
+      "meaningsEnglish": [
+        "to last"
+      ],
+      "domainTags": [
+        "Time"
+      ],
+      "definitionGerman": "Eine Zeit lang gehen.",
+      "exampleGerman": "Der Markt dauert vier Wochen.",
+      "exampleEnglish": "The market lasts four weeks.",
+      "sectionIds": [
+        "p08"
+      ]
+    },
+    {
+      "id": "w_anstrengend",
+      "word": "anstrengend",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈanʃtʁɛŋənt/",
+      "meaningsEnglish": [
+        "exhausting",
+        "tiring"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "So, dass man danach müde ist.",
+      "exampleGerman": "Die Arbeit ist anstrengend.",
+      "exampleEnglish": "The work is exhausting.",
+      "sectionIds": [
+        "p02",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_freundlich",
+      "word": "freundlich",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈfʁɔʏ̯ntlɪç/",
+      "meaningsEnglish": [
+        "friendly"
+      ],
+      "domainTags": [
+        "People"
+      ],
+      "definitionGerman": "Nett zu anderen Menschen.",
+      "exampleGerman": "Die Kollegen sind freundlich.",
+      "exampleEnglish": "The colleagues are friendly.",
+      "sectionIds": [
+        "p02",
+        "p08"
+      ]
+    },
+    {
+      "id": "w_interessant",
+      "word": "interessant",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ɪntəʁɛˈsant/",
+      "meaningsEnglish": [
+        "interesting"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "So, dass man mehr davon wissen will.",
+      "exampleGerman": "Die Arbeit ist interessant.",
+      "exampleEnglish": "The work is interesting.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_wichtig",
+      "word": "wichtig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈvɪçtɪç/",
+      "meaningsEnglish": [
+        "important"
+      ],
+      "domainTags": [
+        "Work"
+      ],
+      "definitionGerman": "So, dass es für eine Person eine große Rolle spielt.",
+      "exampleGerman": "Geld ist für mich nicht so wichtig.",
+      "exampleEnglish": "Money is not so important to me.",
+      "sectionIds": [
+        "p02"
+      ]
+    }
+  ]
+}

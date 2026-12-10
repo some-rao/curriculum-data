@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_08",
+  "number": 8,
+  "level": "A1",
+  "titleGerman": "Fit und gesund",
+  "titleEnglish": "Fit and Healthy",
+  "descriptionEnglish": "Health and fitness, body parts, at the doctor's, instructions and advice, and the imperative.\n",
+  "vocabFile": "vocab.json",
+  "examFile": "exam.json",
+  "sections": [
+    {
+      "id": "p01",
+      "title": "Fit und gesund: Annikas Tagebuch",
+      "file": "p01.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p02",
+      "title": "Wie findest du das Experiment?",
+      "file": "p02.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p03",
+      "title": "Steh auf! — der Imperativ",
+      "file": "p03.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p04",
+      "title": "Wie groß? Wie schwer? — Körper und Angaben",
+      "file": "p04.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p05",
+      "title": "Der Unfall — beim Arzt",
+      "file": "p05.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p06",
+      "title": "Sie müssen, Sie dürfen nicht",
+      "file": "p06.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p07",
+      "title": "Unsere Hausmittel",
+      "file": "p07.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p08",
+      "title": "Berufe im Krankenhaus",
+      "file": "p08.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p09",
+      "title": "Die WG: Aua!",
+      "file": "p09.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p10",
+      "title": "Kurz und klar — Imperativ und Modalverben",
+      "file": "p10.json",
+      "version": 1,
+      "estimatedMin": 10
+    }
+  ]
+}

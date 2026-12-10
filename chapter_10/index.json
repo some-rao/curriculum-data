@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_10",
+  "number": 10,
+  "level": "A1",
+  "titleGerman": "Studium und Beruf",
+  "titleEnglish": "Study and Career",
+  "descriptionEnglish": "Jobs and workplaces, describing a daily routine, talking about the past with the Perfekt, reading job adverts and handling a phone call about a job.\n",
+  "vocabFile": "vocab.json",
+  "examFile": "exam.json",
+  "sections": [
+    {
+      "id": "p01",
+      "title": "Was machen die Leute? — Berufe",
+      "file": "p01.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p02",
+      "title": "Was ist wichtig im Beruf?",
+      "file": "p02.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p03",
+      "title": "Mein Tag — das Perfekt",
+      "file": "p03.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p04",
+      "title": "So war das — Partizip II",
+      "file": "p04.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p05",
+      "title": "Der Weg zum Job",
+      "file": "p05.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p06",
+      "title": "Ein ganz normaler Tag?",
+      "file": "p06.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p07",
+      "title": "Ein Anruf bei der Firma",
+      "file": "p07.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p08",
+      "title": "Jobs rund ums Jahr",
+      "file": "p08.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p09",
+      "title": "Die Stellenanzeige",
+      "file": "p09.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p10",
+      "title": "Kurz und klar: Redemittel und Grammatik",
+      "file": "p10.json",
+      "version": 1,
+      "estimatedMin": 8
+    }
+  ]
+}

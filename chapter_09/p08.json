@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "id": "p08",
+  "title": "Wie wohnst du?",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p08_r1",
+      "headline": "Drei Wohnungen",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Three people describe where they live. Read with a pencil: underline one advantage and one disadvantage in each text. That pair is the skeleton of every flat description, including the one you will write at the end of the page.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich wohne in einem Hochhaus, ganz oben. Meine Wohnung ist klein: eine Küche, ein Bad und ein Zimmer. Die Küche und das Bad sind sehr klein. Aber ich habe einen Balkon. Ich sehe die Bäume. Die Wohnung ist zentral und ruhig. Ich wohne gern hier.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Im Moment habe ich ein Zimmer in einer WG. Wir wohnen in einem Fachwerkhaus. Mein Zimmer ist hell, aber die Straße ist laut. Am Morgen habe ich keine Sonne, das ist nicht so schön. Die Lage ist super: die Uni ist nah, und die Nachbarn sind nett. Das Zimmer ist nicht teuer.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Unser Reihenhaus ist wirklich schön. Die Zimmer sind groß und hell, und wir haben eine Terrasse. Im Sommer ist das sehr schön. Leider ist das Haus nicht in der Stadt, und ich muss immer mit dem Auto fahren. Das mag ich nicht so gern. Vielleicht suchen wir später eine Wohnung im Zentrum.\n"
+        },
+        {
+          "lang": "en",
+          "text": "All three texts do the same thing: they name the home, give one good detail, then one bad detail, and end with a verdict. The first person is content, the second likes the location but not the noise, the third loves the house but not the drive. Copy that balance and your text will sound like a person, not like an advert.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "Ich wohne gern hier.",
+          "english": "I like living here."
+        },
+        {
+          "german": "Die Lage ist super.",
+          "english": "The location is great."
+        },
+        {
+          "german": "Leider ist das Haus nicht in der Stadt.",
+          "english": "Unfortunately the house is not in the city."
+        },
+        {
+          "german": "Ein Vorteil ist der Balkon.",
+          "english": "One advantage is the balcony."
+        },
+        {
+          "german": "Ein Nachteil: Die Straße ist laut.",
+          "english": "One disadvantage: the street is noisy."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p08_v1",
+      "title": "Vorteile und Nachteile",
+      "wordIds": [
+        "w_vorteil",
+        "w_nachteil",
+        "w_lage",
+        "w_dunkel",
+        "w_laut",
+        "w_mieten",
+        "w_suchen",
+        "w_finden"
+      ]
+    },
+    {
+      "type": "WRITING",
+      "variant": "WORD_POOL",
+      "id": "p08_w1",
+      "promptEnglish": "Build the opening sentence of your own flat text: my flat is small but cosy. Then use the same pattern twice more in your notebook — one advantage, one disadvantage.\n",
+      "solutionWords": [
+        "Meine",
+        "Wohnung",
+        "ist",
+        "klein",
+        "aber",
+        "gemütlich"
+      ],
+      "wordPool": [
+        "Meine",
+        "Wohnung",
+        "ist",
+        "klein",
+        "aber",
+        "gemütlich",
+        "groß",
+        "zu",
+        "teuer",
+        "Vorteil",
+        "Nachteil"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "id": "p09",
+  "title": "Alles an seinem Platz",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p09_q1",
+      "points": 3,
+      "topic": "Wohin? — in + Akkusativ",
+      "passage": "Jule und Ben stellen die Wohnung fertig. Der Tisch kommt ins Wohnzimmer.",
+      "prompt": "Which sentence is correct?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Jule and Ben are moving furniture. Before you choose, decide whether the sentence describes a movement or a position — that decision, not the verb, picks the article.\n"
+        }
+      ],
+      "options": [
+        "Ich stelle den Tisch ins Wohnzimmer.",
+        "Ich stelle der Tisch ins Wohnzimmer.",
+        "Ich stelle den Tisch im Wohnzimmer."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The table is being moved, so the question is Wohin? and the article after in is accusative: der Tisch becomes den Tisch. The second option keeps the nominative, and the third uses im, which would say the table is already standing there.\n",
+      "concept": {
+        "title": "Wohin? — in + Akkusativ",
+        "rule": "For a movement to a place, use in + accusative. Only masculine changes: der becomes den. das and die stay the same, and in + das contracts to ins.\n",
+        "exampleGerman": "Ich stelle den Tisch ins Wohnzimmer.",
+        "exampleEnglish": "I put the table in the living room."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p09_q2",
+      "points": 5,
+      "topic": "Wo? — Wechselpräpositionen mit Dativ",
+      "prompt": "Fill the gaps with the correct article. Every sentence describes a position.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Each sentence tells you where something already is, so the preposition takes the dative. Check the gender of the noun in the hint before you write: der and das share dem, die becomes der, and the plural takes den with an -n on the noun.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Das Bild hängt an ___ Wand.",
+          "answers": [
+            "der"
+          ],
+          "hint": "die Wand"
+        },
+        {
+          "sentence": "Die Lampe steht neben ___ Sofa.",
+          "answers": [
+            "dem"
+          ],
+          "hint": "das Sofa"
+        },
+        {
+          "sentence": "Die Bücher sind in ___ Regalen.",
+          "answers": [
+            "den"
+          ],
+          "hint": "die Regale"
+        },
+        {
+          "sentence": "Der Teppich liegt unter ___ Tisch.",
+          "answers": [
+            "dem"
+          ],
+          "hint": "der Tisch"
+        },
+        {
+          "sentence": "Die Küche ist neben ___ Bad.",
+          "answers": [
+            "dem"
+          ],
+          "hint": "das Bad"
+        }
+      ],
+      "concept": {
+        "title": "Wechselpräpositionen — Dativ",
+        "rule": "With Wo and a position, the prepositions an, auf, hinter, in, neben, über, unter, vor and zwischen take the dative: dem for masculine and neuter, der for feminine, den plus -n for plural.\n",
+        "exampleGerman": "Das Bild hängt an der Wand.",
+        "exampleEnglish": "The picture hangs on the wall."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p09_q3",
+      "points": 4,
+      "topic": "Möbel und Räume",
+      "prompt": "Match the German words with their English meanings.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Six words from the lesson. Say each German word with its article before you match it — the article is part of what you are learning.\n"
+        }
+      ],
+      "pairs": [
+        {
+          "german": "der Kühlschrank",
+          "english": "fridge"
+        },
+        {
+          "german": "das Regal",
+          "english": "shelf"
+        },
+        {
+          "german": "der Teppich",
+          "english": "carpet"
+        },
+        {
+          "german": "die Wand",
+          "english": "wall"
+        },
+        {
+          "german": "der Balkon",
+          "english": "balcony"
+        },
+        {
+          "german": "gemütlich",
+          "english": "cosy"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "p09_q4",
+      "points": 4,
+      "topic": "hängen + an + Akkusativ",
+      "prompt": "Put the sentence in order.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Someone is hanging a picture. The verb is hängen, the picture moves to the wall, so the article after an is accusative. Watch the verb form as well: ich takes hänge, not hängt.\n"
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Ich",
+        "solutionWords": [
+          "hänge",
+          "das",
+          "Bild",
+          "an",
+          "die",
+          "Wand"
+        ],
+        "wordPool": [
+          "hänge",
+          "hängt",
+          "das",
+          "dem",
+          "Bild",
+          "an",
+          "die",
+          "Wand"
+        ]
+      },
+      "concept": {
+        "title": "hängen + an + Akkusativ",
+        "rule": "hängen describes putting something on a wall. With a movement, an takes the accusative: die Wand stays die Wand. Use ich hänge for the first person.\n",
+        "exampleGerman": "Ich hänge das Bild an die Wand.",
+        "exampleEnglish": "I hang the picture on the wall."
+      }
+    }
+  ]
+}

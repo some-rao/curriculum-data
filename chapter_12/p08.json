@@ -1,0 +1,132 @@
+{
+  "id": "p08",
+  "title": "Reiseziele in Deutschland",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p08_r1",
+      "headline": "Berge, Meer oder Stadt?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Where do people in Germany actually go on holiday? The answer is less exotic than the brochures suggest: to the coast, to a city, or to the mountains. Read the three portraits and collect one reason for each destination.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Viele Menschen fahren im Sommer an die Nordsee oder an die Ostsee. Dort kann man schwimmen und am Strand liegen. Die Landschaft ist schön, aber es ist nicht so warm wie im Süden. Andere machen Städtereisen: Berlin, Hamburg und München sind beliebt. In den Städten gibt es viele Museen, Theater und Parks. So wird der Urlaub nicht langweilig.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Die Berge sind perfekt zum Wandern und Skifahren. Viele fahren nach Garmisch oder nach Berchtesgaden. Es gibt viel Natur, kleine Dörfer und gutes Essen. Ein Urlaub in den Bergen ist oft sehr ruhig.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Many people go to the North Sea or the Baltic in summer, swim and lie on the beach; the landscape is beautiful, but it is not as warm as the south. Others take city breaks in Berlin, Hamburg or Munich, where museums, theatres and parks keep the holiday from getting boring. The mountains are perfect for hiking and skiing, with nature, small villages and good food.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "EXAMPLE_BOX",
+      "id": "p08_ex1",
+      "title": "Der Reihe nach berichten",
+      "items": [
+        {
+          "german": "Zuerst fahren wir an die Ostsee.",
+          "english": "First we go to the Baltic Sea."
+        },
+        {
+          "german": "Dann schwimmen wir im Meer.",
+          "english": "Then we swim in the sea."
+        },
+        {
+          "german": "Danach besichtigen wir die Altstadt.",
+          "english": "After that we visit the old town."
+        },
+        {
+          "german": "Später wandern wir in den Bergen.",
+          "english": "Later we hike in the mountains."
+        },
+        {
+          "german": "Zum Schluss fahren wir mit dem Zug nach Hause.",
+          "english": "Finally we take the train home."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p08_v1",
+      "title": "Reiseziele",
+      "wordIds": [
+        "w_reiseziel",
+        "w_berg",
+        "w_landschaft",
+        "w_urlaub",
+        "w_strand",
+        "w_meer",
+        "w_stadt"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "p08_q1",
+      "points": 3,
+      "topic": "Reiseziele und Reihenfolge",
+      "prompt": "Put the sentence in order.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The order word takes the first position, so the verb follows it immediately and the subject comes after the verb. Build the sentence with the coast as the destination.\n"
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Zuerst",
+        "solutionWords": [
+          "fahren",
+          "wir",
+          "an",
+          "die",
+          "Ostsee"
+        ],
+        "wordPool": [
+          "fahren",
+          "wir",
+          "an",
+          "die",
+          "Ostsee",
+          "fährt",
+          "in",
+          "Berge"
+        ]
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p08_q2",
+      "points": 2,
+      "topic": "Reiseziele",
+      "passage": "Sie erzählen von Ihrem Urlaub an der Ostsee.",
+      "prompt": "Which sentence describes the coast correctly?",
+      "options": [
+        "Wir liegen am Strand und schwimmen im Meer.",
+        "Wir liegen im Meer und schwimmen am Strand.",
+        "Wir schwimmen im Strand und liegen am Meer."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The beach is the place where you lie, and the sea is the water you swim in. German keeps the same prepositions as English here — am Strand, im Meer — so the two halves simply have to stay in the right order.\n",
+      "concept": {
+        "title": "am Strand, im Meer",
+        "rule": "Use am Strand for lying on the beach and im Meer for swimming in the water. The prepositions an and in contract with the article: an dem becomes am, in dem becomes im.\n",
+        "exampleGerman": "Am Strand liegen wir in der Sonne, danach schwimmen wir im Meer.",
+        "exampleEnglish": "On the beach we lie in the sun, then we swim in the sea."
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

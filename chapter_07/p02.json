@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 2,
+  "id": "p02",
+  "title": "Guten Morgen, Laura",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p02_d1",
+      "headline": "Der erste Kaffee",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Every office morning starts with the same three moves: you greet somebody, you ask how they are, and you say one thing about the day. The dialogue below is that whole routine between the door and the desk. Listen for the moment it turns from greeting into plan — the word {{de:Termin}} is the hinge.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The register is informal, because Laura and Adnan work together and say {{de:du}}. With a boss or a customer the same questions become {{de:Wie geht es Ihnen?}} and {{de:Haben Sie einen Moment?}}. The grammar does not change; only the pronoun does.\n"
+        },
+        {
+          "lang": "de",
+          "text": "»Morgen, Adnan! Wie geht's?« · »Danke, gut. Und dir?« · »Bis später!«\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "Wie geht's?",
+          "english": "How are you? (informal)"
+        },
+        {
+          "german": "Du bist heute früh dran.",
+          "english": "You're early today."
+        },
+        {
+          "german": "einen Termin haben",
+          "english": "to have an appointment"
+        },
+        {
+          "german": "Ich hole dich ab.",
+          "english": "I'll pick you up."
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Laura",
+          "german": "Morgen, Adnan! Wie geht's?",
+          "english": "Morning, Adnan! How are you?"
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Danke, gut. Und dir?",
+          "english": "Fine, thanks. And you?"
+        },
+        {
+          "speaker": "Laura",
+          "german": "Auch gut. Du bist heute früh dran.",
+          "english": "Good too. You're early today."
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Ja, ich bringe jeden Morgen mein Kind in den Kindergarten. Danach hole ich einen Kaffee.",
+          "english": "Yes, every morning I take my child to kindergarten. After that I get a coffee."
+        },
+        {
+          "speaker": "Laura",
+          "german": "Und dann gleich ins Büro?",
+          "english": "And then straight to the office?"
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Genau. Um halb acht bin ich hier. Heute haben wir einen Termin bei der Firma Pohl.",
+          "english": "Exactly. At half past seven I am here. Today we have an appointment at the Pohl company."
+        },
+        {
+          "speaker": "Laura",
+          "german": "Stimmt, um drei. Ich hole dich um Viertel vor drei ab.",
+          "english": "Right, at three. I'll pick you up at a quarter to three."
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Super. Sehen wir uns später?",
+          "english": "Great. Will we see each other later?"
+        },
+        {
+          "speaker": "Laura",
+          "german": "Ja, bis später!",
+          "english": "Yes, see you later!"
+        },
+        {
+          "speaker": "Adnan",
+          "german": "Bis dann!",
+          "english": "See you then!"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p02_ex1",
+      "title": "Mein Morgen",
+      "items": [
+        {
+          "german": "Am Morgen gehe ich einkaufen.",
+          "english": "In the morning I go shopping."
+        },
+        {
+          "german": "Manchmal treffe ich eine Nachbarin.",
+          "english": "Sometimes I meet a neighbour."
+        },
+        {
+          "german": "Dann fahre ich ins Büro.",
+          "english": "Then I drive to the office."
+        },
+        {
+          "german": "Um sieben Uhr bin ich schon wach.",
+          "english": "At seven I am already awake."
+        },
+        {
+          "german": "Ich bringe das Kind in den Kindergarten.",
+          "english": "I take the child to kindergarten."
+        },
+        {
+          "german": "Ich hole einen Kaffee und gehe ins Büro.",
+          "english": "I get a coffee and go to the office."
+        },
+        {
+          "german": "Heute habe ich keine Zeit für eine Pause.",
+          "english": "Today I have no time for a break."
+        },
+        {
+          "german": "Sehen wir uns später?",
+          "english": "Will we see each other later?"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p02_v1",
+      "title": "Menschen und Termine im Büro",
+      "wordIds": [
+        "w_buero",
+        "w_firma",
+        "w_termin",
+        "w_pause",
+        "w_kunde",
+        "w_gruessen",
+        "w_abholen",
+        "w_sprechen"
+      ]
+    }
+  ]
+}

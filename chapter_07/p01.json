@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 2,
+  "id": "p01",
+  "title": "Ein Morgen bei der Arbeit",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p01_n1",
+      "title": "Worum es in Lektion 7 geht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "This chapter follows one working day from the first greeting to the last letter. You will describe what you do at work, say where you are going and where you are coming from, put the steps of a process in order, read and answer a formal letter, and keep a short conversation going with the people around you.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The photos show Adnan on his way to the office. He does not go straight to his desk: he takes a child to kindergarten, accepts a parcel at reception, helps a customer at the ticket counter, picks up a coffee and greets a colleague. Five small scenes, five verbs — the working day begins before the work does.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Adnan bringt das Kind in den Kindergarten. Dann nimmt er ein Paket an. Er hilft beim Ticketkauf und nimmt einen Kaffee mit. Im Büro grüßt er eine Kollegin.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two of those verbs carry a prefix that travels to the end of the sentence: {{de:annehmen}} becomes {{de:Er nimmt ein Paket an}}, and {{de:mitnehmen}} becomes {{de:Ich nehme einen Kaffee mit}}. The pattern is the one you already know from {{de:anfangen}} and {{de:abholen}}.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p01_ex1",
+      "title": "Was macht Adnan?",
+      "items": [
+        {
+          "german": "das Kind in den Kindergarten bringen",
+          "english": "to take the child to kindergarten"
+        },
+        {
+          "german": "ein Paket annehmen",
+          "english": "to accept a parcel"
+        },
+        {
+          "german": "beim Ticketkauf helfen",
+          "english": "to help at the ticket counter"
+        },
+        {
+          "german": "einen Kaffee mitnehmen",
+          "english": "to get a coffee to take away"
+        },
+        {
+          "german": "eine Kollegin grüßen",
+          "english": "to greet a colleague"
+        },
+        {
+          "german": "mit dem Fahrrad zur Arbeit fahren",
+          "english": "to cycle to work"
+        },
+        {
+          "german": "um halb acht im Büro sein",
+          "english": "to be in the office at half past seven"
+        },
+        {
+          "german": "die erste Besprechung vorbereiten",
+          "english": "to prepare the first meeting"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p01_v1",
+      "title": "Am Arbeitsplatz",
+      "wordIds": [
+        "w_arbeit",
+        "w_firma",
+        "w_buero",
+        "w_kollege",
+        "w_kollegin",
+        "w_paket",
+        "w_kindergarten",
+        "w_bringen",
+        "w_annehmen",
+        "w_mitnehmen",
+        "w_gruessen",
+        "w_helfen",
+        "w_arbeiten"
+      ]
+    }
+  ]
+}

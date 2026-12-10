@@ -1,0 +1,108 @@
+{
+  "id": "p09",
+  "title": "Urlaub auf dem Bauernhof",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p09_d1",
+      "headline": "Endlich Ferien!",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Nora and Tim have booked a week on a farm. They expected peace and animals; what they get first is a list of rules and a breakfast time. Read the dialogue for the arrangement — what they can do, when breakfast is, and when the farm goes quiet.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The two modal verbs from earlier chapters do most of the work: {{de:können}} for what is allowed and possible, and {{de:bleiben}} with a time phrase for how long they stay. Watch where the infinitive lands after {{de:können}} — at the very end.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Frau Ott",
+          "german": "Herzlich willkommen auf dem Hof!",
+          "english": "Welcome to the farm!"
+        },
+        {
+          "speaker": "Nora",
+          "german": "Danke! Es ist sehr ruhig hier.",
+          "english": "Thank you! It is very quiet here."
+        },
+        {
+          "speaker": "Tim",
+          "german": "Ja, richtig schön. Die Luft ist so gut.",
+          "english": "Yes, really lovely. The air is so good."
+        },
+        {
+          "speaker": "Frau Ott",
+          "german": "Die Zimmer sind oben. Frühstück gibt es um acht.",
+          "english": "The rooms are upstairs. Breakfast is at eight."
+        },
+        {
+          "speaker": "Nora",
+          "german": "Super. Was können wir hier machen?",
+          "english": "Great. What can we do here?"
+        },
+        {
+          "speaker": "Frau Ott",
+          "german": "Ihr könnt mit den Tieren spielen und im Garten helfen.",
+          "english": "You can play with the animals and help in the garden."
+        },
+        {
+          "speaker": "Tim",
+          "german": "Und am Abend?",
+          "english": "And in the evening?"
+        },
+        {
+          "speaker": "Frau Ott",
+          "german": "Am Abend machen wir ein Feuer.",
+          "english": "In the evening we make a fire."
+        },
+        {
+          "speaker": "Nora",
+          "german": "Das ist toll. Wir bleiben eine Woche.",
+          "english": "That is great. We are staying a week."
+        },
+        {
+          "speaker": "Frau Ott",
+          "german": "Sehr gut. Aber um zehn Uhr ist Ruhe!",
+          "english": "Very good. But quiet at ten o'clock!"
+        }
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "CULTURE",
+      "id": "p09_n1",
+      "title": "Ferien auf dem Land",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A {{de:Bauernhof}} is a working farm, and a holiday there is a small German institution: families with children book a week in a converted barn, feed the animals in the morning and eat what the farm produces. It is usually cheaper than a hotel and much quieter than a city.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Viele Familien machen Urlaub auf einem Bauernhof. Die Kinder spielen mit den Tieren und helfen im Garten. Das ist oft günstig, und die Natur ist schön.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Many families holiday on a farm: the children play with the animals and help in the garden, it is often cheap, and the countryside is beautiful. The word you will see on signs and websites is {{de:Ferien auf dem Bauernhof}} — the same {{de:Ferien}} that opens this dialogue.\n"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p09_v1",
+      "title": "Auf dem Land",
+      "wordIds": [
+        "w_bauernhof",
+        "w_ruhig",
+        "w_langweilig"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

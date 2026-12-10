@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 2,
+  "id": "p06",
+  "title": "Ein ganz normaler Tag?",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p06_d1",
+      "headline": "Mittags hatte ich eine Besprechung",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Derya asks Florian about yesterday, and Florian tells it the way people actually do: a few verbs in the Perfekt, and two small words that carry most of the story. Listen for {{de:war}} and {{de:hatte}} — they are the past of {{de:sein}} and {{de:haben}}, and they appear in almost every answer.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The questions follow a simple rhythm: what did you do, where were you, did you have time. Answer them in your own words afterwards, and you have told your first working day in German.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Derya",
+          "german": "Florian, wie war dein Tag gestern?",
+          "english": "Florian, how was your day yesterday?"
+        },
+        {
+          "speaker": "Florian",
+          "german": "Ganz normal. Am Morgen bin ich zu einer Kundin gefahren.",
+          "english": "Quite normal. In the morning I drove to a customer."
+        },
+        {
+          "speaker": "Derya",
+          "german": "Und was hast du dort gemacht?",
+          "english": "And what did you do there?"
+        },
+        {
+          "speaker": "Florian",
+          "german": "Ich habe zwei Stunden mit ihr gesprochen. Dann habe ich ein Angebot geschrieben.",
+          "english": "I talked with her for two hours. Then I wrote a quote."
+        },
+        {
+          "speaker": "Derya",
+          "german": "Hattest du keine Pause?",
+          "english": "Didn't you have a break?"
+        },
+        {
+          "speaker": "Florian",
+          "german": "Doch, um eins. Ich hatte Hunger, aber das Café war zu.",
+          "english": "Yes, at one. I was hungry, but the café was closed."
+        },
+        {
+          "speaker": "Derya",
+          "german": "Und am Nachmittag?",
+          "english": "And in the afternoon?"
+        },
+        {
+          "speaker": "Florian",
+          "german": "Da hatte ich eine Besprechung mit der Chefin. Wir haben ein Projekt diskutiert.",
+          "english": "Then I had a meeting with the boss. We discussed a project."
+        },
+        {
+          "speaker": "Derya",
+          "german": "Und danach?",
+          "english": "And after that?"
+        },
+        {
+          "speaker": "Florian",
+          "german": "Ich habe meine Kollegen getroffen, und wir haben eine Präsentation geplant. Um sieben bin ich nach Hause gefahren.",
+          "english": "I met my colleagues, and we planned a presentation. At seven I drove home."
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p06_g1",
+      "ruleHeadline": "war und hatte — die kurze Vergangenheit",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The Perfekt is the past you will use most, but two verbs keep a short past of their own: {{de:sein}} and {{de:haben}}. Nobody says {{de:ich bin gewesen}} or {{de:ich habe gehabt}} in a normal conversation. You say {{de:ich war}} and {{de:ich hatte}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "ich war · du warst · er/sie war · wir waren · ihr wart · sie/Sie waren\n"
+        },
+        {
+          "lang": "de",
+          "text": "ich hatte · du hattest · er/sie hatte · wir hatten · ihr hattet · sie/Sie hatten\n"
+        },
+        {
+          "lang": "en",
+          "text": "Both are irregular and both are everywhere, because every report of a day needs them: where you were, how something was, whether you had time. They stand in position two like any other verb, and the rest of the sentence follows normally — no participle waiting at the end.\n"
+        }
+      ],
+      "englishBridge": "English has the same short pair, was and had, and uses them for the same jobs.",
+      "targetSentenceGerman": "Ich hatte eine Besprechung mit der Chefin.",
+      "targetSentenceEnglish": "I had a meeting with the boss.",
+      "examples": [
+        {
+          "german": "Ich war um acht an der Uni.",
+          "english": "I was at the university at eight."
+        },
+        {
+          "german": "Das Seminar war langweilig.",
+          "english": "The seminar was boring."
+        },
+        {
+          "german": "Wir hatten keine Zeit.",
+          "english": "We had no time."
+        },
+        {
+          "german": "Hattest du eine Pause?",
+          "english": "Did you have a break?"
+        },
+        {
+          "german": "Der Kühlschrank war leer.",
+          "english": "The fridge was empty."
+        },
+        {
+          "german": "Ich hatte Hunger.",
+          "english": "I was hungry."
+        },
+        {
+          "german": "Sie war den ganzen Tag zu Hause.",
+          "english": "She was at home all day."
+        },
+        {
+          "german": "Er hatte eine Besprechung.",
+          "english": "He had a meeting."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p06_v1",
+      "title": "Termine, Pausen und Projekte",
+      "wordIds": [
+        "w_besprechung",
+        "w_pause",
+        "w_pruefung",
+        "w_projekt",
+        "w_kunde",
+        "w_urlaub"
+      ]
+    },
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p06_n1",
+      "title": "Aussprache: das stumme h",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "In {{de:gehen}}, {{de:sehen}} and {{de:Uhr}} the h is not pronounced at all. It only keeps the vowel before it long, so {{de:gehen}} has two vowel sounds in the middle and no h between them.\n"
+        },
+        {
+          "lang": "de",
+          "text": "gehen · sehen · Uhr · Fahrrad · zu Hause\n"
+        },
+        {
+          "lang": "en",
+          "text": "At the start of a word the h is normal: {{de:haben}}, {{de:heute}}, {{de:Hunger}}. Only after a vowel does it fall silent. Say {{de:Ich will heute nach Hause gehen.}} out loud — the h in {{de:heute}} and {{de:Hause}} is there, the one in {{de:gehen}} is not.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p06_q1",
+      "points": 3,
+      "topic": "war und hatte",
+      "prompt": "Fill in the correct past form.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Read the whole sentence before you decide. A place or a description needs a form of {{de:war}}; a thing you possessed, or a break, a meeting or time, needs a form of {{de:hatte}}.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Ich ___ gestern um acht an der Uni.",
+          "answers": [
+            "war"
+          ],
+          "hint": "sein"
+        },
+        {
+          "sentence": "Wir ___ keine Zeit für eine Pause.",
+          "answers": [
+            "hatten"
+          ],
+          "hint": "haben"
+        },
+        {
+          "sentence": "___ du Hunger?",
+          "answers": [
+            "Hattest"
+          ],
+          "hint": "haben"
+        },
+        {
+          "sentence": "Das Seminar ___ langweilig.",
+          "answers": [
+            "war"
+          ],
+          "hint": "sein"
+        },
+        {
+          "sentence": "Sie ___ eine Besprechung mit dem Chef.",
+          "answers": [
+            "hatte"
+          ],
+          "hint": "haben"
+        },
+        {
+          "sentence": "___ ihr gestern im Büro?",
+          "answers": [
+            "Wart"
+          ],
+          "hint": "sein"
+        }
+      ]
+    }
+  ]
+}

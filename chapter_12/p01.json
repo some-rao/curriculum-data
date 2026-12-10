@@ -1,0 +1,84 @@
+{
+  "id": "p01",
+  "title": "Welcher Urlaub passt?",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p01_n1",
+      "title": "Worum es in Lektion 12 geht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "This lesson is about the best weeks of the year. You will name the kind of holiday you want, pack a bag for it, plan a day in a city, ask for and give directions, write a postcard home, read other people's travel reports and describe the weather.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The grammar underneath is small but useful: the pronoun {{de:man}}, the connector {{de:denn}}, the question words {{de:wer}}, {{de:wen}}, {{de:wem}} and {{de:was}}, and time phrases with the dative. None of it is new grammar for its own sake — each piece appears because a traveller needs it.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich fahre in Urlaub und packe einen Pulli ein. · In Basel kann man viel machen. · Die Stadt ist toll, denn es gibt viele Museen.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Roughly: I am off on holiday and packing a jumper; in Basel there is plenty to do; the city is great because it has so many museums. Those three sentences are the chapter in miniature, and by the end you will build all of them yourself.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p01_ex1",
+      "title": "Vier Arten Urlaub",
+      "items": [
+        {
+          "german": "der Badeurlaub — Wir fahren an die Nordsee und schwimmen im Meer.",
+          "english": "the beach holiday — we go to the North Sea and swim in the sea."
+        },
+        {
+          "german": "der Stadturlaub — Wir besichtigen Museen und gehen ins Theater.",
+          "english": "the city break — we visit museums and go to the theatre."
+        },
+        {
+          "german": "der Campingurlaub — Wir schlafen im Zelt und kochen draußen.",
+          "english": "the camping holiday — we sleep in a tent and cook outside."
+        },
+        {
+          "german": "der Skiurlaub — Wir fahren in die Alpen und fahren Ski.",
+          "english": "the skiing holiday — we go to the Alps and ski."
+        },
+        {
+          "german": "der Urlaub am Meer",
+          "english": "a holiday by the sea"
+        },
+        {
+          "german": "der Urlaub in den Bergen",
+          "english": "a holiday in the mountains"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p01_v1",
+      "title": "Gepäck, Strand und Zelt",
+      "wordIds": [
+        "w_urlaub",
+        "w_strand",
+        "w_meer",
+        "w_gepaeck",
+        "w_koffer",
+        "w_zelt",
+        "w_schlafsack",
+        "w_handtuch",
+        "w_sonnencreme",
+        "w_regenjacke",
+        "w_regenschirm"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 2,
+  "id": "p03",
+  "title": "Mein Tag — das Perfekt",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p03_d1",
+      "headline": "Wie war dein Tag?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Two students compare their day in a chat. Read it once for the story: who worked, who studied, and who forgot to eat. You do not need every word — the times tell you the order, and the verbs at the end of each line tell you what happened.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Then read it again and look only at the second half of each verb phrase: {{de:gemacht}}, {{de:geplant}}, {{de:geholt}}. German puts the past into that one word at the end and leaves the helping verb near the front.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Tina",
+          "german": "Und, wie war dein Tag?",
+          "english": "So, how was your day?"
+        },
+        {
+          "speaker": "Daniel",
+          "german": "Anstrengend. Ich war um halb neun an der Uni.",
+          "english": "Exhausting. I was at the university at half past eight."
+        },
+        {
+          "speaker": "Tina",
+          "german": "Warst du im Seminar bei Professor Brenner?",
+          "english": "Were you in Professor Brenner's seminar?"
+        },
+        {
+          "speaker": "Daniel",
+          "german": "Ja. Er hat zwei Stunden geredet. Das war langweilig.",
+          "english": "Yes. He talked for two hours. That was boring."
+        },
+        {
+          "speaker": "Tina",
+          "german": "Oh, das kenne ich. Ich habe das Seminar letztes Semester gemacht.",
+          "english": "Oh, I know that. I did that seminar last semester."
+        },
+        {
+          "speaker": "Daniel",
+          "german": "Wir haben die Präsentation geplant. Dann habe ich sechs Stunden gelernt.",
+          "english": "We planned the presentation. Then I studied for six hours."
+        },
+        {
+          "speaker": "Tina",
+          "german": "Und hast du keine Pause gemacht?",
+          "english": "And didn't you take a break?"
+        },
+        {
+          "speaker": "Daniel",
+          "german": "Nein. Ich hatte Hunger und der Kühlschrank war leer. Ich habe schnell eine Pizza geholt.",
+          "english": "No. I was hungry and the fridge was empty. I quickly got a pizza."
+        },
+        {
+          "speaker": "Tina",
+          "german": "Und jetzt? Machst du Feierabend?",
+          "english": "And now? Are you finishing for the day?"
+        },
+        {
+          "speaker": "Daniel",
+          "german": "Ja. Ich habe genug gearbeitet.",
+          "english": "Yes. I have worked enough."
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p03_g1",
+      "ruleHeadline": "Das Perfekt — die Satzklammer",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "To talk about the past in everyday German you use the Perfekt. It is built from two pieces that belong together: a helping verb in position two and the participle at the very end. Everything else — the time, the place, the object — stands between them. That frame is the Satzklammer, the sentence bracket.\n"
+        },
+        {
+          "lang": "de",
+          "text": "ich habe gemacht · du hast gemacht · er/sie hat gemacht · wir haben gemacht · ihr habt gemacht · sie/Sie haben gemacht\n"
+        },
+        {
+          "lang": "en",
+          "text": "Regular verbs build the participle with {{de:ge-}} and {{de:-t}}. If the stem ends in -t or -d you need an extra e before the t, because otherwise the word is unsayable. The pairs below show both patterns.\n"
+        },
+        {
+          "lang": "de",
+          "text": "machen — gemacht · planen — geplant · holen — geholt · arbeiten — gearbeitet · reden — geredet\n"
+        },
+        {
+          "lang": "en",
+          "text": "Notice where the participle sits: after the object, at the end. {{de:Ich habe sechs Stunden gelernt.}} You cannot pull it forward next to the helping verb, and the sentence is not finished until it arrives — that is why it is easy to hear when a learner forgets it.\n"
+        }
+      ],
+      "englishBridge": "English says I studied; German says I have studied, even when it simply means I studied.",
+      "targetSentenceGerman": "Daniel hat sechs Stunden gelernt.",
+      "targetSentenceEnglish": "Daniel studied for six hours.",
+      "examples": [
+        {
+          "german": "Ich habe eine Pizza geholt.",
+          "english": "I got a pizza."
+        },
+        {
+          "german": "Wir haben die Präsentation geplant.",
+          "english": "We planned the presentation."
+        },
+        {
+          "german": "Tina hat lange gearbeitet.",
+          "english": "Tina worked for a long time."
+        },
+        {
+          "german": "Er hat mit dem Chef geredet.",
+          "english": "He talked to the boss."
+        },
+        {
+          "german": "Hast du eine Pause gemacht?",
+          "english": "Did you take a break?"
+        },
+        {
+          "german": "Ich habe zwei Stunden gelernt.",
+          "english": "I studied for two hours."
+        },
+        {
+          "german": "Sie haben in der Bibliothek gearbeitet.",
+          "english": "They worked in the library."
+        },
+        {
+          "german": "Wir haben das Projekt geplant.",
+          "english": "We planned the project."
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Ich",
+        "solutionWords": [
+          "habe",
+          "sechs",
+          "Stunden",
+          "gelernt"
+        ],
+        "wordPool": [
+          "habe",
+          "sechs",
+          "Stunden",
+          "gelernt",
+          "hat",
+          "geplant",
+          "bin"
+        ]
+      }
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p03_v1",
+      "title": "Ein Tag, erzählt im Perfekt",
+      "wordIds": [
+        "w_machen",
+        "w_planen",
+        "w_holen",
+        "w_reden",
+        "w_arbeiten",
+        "w_lernen",
+        "w_pause",
+        "w_besprechung"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p03_q1",
+      "points": 3,
+      "topic": "Partizip II — regelmäßige Verben",
+      "prompt": "Put the right participle into each gap.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Every sentence is already in the Perfekt, so the helping verb is in place. Your job is the word at the end. Say the infinitive first, then build it: ge- plus the stem plus -t, with the extra e after t and d.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Daniel hat sechs Stunden ___.",
+          "answers": [
+            "gelernt"
+          ],
+          "hint": "lernen"
+        },
+        {
+          "sentence": "Wir haben die Präsentation ___.",
+          "answers": [
+            "geplant"
+          ],
+          "hint": "planen"
+        },
+        {
+          "sentence": "Tina hat mit dem Chef ___.",
+          "answers": [
+            "geredet"
+          ],
+          "hint": "reden"
+        },
+        {
+          "sentence": "Ich habe eine Pizza ___.",
+          "answers": [
+            "geholt"
+          ],
+          "hint": "holen"
+        },
+        {
+          "sentence": "Sie hat den ganzen Tag ___.",
+          "answers": [
+            "gearbeitet"
+          ],
+          "hint": "arbeiten"
+        },
+        {
+          "sentence": "Hast du eine Pause ___?",
+          "answers": [
+            "gemacht"
+          ],
+          "hint": "machen"
+        }
+      ]
+    }
+  ]
+}

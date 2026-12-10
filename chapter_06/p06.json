@@ -1,0 +1,229 @@
+{
+  "id": "p06",
+  "title": "Zusammen oder getrennt?",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p06_d1",
+      "headline": "Bezahlen im Restaurant",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The meal is over and Leela wants to go home. Paying has its own small script in German, and it is shorter than you expect: ask for the bill, choose together or separately, say the amount, and decide whether the change stays on the table.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Leela und Jan möchten zahlen. Der Kellner kommt mit der Rechnung.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Leela",
+          "german": "Entschuldigung, können wir bitte zahlen?",
+          "english": "Excuse me, could we pay, please?"
+        },
+        {
+          "speaker": "Kellner",
+          "german": "Ja, natürlich. Zusammen oder getrennt?",
+          "english": "Yes, of course. Together or separately?"
+        },
+        {
+          "speaker": "Leela",
+          "german": "Zusammen, bitte.",
+          "english": "Together, please."
+        },
+        {
+          "speaker": "Kellner",
+          "german": "Einen Moment bitte. — Das macht dann 24,50 Euro.",
+          "english": "One moment, please. — That comes to 24.50 euros."
+        },
+        {
+          "speaker": "Leela",
+          "german": "Machen Sie 26 Euro, bitte.",
+          "english": "Make it 26 euros, please."
+        },
+        {
+          "speaker": "Kellner",
+          "german": "Vielen Dank. Und wie war das Essen?",
+          "english": "Many thanks. And how was the food?"
+        },
+        {
+          "speaker": "Leela",
+          "german": "Sehr lecker. Wir hatten viel Spaß.",
+          "english": "Very tasty. We had a lot of fun."
+        },
+        {
+          "speaker": "Kellner",
+          "german": "Das freut mich. Schönen Abend noch!",
+          "english": "I am glad to hear it. Have a nice evening!"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p06_g1",
+      "ruleHeadline": "Präteritum — hatte und war",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "When you talk about an evening that is over, two verbs do most of the work: {{de:haben}} and {{de:sein}}. Their past forms are short and irregular, and you will hear them far more often than the regular past. {{de:ich hatte}}, {{de:ich war}} — one word each, no helper verb.\n"
+        },
+        {
+          "lang": "de",
+          "text": "ich hatte · du hattest · er/sie/es hatte · wir hatten · ihr hattet · sie/Sie hatten\n"
+        },
+        {
+          "lang": "de",
+          "text": "ich war · du warst · er/sie/es war · wir waren · ihr wart · sie/Sie waren\n"
+        },
+        {
+          "lang": "en",
+          "text": "Use {{de:hatte}} for what somebody possessed or experienced — {{de:Wir hatten viel Spaß}}, {{de:Ich hatte keinen Hunger}} — and {{de:war}} for what something was like — {{de:Das Essen war lecker}}, {{de:Der Kellner war nett}}. In speech these two cover almost every report about a past evening, which is why they are worth learning as whole words rather than as endings.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The pattern in the dialogue is worth copying: a short statement, then a reason. {{de:Das Essen war lecker. Wir hatten viel Spaß.}} Two sentences, two past forms, and the evening is described.\n"
+        }
+      ],
+      "targetSentenceGerman": "Das Restaurant war schön und wir hatten viel Spaß.",
+      "targetSentenceEnglish": "The restaurant was nice and we had a lot of fun.",
+      "examples": [
+        {
+          "german": "ich hatte",
+          "english": "I had"
+        },
+        {
+          "german": "du hattest",
+          "english": "you had"
+        },
+        {
+          "german": "er/sie/es hatte",
+          "english": "he/she/it had"
+        },
+        {
+          "german": "wir hatten",
+          "english": "we had"
+        },
+        {
+          "german": "ihr hattet",
+          "english": "you had (plural)"
+        },
+        {
+          "german": "sie/Sie hatten",
+          "english": "they/you had"
+        },
+        {
+          "german": "ich war",
+          "english": "I was"
+        },
+        {
+          "german": "du warst",
+          "english": "you were"
+        },
+        {
+          "german": "er/sie/es war",
+          "english": "he/she/it was"
+        },
+        {
+          "german": "wir waren",
+          "english": "we were"
+        },
+        {
+          "german": "ihr wart",
+          "english": "you were (plural)"
+        },
+        {
+          "german": "sie/Sie waren",
+          "english": "they/you were"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p06_q1",
+      "points": 4,
+      "topic": "Präteritum",
+      "prompt": "Fill the gap with the past form of haben or sein.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Caro asks Leela about the evening. Read the whole sentence before you fill the gap: the subject tells you the ending, and the meaning tells you whether you need {{de:hatte}} or {{de:war}}.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Das Restaurant ___ sehr schön.",
+          "answers": [
+            "war"
+          ],
+          "hint": "sein — es"
+        },
+        {
+          "sentence": "Wir ___ viel Spaß.",
+          "answers": [
+            "hatten"
+          ],
+          "hint": "haben — wir"
+        },
+        {
+          "sentence": "Ich ___ keinen Hunger.",
+          "answers": [
+            "hatte"
+          ],
+          "hint": "haben — ich"
+        },
+        {
+          "sentence": "Der Kellner ___ sehr nett.",
+          "answers": [
+            "war"
+          ],
+          "hint": "sein — er"
+        },
+        {
+          "sentence": "___ ihr auch im Kino?",
+          "answers": [
+            "Wart",
+            "wart"
+          ],
+          "hint": "sein — ihr"
+        },
+        {
+          "sentence": "Die Getränke ___ lecker.",
+          "answers": [
+            "waren"
+          ],
+          "hint": "sein — sie (Plural)"
+        }
+      ],
+      "explanationEnglish": "The meaning decides the verb: a state or a quality needs sein, something possessed or experienced needs haben. The subject then decides the ending, and the plural forms waren and hatten do not change for sie or wir.\n",
+      "concept": {
+        "title": "hatte und war",
+        "rule": "Use war for what something was like and hatte for what somebody had or experienced; both are the same for ich and er/sie/es.",
+        "exampleGerman": "Das Essen war lecker und wir hatten viel Spaß.",
+        "exampleEnglish": "The food was tasty and we had a lot of fun."
+      }
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p06_v1",
+      "title": "Bezahlen und erzählen",
+      "wordIds": [
+        "w_zahlen",
+        "w_getrennt",
+        "w_zusammen",
+        "w_trinkgeld",
+        "w_restaurant",
+        "w_kellner",
+        "w_hunger",
+        "w_lecker"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

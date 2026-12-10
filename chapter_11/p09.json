@@ -1,0 +1,172 @@
+{
+  "id": "p09",
+  "title": "Was ziehe ich an?",
+  "version": 1,
+  "estimatedMin": 7,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p09_d1",
+      "headline": "Vor dem Schrank",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Max is going to a party and cannot decide what to wear. Luca is going climbing and needs almost nothing. The scene is a small comedy about two people and one wardrobe, and it uses the three verbs of dressing: {{de:anziehen}}, {{de:ausziehen}} and {{de:tragen}}.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Watch the difference between putting something on and wearing it. {{de:Ich ziehe die Jacke an}} is the action at the wardrobe; {{de:Ich trage eine Jacke}} is the state all evening. English uses two verbs here as well, which makes this one of the easier corners of the chapter.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Max",
+          "german": "Ich gehe heute Abend zu einer Party. Was ziehe ich an?",
+          "english": "I am going to a party tonight. What do I wear?"
+        },
+        {
+          "speaker": "Luca",
+          "german": "Nimm das Hemd und die Jacke.",
+          "english": "Take the shirt and the jacket."
+        },
+        {
+          "speaker": "Max",
+          "german": "Das Hemd ist zu klein. Und die Schuhe sind zu alt.",
+          "english": "The shirt is too small. And the shoes are too old."
+        },
+        {
+          "speaker": "Luca",
+          "german": "Du hast nur ein Paar Schuhe!",
+          "english": "You only have one pair of shoes!"
+        },
+        {
+          "speaker": "Max",
+          "german": "Ich ziehe die Jacke an. Wie sehe ich aus?",
+          "english": "I am putting on the jacket. How do I look?"
+        },
+        {
+          "speaker": "Luca",
+          "german": "Super. Die Jacke steht dir gut.",
+          "english": "Great. The jacket suits you."
+        },
+        {
+          "speaker": "Nachbarin",
+          "german": "Guten Abend! Sie sehen heute sehr gut aus!",
+          "english": "Good evening! You look very good today!"
+        },
+        {
+          "speaker": "Max",
+          "german": "Danke! Ich gehe zu einer Party.",
+          "english": "Thank you! I am going to a party."
+        },
+        {
+          "speaker": "Nachbarin",
+          "german": "Viel Spaß! Und die Jacke ist wirklich schön.",
+          "english": "Have fun! And the jacket really is nice."
+        },
+        {
+          "speaker": "Luca",
+          "german": "Ich gehe klettern. Ich brauche nur Sportschuhe und eine alte Hose.",
+          "english": "I am going climbing. I only need trainers and old trousers."
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p09_ex1",
+      "title": "Anziehen, ausziehen, tragen",
+      "items": [
+        {
+          "german": "Ich ziehe die Jacke an.",
+          "english": "I put on the jacket."
+        },
+        {
+          "german": "Ich ziehe die Schuhe aus.",
+          "english": "I take off my shoes."
+        },
+        {
+          "german": "Was ziehst du an?",
+          "english": "What are you putting on?"
+        },
+        {
+          "german": "Ich trage heute eine Mütze.",
+          "english": "I am wearing a cap today."
+        },
+        {
+          "german": "Die Jacke steht dir gut.",
+          "english": "The jacket suits you."
+        },
+        {
+          "german": "Du siehst toll aus!",
+          "english": "You look great!"
+        },
+        {
+          "german": "Er hat die Jacke angezogen.",
+          "english": "He put on the jacket."
+        },
+        {
+          "german": "Sie hat die Schuhe ausgezogen.",
+          "english": "She took off the shoes."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p09_v1",
+      "title": "Anziehen und aussehen",
+      "wordIds": [
+        "w_anziehen",
+        "w_ausziehen",
+        "w_tragen",
+        "w_jacke",
+        "w_muetze",
+        "w_schuhe",
+        "w_aussehen",
+        "w_was_anziehen"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "p09_q1",
+      "points": 3,
+      "topic": "Partizip II mit trennbarem Verb",
+      "prompt": "Put the sentence in the perfect tense in order.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The sentence says that Max put on the jacket. Start with the person, put the auxiliary in position two, and send the participle to the end. The separable prefix belongs inside the participle, not at the end of the sentence.\n"
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Max",
+        "solutionWords": [
+          "hat",
+          "die",
+          "Jacke",
+          "angezogen"
+        ],
+        "wordPool": [
+          "hat",
+          "die",
+          "Jacke",
+          "angezogen",
+          "zieht",
+          "an",
+          "ausgezogen"
+        ]
+      },
+      "explanationEnglish": "With a separable verb the prefix joins ge- inside the participle: anziehen becomes angezogen. The participle then stands at the very end, after the object.\n",
+      "concept": {
+        "title": "Partizip von trennbaren Verben",
+        "rule": "A separable verb keeps its prefix in front and puts ge- between the prefix and the stem. anziehen becomes angezogen, einkaufen becomes eingekauft, umtauschen becomes umgetauscht.\n",
+        "exampleGerman": "Max hat die Jacke angezogen.",
+        "exampleEnglish": "Max put on the jacket."
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_06",
+  "number": 6,
+  "level": "A1",
+  "titleGerman": "Zeit mit Freunden",
+  "titleEnglish": "Time with Friends",
+  "descriptionEnglish": "Free time and hobbies, dates and birthdays, writing and answering an invitation, ordering and paying in a restaurant, talking about an event.\n",
+  "vocabFile": "vocab.json",
+  "examFile": "exam.json",
+  "sections": [
+    {
+      "id": "p01",
+      "title": "Was machst du gern? — Freizeit",
+      "file": "p01.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p02",
+      "title": "Hörst du gern Musik?",
+      "file": "p02.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p03",
+      "title": "Am dritten März — Daten und Geburtstage",
+      "file": "p03.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p04",
+      "title": "Eine Einladung für Sofia",
+      "file": "p04.json",
+      "version": 1,
+      "estimatedMin": 10
+    },
+    {
+      "id": "p05",
+      "title": "Im Restaurant bestellen",
+      "file": "p05.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p06",
+      "title": "Zusammen oder getrennt?",
+      "file": "p06.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p07",
+      "title": "Kneipen, Cafés und Strandbars",
+      "file": "p07.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p08",
+      "title": "Was ist los in der Stadt?",
+      "file": "p08.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p09",
+      "title": "Ein Abend mit Freunden — Rollenspiel",
+      "file": "p09.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p10",
+      "title": "Das Wichtigste auf einer Seite",
+      "file": "p10.json",
+      "version": 1,
+      "estimatedMin": 8
+    }
+  ]
+}

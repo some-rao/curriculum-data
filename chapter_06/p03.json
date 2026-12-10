@@ -1,0 +1,167 @@
+{
+  "id": "p03",
+  "title": "Am dritten März — Daten und Geburtstage",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p03_g1",
+      "ruleHeadline": "Das Datum — am + Ordinalzahl",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A date in German is a small machine with two parts: {{de:am}} plus an ordinal number. You already know {{de:am}} from {{de:am Montag}} — here it carries the day of the month instead. The ordinal tells you which day, and it takes an ending that sounds like {{de:-en}}: {{de:am dritten März}}.\n"
+        },
+        {
+          "lang": "en",
+          "text": "In writing, the number is usually just a digit with a dot: {{de:am 3. März}}. The dot stands for the ordinal ending, so you still say {{de:dritten}} aloud. The month then follows without any preposition, and the year, when you need it, comes last: {{de:am 3. März 2001}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "am ersten Januar · am zweiten Februar · am dritten März · am vierten April · am siebten Mai · am zwanzigsten Juni · am einundzwanzigsten Juli · am einunddreißigsten August\n"
+        },
+        {
+          "lang": "en",
+          "text": "Two shapes are worth hearing before you build your own. Days one to nineteen add {{de:-ten}} to the number ({{de:vierten}}, {{de:siebten}}, {{de:neunzehnten}}); days from twenty add {{de:-sten}} ({{de:zwanzigsten}}, {{de:dreißigsten}}). And the first day is irregular: {{de:am ersten}}, never {{de:am einsten}}.\n"
+        },
+        {
+          "lang": "en",
+          "text": "For a birthday you can choose between two friendly frames. {{de:Ich habe am dritten März Geburtstag}} puts the date in the middle and keeps {{de:Geburtstag}} at the end. {{de:Mein Geburtstag ist am dritten März}} does the same job with a possessive and {{de:sein}}. Both are correct, and both answer {{de:Wann hast du Geburtstag?}}\n"
+        }
+      ],
+      "targetSentenceGerman": "Ich habe am achtzehnten Juli Geburtstag.",
+      "targetSentenceEnglish": "My birthday is on 18 July.",
+      "examples": [
+        {
+          "german": "am ersten Januar",
+          "english": "on 1 January"
+        },
+        {
+          "german": "am zweiten Februar",
+          "english": "on 2 February"
+        },
+        {
+          "german": "am dritten März",
+          "english": "on 3 March"
+        },
+        {
+          "german": "am vierten April",
+          "english": "on 4 April"
+        },
+        {
+          "german": "am siebten Mai",
+          "english": "on 7 May"
+        },
+        {
+          "german": "am zwanzigsten Juni",
+          "english": "on 20 June"
+        },
+        {
+          "german": "am einundzwanzigsten Juli",
+          "english": "on 21 July"
+        },
+        {
+          "german": "am einunddreißigsten August",
+          "english": "on 31 August"
+        }
+      ]
+    },
+    {
+      "type": "PATTERN",
+      "variant": "FORMULA",
+      "id": "p03_pat1",
+      "title": "Wann hast du Geburtstag?",
+      "formula": "Ich habe am + [Ordinalzahl] + [Monat] Geburtstag.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Say the date, then the word {{de:Geburtstag}}. The ordinal carries the whole time information, so no second preposition is needed.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wann hast du Geburtstag? — Am sechzehnten Juli.\n"
+        },
+        {
+          "lang": "en",
+          "text": "When you answer with the date alone, {{de:Am sechzehnten Juli}} is enough. The verb from the question stays in the question.\n"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Wann hast du Geburtstag?",
+          "english": "When is your birthday?"
+        },
+        {
+          "german": "Ich habe am sechzehnten Juli Geburtstag.",
+          "english": "My birthday is on 16 July."
+        },
+        {
+          "german": "Und wann hat Sofia Geburtstag?",
+          "english": "And when is Sofia's birthday?"
+        },
+        {
+          "german": "Sie hat am achtzehnten Juli Geburtstag.",
+          "english": "Her birthday is on 18 July."
+        },
+        {
+          "german": "Feierst du am Samstag?",
+          "english": "Are you celebrating on Saturday?"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p03_ex1",
+      "title": "Über Geburtstage sprechen",
+      "items": [
+        {
+          "german": "Herzlichen Glückwunsch!",
+          "english": "Happy birthday!"
+        },
+        {
+          "german": "Ich werde dreißig.",
+          "english": "I am turning thirty."
+        },
+        {
+          "german": "Wir feiern am Samstag.",
+          "english": "We are celebrating on Saturday."
+        },
+        {
+          "german": "Die Party fängt um acht Uhr an.",
+          "english": "The party starts at eight o'clock."
+        },
+        {
+          "german": "Kommst du auch?",
+          "english": "Are you coming too?"
+        },
+        {
+          "german": "Was schenken wir ihr?",
+          "english": "What shall we give her?"
+        },
+        {
+          "german": "Wir schenken ihr einen Tag mit Freunden.",
+          "english": "We are giving her a day with friends."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p03_v1",
+      "title": "Geburtstag und Datum",
+      "wordIds": [
+        "w_geburtstag",
+        "w_datum",
+        "w_monat",
+        "w_geburtstagsparty",
+        "w_geschenk",
+        "w_schenken",
+        "w_feiern"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

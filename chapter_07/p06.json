@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 2,
+  "id": "p06",
+  "title": "Mein Arbeitstag — Übungen",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p06_v1",
+      "title": "Am Computer",
+      "wordIds": [
+        "w_datei",
+        "w_drucker",
+        "w_passwort",
+        "w_netz",
+        "w_akku",
+        "w_oeffnen",
+        "w_speichern",
+        "w_drucken",
+        "w_hochfahren",
+        "w_muessen",
+        "w_zuerst",
+        "w_dann"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "p06_q1",
+      "points": 3,
+      "topic": "Ortsangaben",
+      "prompt": "Put the sentence in order.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Adnan is describing his morning. The time phrase opens the sentence, so the verb has to follow it immediately — and the place phrase comes at the end with its contraction ready.\n"
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Heute Vormittag",
+        "solutionWords": [
+          "bin",
+          "ich",
+          "beim",
+          "Arzt"
+        ],
+        "wordPool": [
+          "bin",
+          "ich",
+          "beim",
+          "Arzt",
+          "zur",
+          "Bank",
+          "ist"
+        ]
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p06_q2",
+      "points": 4,
+      "topic": "zu, bei, aus, von + Dativ",
+      "prompt": "Fill the gap with the right preposition and article.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Decide which question each sentence answers before you write. A destination needs {{de:zu}}, a place where somebody is needs {{de:bei}} or {{de:in}}, and an origin needs {{de:aus}} or {{de:von}}.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Ich muss heute ___ Bank.",
+          "answers": [
+            "zur"
+          ],
+          "hint": "zu + der"
+        },
+        {
+          "sentence": "Danach gehe ich ___ Chef.",
+          "answers": [
+            "zum"
+          ],
+          "hint": "zu + dem"
+        },
+        {
+          "sentence": "Er kommt gerade ___ Büro.",
+          "answers": [
+            "aus dem"
+          ],
+          "hint": "aus + dem"
+        },
+        {
+          "sentence": "Sie ist noch ___ Chefin.",
+          "answers": [
+            "bei der"
+          ],
+          "hint": "bei + der"
+        },
+        {
+          "sentence": "Wir fahren morgen ___ Bahnhof.",
+          "answers": [
+            "zum"
+          ],
+          "hint": "zu + dem"
+        },
+        {
+          "sentence": "Sie kommt gerade ___ Arzt.",
+          "answers": [
+            "vom"
+          ],
+          "hint": "von + dem"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p06_q3",
+      "points": 2,
+      "topic": "Am Computer",
+      "passage": "Tom soll einen Text drucken. Der Computer ist aus.",
+      "prompt": "What does Tom have to do first?",
+      "options": [
+        "Er fährt den Computer hoch.",
+        "Er druckt den Text.",
+        "Er macht den Drucker aus."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The computer is off, so no file can be opened and no text can be printed. Starting the machine is the step that makes every later step possible — which is exactly what zuerst marks.\n",
+      "concept": {
+        "title": "zuerst und dann",
+        "rule": "Use zuerst for the first step of a process and dann for the next one. Both words stand at the start of the sentence, and the verb follows directly in second position.\n",
+        "exampleGerman": "Zuerst fährt Tom den Computer hoch. Dann öffnet er die Datei.",
+        "exampleEnglish": "First Tom starts up the computer. Then he opens the file."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p06_q4",
+      "points": 4,
+      "topic": "Am Computer arbeiten",
+      "prompt": "Complete the steps with the right verb form.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Four steps, four verbs, in the order they happen at a desk. Two of the verbs are separable, so half of the verb waits at the end of the sentence.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Zuerst ___ Tom den Computer ___.",
+          "answers": [
+            "fährt",
+            "hoch"
+          ],
+          "hint": "hochfahren"
+        },
+        {
+          "sentence": "Dann ___ er das Passwort ___.",
+          "answers": [
+            "gibt",
+            "ein"
+          ],
+          "hint": "eingeben"
+        },
+        {
+          "sentence": "Danach ___ er die Datei und ___ sie.",
+          "answers": [
+            "öffnet",
+            "speichert"
+          ],
+          "hint": "öffnen, speichern"
+        },
+        {
+          "sentence": "Zum Schluss ___ er den Text.",
+          "answers": [
+            "druckt"
+          ],
+          "hint": "drucken"
+        }
+      ]
+    }
+  ]
+}

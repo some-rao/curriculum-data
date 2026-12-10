@@ -1,6 +1,6 @@
 {
   "id": "p09",
-  "title": "Netzwerk-WG",
+  "title": "WG",
   "version": 1,
   "estimatedMin": 7,
   "blocks": [
@@ -8,7 +8,7 @@
       "type": "LESSON_PAGE",
       "variant": "READING",
       "id": "p09_r1",
-      "headline": "Die Netzwerk-WG — Szenen 10, 11 und 12",
+      "headline": "Die WG — Szenen 10, 11 und 12",
       "paragraphs": [
         {
           "lang": "en",

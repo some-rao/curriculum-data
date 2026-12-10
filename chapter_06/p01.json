@@ -1,0 +1,113 @@
+{
+  "id": "p01",
+  "title": "Was machst du gern? — Freizeit",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "NOTE",
+      "variant": "TIP",
+      "id": "p01_n1",
+      "title": "Worum es in Lektion 6 geht",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "This lesson is about the time you spend with other people: what you do when you are free, when your birthday is, how you invite a friend and how you answer an invitation. Later in the chapter you will book a table in your head, order a drink and pay for it, and talk about an evening that has already happened.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The first two pages stay close to one small question: {{de:Was machst du gern?}} — what do you like doing? You already own the verb for it and the word {{de:gern}} that turns an activity into something you enjoy. Everything else on this page is a name for that activity.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ich spiele gern Fußball. · Wir wandern am Wochenende. · Sie klettert gern.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Look at the photographs before you read the list. Say the activity you recognise in your own language first, then find the German name for it. Guessing is part of the exercise — a word you have half guessed is easier to keep than a word you have only read.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Notice how many activities are a noun plus {{de:spielen}} or {{de:gehen}}: {{de:Fußball spielen}}, {{de:Spiele spielen}}, {{de:ins Café gehen}}. The noun carries the meaning and stays in its usual form, so you only have to conjugate the small verb at the end.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p01_ex1",
+      "title": "Freizeitaktivitäten",
+      "items": [
+        {
+          "german": "ins Fitnessstudio gehen",
+          "english": "to go to the gym"
+        },
+        {
+          "german": "Fußball spielen",
+          "english": "to play football"
+        },
+        {
+          "german": "grillen",
+          "english": "to have a barbecue"
+        },
+        {
+          "german": "Spiele spielen",
+          "english": "to play games"
+        },
+        {
+          "german": "klettern",
+          "english": "to climb"
+        },
+        {
+          "german": "feiern",
+          "english": "to celebrate"
+        },
+        {
+          "german": "Fahrrad fahren",
+          "english": "to cycle"
+        },
+        {
+          "german": "wandern",
+          "english": "to hike"
+        },
+        {
+          "german": "einen Film sehen",
+          "english": "to watch a film"
+        },
+        {
+          "german": "ins Café gehen",
+          "english": "to go to the café"
+        },
+        {
+          "german": "Musik hören",
+          "english": "to listen to music"
+        },
+        {
+          "german": "schwimmen",
+          "english": "to swim"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p01_v1",
+      "title": "Was machst du gern?",
+      "wordIds": [
+        "w_freizeit",
+        "w_hobby",
+        "w_sport",
+        "w_fussball",
+        "w_fahrrad",
+        "w_wandern",
+        "w_klettern",
+        "w_grillen",
+        "w_feiern",
+        "w_film",
+        "w_spielen",
+        "w_gern"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_12",
+  "number": 12,
+  "level": "A1",
+  "titleGerman": "Ab in den Urlaub!",
+  "titleEnglish": "Off on Holiday!",
+  "descriptionEnglish": "Holiday types and packing, city tours, asking for and giving directions, postcards, travel reports, the weather, and the question words Wer/Wen/Wem/Was.\n",
+  "vocabFile": "vocab.json",
+  "examFile": "exam.json",
+  "sections": [
+    {
+      "id": "p01",
+      "title": "Welcher Urlaub passt?",
+      "file": "p01.json",
+      "version": 1,
+      "estimatedMin": 7
+    },
+    {
+      "id": "p02",
+      "title": "Koffer packen",
+      "file": "p02.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p03",
+      "title": "Städtereise — was kann man machen?",
+      "file": "p03.json",
+      "version": 1,
+      "estimatedMin": 10
+    },
+    {
+      "id": "p04",
+      "title": "Der Weg und die Postkarte",
+      "file": "p04.json",
+      "version": 1,
+      "estimatedMin": 11
+    },
+    {
+      "id": "p05",
+      "title": "Reiseberichte und Fragewörter",
+      "file": "p05.json",
+      "version": 1,
+      "estimatedMin": 11
+    },
+    {
+      "id": "p06",
+      "title": "Zeitangaben mit Dativ",
+      "file": "p06.json",
+      "version": 1,
+      "estimatedMin": 10
+    },
+    {
+      "id": "p07",
+      "title": "Immer dieses Wetter!",
+      "file": "p07.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p08",
+      "title": "Reiseziele in Deutschland",
+      "file": "p08.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p09",
+      "title": "Urlaub auf dem Bauernhof",
+      "file": "p09.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p10",
+      "title": "Redemittel und Grammatik",
+      "file": "p10.json",
+      "version": 1,
+      "estimatedMin": 10
+    }
+  ]
+}

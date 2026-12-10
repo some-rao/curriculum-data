@@ -1,0 +1,213 @@
+{
+  "id": "p04",
+  "title": "Wie groß? Wie schwer? — Körper und Angaben",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p04_d1",
+      "headline": "Im Fitness-Studio",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Before the trainer can plan a programme, she needs three numbers: age, height and weight. The questions are short and the answers are even shorter, because a number is often enough.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Leon and the trainer already say {{de:du}} to each other, so the questions end in -st and the pronoun is right there in the sentence. Notice the two ways of giving height: {{de:ein Meter fünfundsiebzig}} or {{de:eins fünfundsiebzig}}.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Trainerin",
+          "german": "Wie alt bist du?",
+          "english": "How old are you?"
+        },
+        {
+          "speaker": "Leon",
+          "german": "Ich bin siebenundzwanzig.",
+          "english": "I am twenty-seven."
+        },
+        {
+          "speaker": "Trainerin",
+          "german": "Und wie groß bist du?",
+          "english": "And how tall are you?"
+        },
+        {
+          "speaker": "Leon",
+          "german": "Ein Meter fünfundsiebzig.",
+          "english": "One metre seventy-five."
+        },
+        {
+          "speaker": "Trainerin",
+          "german": "Wie viel wiegst du?",
+          "english": "How much do you weigh?"
+        },
+        {
+          "speaker": "Leon",
+          "german": "Dreiundsiebzig Kilo.",
+          "english": "Seventy-three kilos."
+        },
+        {
+          "speaker": "Trainerin",
+          "german": "Danke. Hast du Schmerzen oder Probleme mit dem Rücken?",
+          "english": "Thanks. Do you have pain or problems with your back?"
+        },
+        {
+          "speaker": "Leon",
+          "german": "Nein, alles gut.",
+          "english": "No, all good."
+        },
+        {
+          "speaker": "Trainerin",
+          "german": "Dann machen wir heute nur Übungen für den Bauch.",
+          "english": "Then today we will only do exercises for the stomach."
+        }
+      ]
+    },
+    {
+      "type": "PATTERN",
+      "variant": "FORMULA",
+      "id": "p04_pat1",
+      "title": "Alter, Größe und Gewicht",
+      "formula": "Ich bin + [Zahl] + Jahre alt. · Ich bin + [Größe] + groß. · Ich wiege + [Gewicht].",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Three questions, three answers, three fixed shapes. The number sits between {{de:bin}} and the adjective, and the adjective agrees with nothing because it stands at the end of the sentence.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Wie alt bist du? — Ich bin siebenundzwanzig Jahre alt. · Wie groß bist du? — Ich bin ein Meter fünfundsiebzig. · Wie viel wiegst du? — Ich wiege dreiundsiebzig Kilo.\n"
+        },
+        {
+          "lang": "en",
+          "text": "If you do not want to give a number, one sentence gets you out politely: {{de:Das möchte ich nicht sagen.}} It is a complete answer, not a refusal to talk, and it is useful at a doctor's reception too.\n"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Ich bin siebenundzwanzig Jahre alt.",
+          "english": "I am twenty-seven years old."
+        },
+        {
+          "german": "Ich bin siebenundzwanzig.",
+          "english": "I am twenty-seven."
+        },
+        {
+          "german": "Ich bin ein Meter fünfundsiebzig groß.",
+          "english": "I am one metre seventy-five tall."
+        },
+        {
+          "german": "Ich bin eins fünfundsiebzig.",
+          "english": "I am one seventy-five."
+        },
+        {
+          "german": "Ich wiege dreiundsiebzig Kilo.",
+          "english": "I weigh seventy-three kilos."
+        },
+        {
+          "german": "Circa siebzig Kilo.",
+          "english": "About seventy kilos."
+        },
+        {
+          "german": "Das möchte ich nicht sagen.",
+          "english": "I would rather not say."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p04_v1",
+      "title": "Körper und Maße",
+      "wordIds": [
+        "w_kopf",
+        "w_hals",
+        "w_ruecken",
+        "w_bauch",
+        "w_arm",
+        "w_hand",
+        "w_bein",
+        "w_knie",
+        "w_groesse",
+        "w_gewicht"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p04_q1",
+      "points": 3,
+      "topic": "Körperteile",
+      "prompt": "Match the German words with their English meanings.",
+      "pairs": [
+        {
+          "german": "der Kopf",
+          "english": "head"
+        },
+        {
+          "german": "der Hals",
+          "english": "neck"
+        },
+        {
+          "german": "der Rücken",
+          "english": "back"
+        },
+        {
+          "german": "der Bauch",
+          "english": "stomach"
+        },
+        {
+          "german": "der Arm",
+          "english": "arm"
+        },
+        {
+          "german": "die Hand",
+          "english": "hand"
+        },
+        {
+          "german": "das Bein",
+          "english": "leg"
+        },
+        {
+          "german": "das Knie",
+          "english": "knee"
+        },
+        {
+          "german": "die Größe",
+          "english": "height"
+        },
+        {
+          "german": "das Gewicht",
+          "english": "weight"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p04_q2",
+      "points": 2,
+      "topic": "Persönliche Angaben",
+      "passage": "Die Trainerin fragt: »Wie groß bist du?«",
+      "prompt": "Which answer fits the question?",
+      "options": [
+        "Ich bin ein Meter fünfundsiebzig.",
+        "Ich bin siebenundzwanzig.",
+        "Ich wiege dreiundsiebzig Kilo."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The question asks for height, so the answer needs a measurement in metres. The other two answers give age and weight, which belong to different questions.\n",
+      "concept": {
+        "title": "Persönliche Angaben machen",
+        "rule": "Wie alt bist du? asks for age, wie groß bist du? asks for height and wie viel wiegst du? asks for weight. Answer with Ich bin … Jahre alt, Ich bin … groß or Ich wiege …\n",
+        "exampleGerman": "Wie groß bist du? — Ich bin ein Meter fünfundsiebzig.",
+        "exampleEnglish": "How tall are you? — I am one metre seventy-five."
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

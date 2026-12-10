@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "id": "p10",
+  "title": "Kurz und klar: Redemittel und Grammatik",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "SUMMARY",
+      "variant": "RECAP",
+      "id": "p10_sum",
+      "title": "Was du kannst",
+      "bullets": [
+        "You can name jobs and say what the people in them do all day.",
+        "You can say what matters to you in a job and compare it with somebody else's list.",
+        "You can tell what you did with the Perfekt — helping verb in position two, participle at the end.",
+        "You can build the participle of regular, irregular and -ieren verbs.",
+        "You can choose the right helping verb, including the two exceptions that do not describe movement.",
+        "You can read a job advert and make a phone call about it without switching to English."
+      ],
+      "paragraphs": [
+        {
+          "lang": "de",
+          "text": "über Berufe sprechen — Was sind Sie von Beruf? · Ich bin Kellnerin. · Die Arbeit macht Spaß. · Ich verdiene nicht so viel Geld. · Die Kollegen sind freundlich. · Ich kann im Beruf viel reisen.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The first question asks for the job and the answer gives it without an article: what is your profession, and I am a waitress. The rest are the verdicts you collected earlier — the work is fun, I do not earn that much money, the colleagues are friendly, I can travel a lot. Three or four of them are enough to describe any job you will ever have.\n"
+        },
+        {
+          "lang": "de",
+          "text": "telefonieren — Guten Tag, hier ist Selin Aydin. · Sie sprechen mit Tom Berger. · Kann ich bitte mit Frau Ritter sprechen? · Können Sie mich mit Frau Ritter verbinden? · Ich habe eine Frage zu der Anzeige. · Entschuldigung, das habe ich nicht verstanden.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Greet, name yourself, ask for the person, ask your question. If the answer comes too fast, the last line — sorry, I did not understand — stops the conversation politely and asks for it again. That is the one phrase that turns a failed call into a normal one.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Perfekt — Daniel hat sechs Stunden gelernt. · Tina hat für ein Seminar recherchiert. · Claudia ist zwei Stunden zur Arbeit gefahren. · Wir sind drei Jahre geblieben. · Ich war müde. · Ich hatte Hunger.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Six sentences, and the whole grammar of the lesson is inside them: Daniel studied for six hours, Tina researched for a seminar, Claudia drove to work for two hours, we stayed three years, I was tired, I was hungry. Two helping verbs, four kinds of participle, and the two short past forms that replace {{de:bin gewesen}} and {{de:habe gehabt}}.\n"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p10_g1",
+      "ruleHeadline": "Das Perfekt auf einen Blick",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Three decisions build every Perfekt: which helping verb, which participle, and where each one stands. Take {{de:haben}} for almost everything, {{de:sein}} for movement from A to B and for the two exceptions {{de:bleiben}} and {{de:passieren}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "regelmäßig: ge … t — gemacht, geplant, gearbeitet · auf -ieren: … t — studiert, telefoniert, recherchiert · unregelmäßig: ge … en — gefunden, getroffen, gegessen · mit sein: gefahren, gegangen, gekommen, geblieben\n"
+        },
+        {
+          "lang": "en",
+          "text": "The participle stands at the end, after the object and after every time word. The helping verb stands in position two, and if the sentence opens with a time word the subject moves behind it: {{de:Gestern habe ich sechs Stunden gelernt.}} For {{de:sein}} and {{de:haben}} themselves you use the short forms {{de:war}} and {{de:hatte}}.\n"
+        }
+      ],
+      "englishBridge": "One bracket, two helping verbs, four participle shapes — that is the whole past of A1.",
+      "targetSentenceGerman": "Gestern habe ich sechs Stunden gelernt.",
+      "targetSentenceEnglish": "Yesterday I studied for six hours.",
+      "examples": [
+        {
+          "german": "Ich habe gearbeitet.",
+          "english": "I worked."
+        },
+        {
+          "german": "Du hast gelernt.",
+          "english": "You studied."
+        },
+        {
+          "german": "Er ist nach Berlin gefahren.",
+          "english": "He drove to Berlin."
+        },
+        {
+          "german": "Wir sind zwei Tage geblieben.",
+          "english": "We stayed for two days."
+        },
+        {
+          "german": "Sie hat zwei Stunden telefoniert.",
+          "english": "She was on the phone for two hours."
+        },
+        {
+          "german": "Ich war müde.",
+          "english": "I was tired."
+        },
+        {
+          "german": "Wir hatten keine Zeit.",
+          "english": "We had no time."
+        },
+        {
+          "german": "Hast du das gemacht?",
+          "english": "Did you do that?"
+        }
+      ]
+    }
+  ]
+}

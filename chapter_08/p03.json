@@ -1,0 +1,240 @@
+{
+  "id": "p03",
+  "title": "Steh auf! — der Imperativ",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p03_g1",
+      "ruleHeadline": "Der Imperativ mit du — sag es direkt",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Leon wants to be sporty, so he installs an app. At seven in the morning his phone makes a noise and the screen says {{de:Steh auf!}} and {{de:Mach fünf Minuten Sport!}}. The app does not ask a question and it does not describe the world. It tells Leon what to do. That form is the imperative.\n"
+        },
+        {
+          "lang": "en",
+          "text": "For one person you already know, {{de:du}}, German takes the du-form of the verb and removes two things: the ending -st and the pronoun itself. {{de:du machst}} becomes {{de:mach!}}, {{de:du trinkst}} becomes {{de:trink!}}, {{de:du holst}} becomes {{de:hol!}}. The verb stands alone at the front, and the rest of the sentence follows.\n"
+        },
+        {
+          "lang": "de",
+          "text": "du machst — Mach! · du trinkst — Trink! · du holst — Hol! · du läufst — Lauf! · du nimmst — Nimm! · du isst — Iss!\n"
+        },
+        {
+          "lang": "en",
+          "text": "A few details need a second look. A verb that changes e to i or ie keeps the new vowel in the imperative: {{de:nimm!}} and {{de:iss!}}, not {{de:nehme!}} and {{de:esse!}}. A verb that changes a to ä drops the umlaut again: {{de:du läufst}} gives {{de:lauf!}}. A verb with a separable prefix sends that prefix to the end: {{de:aufstehen}} gives {{de:Steh auf!}}, {{de:anziehen}} gives {{de:Zieh an!}}. And the most useful verb of all is irregular: {{de:sein}} gives {{de:Sei!}} — {{de:Sei aktiv!}}\n"
+        }
+      ],
+      "targetSentenceGerman": "Steh auf und mach fünf Minuten Sport!",
+      "targetSentenceEnglish": "Get up and do five minutes of exercise!",
+      "examples": [
+        {
+          "german": "mach!",
+          "english": "do!"
+        },
+        {
+          "german": "trink!",
+          "english": "drink!"
+        },
+        {
+          "german": "lauf!",
+          "english": "run!"
+        },
+        {
+          "german": "iss!",
+          "english": "eat!"
+        },
+        {
+          "german": "nimm!",
+          "english": "take!"
+        },
+        {
+          "german": "sei!",
+          "english": "be!"
+        },
+        {
+          "german": "steh auf!",
+          "english": "get up!"
+        },
+        {
+          "german": "zieh an!",
+          "english": "put on!"
+        }
+      ]
+    },
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p03_g2",
+      "ruleHeadline": "Der Imperativ mit ihr und Sie",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "When you speak to several friends at once, German uses the ihr-form and simply drops the pronoun: {{de:ihr macht}} becomes {{de:Macht!}}, {{de:ihr steht auf}} becomes {{de:Steht auf!}}, {{de:ihr seid}} becomes {{de:Seid!}}. Nothing else changes, so this is the easiest of the three forms.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The polite form works the other way round. German keeps the pronoun {{de:Sie}} and puts it directly after the verb: {{de:Machen Sie!}}, {{de:Stehen Sie auf!}}, {{de:Seien Sie ruhig!}}. The verb comes first, the Sie follows, and the sentence still sounds like an instruction rather than a question.\n"
+        },
+        {
+          "lang": "de",
+          "text": "ihr macht — Macht! · ihr steht auf — Steht auf! · ihr seid — Seid! · Sie machen — Machen Sie! · Sie stehen auf — Stehen Sie auf! · Sie sind — Seien Sie!\n"
+        },
+        {
+          "lang": "en",
+          "text": "In a course, a doctor's practice or an office the Sie-form is the normal choice: {{de:Machen Sie bitte das Fenster auf!}}, {{de:Kommen Sie bitte pünktlich!}}. The du-form is for people you already call du. Choose the form first, then build the sentence — that order saves you a correction.\n"
+        }
+      ],
+      "targetSentenceGerman": "Steht auf, seid aktiv und macht mit!",
+      "targetSentenceEnglish": "Get up, be active and join in!",
+      "examples": [
+        {
+          "german": "Macht!",
+          "english": "do! (you plural)"
+        },
+        {
+          "german": "Steht auf!",
+          "english": "get up! (you plural)"
+        },
+        {
+          "german": "Seid aktiv!",
+          "english": "be active! (you plural)"
+        },
+        {
+          "german": "Machen Sie!",
+          "english": "do! (polite)"
+        },
+        {
+          "german": "Stehen Sie auf!",
+          "english": "get up! (polite)"
+        },
+        {
+          "german": "Seien Sie ruhig!",
+          "english": "be quiet! (polite)"
+        },
+        {
+          "german": "Kommen Sie bitte pünktlich!",
+          "english": "Please come on time."
+        },
+        {
+          "german": "Machen Sie bitte das Fenster auf!",
+          "english": "Please open the window."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p03_v1",
+      "title": "Aufforderungen und Bewegung",
+      "wordIds": [
+        "w_aufstehen",
+        "w_anziehen",
+        "w_laufen",
+        "w_rausgehen",
+        "w_holen",
+        "w_fenster",
+        "w_sportschuhe"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p03_q1",
+      "points": 3,
+      "topic": "Imperativ mit du",
+      "prompt": "The app gives Leon a new task. Fill the gap with the du-imperative.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Each gap needs the verb in brackets as a command for one person. Take the du-form, remove the -st, and remember that a separable prefix belongs at the end of the sentence.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "___ die Sportschuhe an!",
+          "answers": [
+            "Zieh",
+            "zieh"
+          ],
+          "hint": "anziehen"
+        },
+        {
+          "sentence": "___ fünf Minuten Sport!",
+          "answers": [
+            "Mach",
+            "mach"
+          ],
+          "hint": "machen"
+        },
+        {
+          "sentence": "___ ein Glas Wasser!",
+          "answers": [
+            "Hol",
+            "hol"
+          ],
+          "hint": "holen"
+        },
+        {
+          "sentence": "___ raus und lauf!",
+          "answers": [
+            "Geh",
+            "geh"
+          ],
+          "hint": "rausgehen"
+        },
+        {
+          "sentence": "___ aktiv!",
+          "answers": [
+            "Sei",
+            "sei"
+          ],
+          "hint": "sein"
+        },
+        {
+          "sentence": "___ einen Salat!",
+          "answers": [
+            "Iss",
+            "iss"
+          ],
+          "hint": "essen"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "p03_q2",
+      "points": 2,
+      "topic": "Imperativsatz",
+      "prompt": "Put the instruction in order.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The verb opens the sentence and the prefix closes it. {{de:bitte}} can stand before the verb or later in the sentence, but the verb itself stays at the front.\n"
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Bitte",
+        "solutionWords": [
+          "mach",
+          "das",
+          "Fenster",
+          "zu"
+        ],
+        "wordPool": [
+          "mach",
+          "das",
+          "Fenster",
+          "zu",
+          "auf",
+          "macht",
+          "bitte"
+        ]
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

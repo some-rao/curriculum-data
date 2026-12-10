@@ -1,0 +1,204 @@
+{
+  "id": "p09",
+  "title": "Ein Abend mit Freunden — Rollenspiel",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "ROLEPLAY",
+      "id": "p09_d1",
+      "headline": "Wir machen einen Abend für Sofia",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "This page puts the whole chapter into one evening. Nils and Tara are planning a surprise dinner for Sofia: they invite her, they pick her up, they order, and at the end somebody pays. Everything they say uses language you have already met in this lesson.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Read the dialogue once with a partner, then swap roles. The lines in the middle are the ones to practise: an invitation with {{de:einladen}}, a question with {{de:mitkommen}}, an order with {{de:für mich}} and a bill with {{de:zusammen}}.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Nils und Tara planen eine Überraschung für Sofia. Sie sprechen am Telefon.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "die Überraschung",
+          "english": "surprise"
+        },
+        {
+          "german": "das Geschenk",
+          "english": "gift"
+        },
+        {
+          "german": "die Rechnung",
+          "english": "bill"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Nils",
+          "german": "Sofia hat am zwölften Mai Geburtstag. Was machen wir?",
+          "english": "Sofia's birthday is on 12 May. What shall we do?"
+        },
+        {
+          "speaker": "Tara",
+          "german": "Wir laden sie zum Essen ein. Ich hole sie um sechs Uhr ab.",
+          "english": "We are inviting her to dinner. I will pick her up at six."
+        },
+        {
+          "speaker": "Nils",
+          "german": "Gute Idee! Bringst du den Kuchen mit?",
+          "english": "Good idea! Will you bring the cake?"
+        },
+        {
+          "speaker": "Tara",
+          "german": "Ja, klar. Und du bringst die Getränke mit?",
+          "english": "Yes, of course. And you are bringing the drinks?"
+        },
+        {
+          "speaker": "Nils",
+          "german": "Natürlich. Wer ruft ihre Eltern an?",
+          "english": "Of course. Who calls her parents?"
+        },
+        {
+          "speaker": "Tara",
+          "german": "Ich rufe sie morgen an.",
+          "english": "I will call them tomorrow."
+        },
+        {
+          "speaker": "Kellner",
+          "german": "Was möchten Sie trinken?",
+          "english": "What would you like to drink?"
+        },
+        {
+          "speaker": "Tara",
+          "german": "Für mich bitte ein Wasser. Und für sie eine Cola.",
+          "english": "A water for me, please. And a cola for her."
+        },
+        {
+          "speaker": "Nils",
+          "german": "Ich hätte gern eine Suppe. Das Essen war hier immer lecker.",
+          "english": "I would like a soup. The food here has always been tasty."
+        },
+        {
+          "speaker": "Tara",
+          "german": "Entschuldigung, können wir bitte zahlen? Zusammen, bitte.",
+          "english": "Excuse me, could we pay, please? Together, please."
+        },
+        {
+          "speaker": "Kellner",
+          "german": "Das macht 31 Euro.",
+          "english": "That comes to 31 euros."
+        },
+        {
+          "speaker": "Tara",
+          "german": "Stimmt so. Der Rest ist für Sie.",
+          "english": "Keep the change. The rest is for you."
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "p09_q1",
+      "points": 3,
+      "topic": "Trennbare Verben",
+      "prompt": "Put the sentence in order.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Start from the subject and remember where the small word belongs. The sentence is only finished when the prefix has arrived at the end.\n"
+        }
+      ],
+      "builder": {
+        "fixedPrefix": "Ich",
+        "solutionWords": [
+          "hole",
+          "dich",
+          "um",
+          "sieben",
+          "ab"
+        ],
+        "wordPool": [
+          "hole",
+          "dich",
+          "um",
+          "sieben",
+          "ab",
+          "holst",
+          "ein",
+          "an"
+        ]
+      },
+      "explanationEnglish": "The subject Ich takes holen without a prefix, then dich follows, then the time phrase um sieben. The prefix ab closes the sentence, because a main clause keeps the separable piece at the end.\n",
+      "concept": {
+        "title": "abholen im Satz",
+        "rule": "In a main clause the prefix stands at the end; the time phrase sits before it and the object follows the verb.",
+        "exampleGerman": "Ich hole dich um sieben ab.",
+        "exampleEnglish": "I am picking you up at seven."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p09_q2",
+      "points": 3,
+      "topic": "Personalpronomen im Akkusativ",
+      "prompt": "Fill the gap with the right pronoun.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Every sentence here has a {{de:für}}. That word decides the shape of the pronoun behind it: {{de:ich}} becomes {{de:mich}}, {{de:du}} becomes {{de:dich}}, and {{de:er}} becomes {{de:ihn}}.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Das Geschenk ist für ___, danke!",
+          "answers": [
+            "mich"
+          ],
+          "hint": "ich"
+        },
+        {
+          "sentence": "Ich habe zwei Karten. Ist eine für ___?",
+          "answers": [
+            "dich"
+          ],
+          "hint": "du"
+        },
+        {
+          "sentence": "Der Kuchen ist für ___, nicht für sie.",
+          "answers": [
+            "ihn"
+          ],
+          "hint": "er"
+        },
+        {
+          "sentence": "Die Blumen sind für ___, wir haben sie gekauft.",
+          "answers": [
+            "euch"
+          ],
+          "hint": "ihr (Plural)"
+        },
+        {
+          "sentence": "Ist der Tisch für ___ reserviert?",
+          "answers": [
+            "uns"
+          ],
+          "hint": "wir"
+        }
+      ],
+      "explanationEnglish": "Each gap follows für, so the pronoun takes its accusative form: mich, dich, ihn, euch, uns. The verb at the end of the sentence does not change the pronoun; für alone decides its shape.\n",
+      "concept": {
+        "title": "Personalpronomen nach für",
+        "rule": "After für use the accusative pronoun — mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+        "exampleGerman": "Der Tisch ist für uns reserviert.",
+        "exampleEnglish": "The table is reserved for us."
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

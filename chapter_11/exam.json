@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_11",
+  "title": "Kapitel 11 — Test",
+  "timeLimitMin": 12,
+  "passPercent": 70,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "q0_intro",
+      "headline": "Ein Samstag in der Stadt",
+      "bodyGerman": "Am Samstag gehe ich mit meiner Schwester in die Stadt. Ich brauche eine Jacke für den Herbst. Im ersten Geschäft gefällt mir eine blaue Jacke, aber sie ist zu teuer. Im Kaufhaus finde ich eine günstige Jacke. Sie passt mir gut, und die Farbe steht mir. Meine Schwester hat im Internet ein Kleid bestellt. Es ist gestern angekommen, aber es ist zu klein. Sie schickt es zurück und tauscht es um.\n",
+      "bodyEnglish": "Read the short text, then answer the questions. Every question saves a concept.\n"
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q1",
+      "points": 2,
+      "topic": "welcher und dieser",
+      "passage": "Sie sind im Geschäft und zeigen auf einen Mantel.",
+      "prompt": "Which question is correct?",
+      "options": [
+        "Welchen Mantel meinen Sie?",
+        "Welcher Mantel meinen Sie?",
+        "Welche Mantel meinen Sie?"
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "Mantel is masculine and here it is the object of meinen, so the question word takes the accusative ending -en. Welcher would be the subject form, and Welche cannot stand before a masculine singular noun.\n",
+      "concept": {
+        "title": "welcher im Akkusativ",
+        "rule": "Use welchen before a masculine noun when it is the thing you choose, buy or mean. Neuter and feminine keep welches and welche, and the plural keeps welche as well.\n",
+        "exampleGerman": "Welchen Mantel meinen Sie?",
+        "exampleEnglish": "Which coat do you mean?"
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q2",
+      "points": 3,
+      "topic": "Personalpronomen im Dativ",
+      "prompt": "Fill the gap with the dative pronoun for the person in brackets.",
+      "items": [
+        {
+          "sentence": "Die Jacke gefällt ___ sehr gut.",
+          "answers": [
+            "mir"
+          ],
+          "hint": "ich"
+        },
+        {
+          "sentence": "Der Pullover passt ___ nicht.",
+          "answers": [
+            "dir"
+          ],
+          "hint": "du"
+        },
+        {
+          "sentence": "Die Schuhe stehen ___ gut.",
+          "answers": [
+            "ihm"
+          ],
+          "hint": "er"
+        },
+        {
+          "sentence": "Das Kleid gefällt ___ , aber es ist zu teuer.",
+          "answers": [
+            "ihr"
+          ],
+          "hint": "sie (Singular)"
+        },
+        {
+          "sentence": "Kann ich ___ helfen?",
+          "answers": [
+            "Ihnen"
+          ],
+          "hint": "Sie (höflich)"
+        }
+      ],
+      "explanationEnglish": "The thing is the subject, so only the person changes. German keeps a separate dative pronoun for each person, and the polite form Ihnen is always written with a capital letter.\n",
+      "concept": {
+        "title": "Dativpronomen",
+        "rule": "The dative pronouns are mir, dir, ihm, ihr, ihm, uns, euch, ihnen and Ihnen. They name the person something pleases, fits, suits or is done for.\n",
+        "exampleGerman": "Die Jacke gefällt mir.",
+        "exampleEnglish": "I like the jacket."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q3",
+      "points": 2,
+      "topic": "Verben mit Dativ",
+      "passage": "Sie stehen vor dem Spiegel.",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Die Jacke gefällt mir.",
+        "Die Jacke gefällt mich.",
+        "Die Jacke gefällt ich."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "gefallen takes a dative person. Mich is accusative and ich is nominative, so both wrong options put the person in the wrong case — a very common mistake because English uses the same pronoun for both.\n",
+      "concept": {
+        "title": "gefallen, passen, stehen",
+        "rule": "gefallen, passen, stehen and helfen take a dative person. The thing that pleases or fits is the subject, so the verb agrees with the thing, not with the person.\n",
+        "exampleGerman": "Die Schuhe gefallen ihm, aber sie passen ihm nicht.",
+        "exampleEnglish": "He likes the shoes, but they do not fit him."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q4",
+      "points": 4,
+      "topic": "Partizip II",
+      "prompt": "Put the verb into the participle.",
+      "items": [
+        {
+          "sentence": "Ich habe die Jacke ___.",
+          "answers": [
+            "gekauft"
+          ],
+          "hint": "kaufen"
+        },
+        {
+          "sentence": "Sie hat mir das Kleid ___.",
+          "answers": [
+            "empfohlen"
+          ],
+          "hint": "empfehlen"
+        },
+        {
+          "sentence": "Wir haben gestern ___.",
+          "answers": [
+            "eingekauft"
+          ],
+          "hint": "einkaufen"
+        },
+        {
+          "sentence": "Das Paket ist heute ___.",
+          "answers": [
+            "angekommen"
+          ],
+          "hint": "ankommen"
+        },
+        {
+          "sentence": "Er hat die Hose ___.",
+          "answers": [
+            "umgetauscht"
+          ],
+          "hint": "umtauschen"
+        }
+      ],
+      "explanationEnglish": "Regular verbs take ge- and -t. Separable verbs put ge- between the prefix and the stem, and inseparable verbs starting with be-, emp-, ent-, er-, ver- or ge- take no ge- at all.\n",
+      "concept": {
+        "title": "Partizip II",
+        "rule": "The participle of a regular verb is ge- plus the stem plus -t. A separable verb keeps its prefix and takes ge- inside it, an inseparable verb takes no ge-.\n",
+        "exampleGerman": "Ich habe die Jacke gekauft und die Hose umgetauscht.",
+        "exampleEnglish": "I bought the jacket and exchanged the trousers."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "q5",
+      "points": 3,
+      "topic": "Perfekt",
+      "prompt": "Put the sentence in the perfect tense in order.",
+      "builder": {
+        "fixedPrefix": "Ich",
+        "solutionWords": [
+          "habe",
+          "die",
+          "Jacke",
+          "umgetauscht"
+        ],
+        "wordPool": [
+          "habe",
+          "die",
+          "Jacke",
+          "umgetauscht",
+          "hat",
+          "tausche",
+          "um"
+        ]
+      },
+      "explanationEnglish": "The auxiliary habe stands in position two and the participle goes to the end. umtauschen is separable, so the participle is umgetauscht with ge- inside the prefix.\n",
+      "concept": {
+        "title": "Perfekt mit haben",
+        "rule": "Most verbs build the perfect with haben plus the participle at the end of the sentence. The participle never moves to position two.\n",
+        "exampleGerman": "Ich habe die Jacke umgetauscht.",
+        "exampleEnglish": "I exchanged the jacket."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "q6",
+      "points": 3,
+      "topic": "Wortschatz Kleidung",
+      "prompt": "Match the German word with its meaning.",
+      "pairs": [
+        {
+          "german": "der Mantel",
+          "english": "coat"
+        },
+        {
+          "german": "die Größe",
+          "english": "size"
+        },
+        {
+          "german": "das Kaufhaus",
+          "english": "department store"
+        },
+        {
+          "german": "anprobieren",
+          "english": "to try on"
+        },
+        {
+          "german": "günstig",
+          "english": "cheap"
+        }
+      ],
+      "explanationEnglish": "These five words carry most of a shopping conversation: the thing you want, the size you need, the place you go, the action at the mirror and the price you hope for.\n",
+      "concept": {
+        "title": "Wörter für den Kleiderkauf",
+        "rule": "Learn shop nouns with their article and verbs with their prefix. The article tells you the gender, and the prefix tells you whether the verb is separable in the perfect.\n",
+        "exampleGerman": "Der Mantel ist günstig, und die Größe passt.",
+        "exampleEnglish": "The coat is cheap, and the size fits."
+      }
+    }
+  ]
+}

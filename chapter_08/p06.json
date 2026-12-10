@@ -1,0 +1,276 @@
+{
+  "id": "p06",
+  "title": "Sie müssen, Sie dürfen nicht",
+  "version": 1,
+  "estimatedMin": 9,
+  "blocks": [
+    {
+      "type": "GRAMMAR",
+      "variant": "RULE",
+      "id": "p06_g1",
+      "ruleHeadline": "müssen, dürfen, nicht dürfen — Pflicht und Erlaubnis",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "A doctor's sentence can do three different jobs. It can say that something is necessary: {{de:Sie müssen im Bett bleiben.}} It can say that something is allowed: {{de:Sie dürfen duschen.}} And it can say that something is forbidden: {{de:Sie dürfen nicht baden.}}\n"
+        },
+        {
+          "lang": "en",
+          "text": "For a prohibition German uses {{de:nicht dürfen}}, not {{de:müssen + nicht}}. That second combination means something else: {{de:Sie müssen nicht baden}} tells you that a bath is not necessary — you may take one if you like. One small word decides between \"forbidden\" and \"not required\".\n"
+        },
+        {
+          "lang": "de",
+          "text": "ich darf · du darfst · er/sie/es darf · wir dürfen · ihr dürft · sie/Sie dürfen\n"
+        },
+        {
+          "lang": "en",
+          "text": "{{de:dürfen}} is irregular in the singular, like the other modals: {{de:darf}}, {{de:darfst}}, {{de:darf}}. The main verb stays at the end in the infinitive, so the frame is the same one you already know from the last chapter: {{de:Sie dürfen heute nicht arbeiten}}.\n"
+        }
+      ],
+      "targetSentenceGerman": "Sie müssen im Bett bleiben und dürfen nicht rauchen.",
+      "targetSentenceEnglish": "You must stay in bed and you are not allowed to smoke.",
+      "examples": [
+        {
+          "german": "Sie müssen im Bett bleiben.",
+          "english": "You must stay in bed."
+        },
+        {
+          "german": "Du musst viel trinken.",
+          "english": "You have to drink a lot."
+        },
+        {
+          "german": "Sie dürfen duschen.",
+          "english": "You are allowed to shower."
+        },
+        {
+          "german": "Sie dürfen nicht baden.",
+          "english": "You are not allowed to take a bath."
+        },
+        {
+          "german": "Du darfst nicht rauchen.",
+          "english": "You are not allowed to smoke."
+        },
+        {
+          "german": "Ich darf heute nicht arbeiten.",
+          "english": "I am not allowed to work today."
+        },
+        {
+          "german": "Sie müssen nicht kommen.",
+          "english": "You do not have to come."
+        },
+        {
+          "german": "Darf ich kurz duschen?",
+          "english": "May I shower briefly?"
+        }
+      ]
+    },
+    {
+      "type": "LESSON_PAGE",
+      "variant": "DIALOGUE",
+      "id": "p06_d1",
+      "headline": "Beim Arzt",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Herr Yilmaz has a bad cold. This dialogue is the standard shape of a visit: the doctor asks, the patient describes, the doctor gives instructions, and the patient asks one permission question before leaving.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Listen for the two modal verbs in the doctor's lines. The patient repeats one of them as a question — {{de:Darf ich arbeiten?}} — and the answer is a clear prohibition.\n"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Arzt",
+          "german": "Guten Tag. Wie geht es Ihnen?",
+          "english": "Hello. How are you?"
+        },
+        {
+          "speaker": "Herr Yilmaz",
+          "german": "Nicht gut. Ich bin krank und habe Fieber.",
+          "english": "Not good. I am ill and have a fever."
+        },
+        {
+          "speaker": "Arzt",
+          "german": "Haben Sie Schmerzen?",
+          "english": "Do you have pain?"
+        },
+        {
+          "speaker": "Herr Yilmaz",
+          "german": "Mein Hals tut weh und ich muss immer husten.",
+          "english": "My throat hurts and I have to cough all the time."
+        },
+        {
+          "speaker": "Arzt",
+          "german": "Sie müssen drei Tage im Bett bleiben. Trinken Sie viel Tee.",
+          "english": "You must stay in bed for three days. Drink plenty of tea."
+        },
+        {
+          "speaker": "Herr Yilmaz",
+          "german": "Darf ich arbeiten?",
+          "english": "May I work?"
+        },
+        {
+          "speaker": "Arzt",
+          "german": "Nein, Sie dürfen nicht arbeiten. Sie dürfen auch nicht rauchen.",
+          "english": "No, you are not allowed to work. You are not allowed to smoke either."
+        },
+        {
+          "speaker": "Herr Yilmaz",
+          "german": "Muss ich eine Tablette nehmen?",
+          "english": "Do I have to take a tablet?"
+        },
+        {
+          "speaker": "Arzt",
+          "german": "Ja, zweimal am Tag. Und kommen Sie am Montag wieder.",
+          "english": "Yes, twice a day. And come back on Monday."
+        },
+        {
+          "speaker": "Herr Yilmaz",
+          "german": "Danke. Auf Wiedersehen.",
+          "english": "Thank you. Goodbye."
+        },
+        {
+          "speaker": "Arzt",
+          "german": "Gute Besserung!",
+          "english": "Get well soon!"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p06_ex1",
+      "title": "Beim Arzt — was man sagt",
+      "items": [
+        {
+          "german": "Was tut Ihnen weh?",
+          "english": "What hurts?"
+        },
+        {
+          "german": "Haben Sie Fieber?",
+          "english": "Do you have a fever?"
+        },
+        {
+          "german": "Ich habe Halsschmerzen.",
+          "english": "I have a sore throat."
+        },
+        {
+          "german": "Mir ist schlecht.",
+          "english": "I feel sick."
+        },
+        {
+          "german": "Ich schreibe Ihnen ein Rezept.",
+          "english": "I will write you a prescription."
+        },
+        {
+          "german": "Nehmen Sie die Tabletten morgens und abends.",
+          "english": "Take the tablets in the morning and in the evening."
+        },
+        {
+          "german": "Sie müssen zu Hause bleiben.",
+          "english": "You must stay at home."
+        },
+        {
+          "german": "Gute Besserung!",
+          "english": "Get well soon!"
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p06_v1",
+      "title": "Krankheit und Medikamente",
+      "wordIds": [
+        "w_arzt",
+        "w_krank",
+        "w_fieber",
+        "w_husten",
+        "w_schmerzen",
+        "w_tablette",
+        "w_rauchen",
+        "w_krankenhaus"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p06_q1",
+      "points": 2,
+      "topic": "nicht dürfen",
+      "passage": "Sie haben Fieber und möchten baden. Der Arzt sagt: »Sie dürfen nicht baden.«",
+      "prompt": "What does the doctor's sentence mean?",
+      "options": [
+        "Baden ist verboten.",
+        "Baden ist nicht nötig.",
+        "Baden ist gesund."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "nicht dürfen expresses a prohibition. If the doctor only meant that a bath was unnecessary, the sentence would be Sie müssen nicht baden — and a bath would still be allowed.\n",
+      "concept": {
+        "title": "Verbote ausdrücken",
+        "rule": "Use nicht dürfen for something that is forbidden. Use müssen nicht for something that is not necessary. The two look similar but mean opposite things for the patient.\n",
+        "exampleGerman": "Sie dürfen nicht baden. — Sie müssen nicht baden.",
+        "exampleEnglish": "You are not allowed to take a bath. — You do not have to take a bath."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "p06_q2",
+      "points": 3,
+      "topic": "müssen und dürfen",
+      "prompt": "Fill the gap with the right modal verb in the right form.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Read the whole sentence before you choose. A prohibition needs {{de:dürfen}} plus {{de:nicht}}; a necessity needs {{de:müssen}}. The subject in front of the gap decides the ending.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Ich ___ heute nicht arbeiten.",
+          "answers": [
+            "darf",
+            "Darf"
+          ],
+          "hint": "dürfen, ich"
+        },
+        {
+          "sentence": "Du ___ viel Wasser trinken.",
+          "answers": [
+            "musst",
+            "Musst"
+          ],
+          "hint": "müssen, du"
+        },
+        {
+          "sentence": "___ ich kurz duschen?",
+          "answers": [
+            "Darf",
+            "darf"
+          ],
+          "hint": "dürfen, ich"
+        },
+        {
+          "sentence": "Sie ___ nicht rauchen.",
+          "answers": [
+            "dürfen",
+            "Dürfen"
+          ],
+          "hint": "dürfen, sie (Plural)"
+        },
+        {
+          "sentence": "Ihr ___ morgen wiederkommen.",
+          "answers": [
+            "müsst",
+            "Müsst"
+          ],
+          "hint": "müssen, ihr"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

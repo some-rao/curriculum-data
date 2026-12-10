@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "id": "p08",
+  "title": "Small Talk im Büro",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p08_r1",
+      "headline": "Neunzig Sekunden im Aufzug",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Small talk is the ninety seconds between the lift door and your desk. It is not a deep conversation and it is not a test — it is a way of saying »I know you are here«. The text below sorts the topics that work from the ones that close a conversation down.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Im Aufzug, in der Küche oder am Drucker trifft man Kollegen, und plötzlich sagt niemand etwas. Dabei ist Small Talk nicht schwer. Man braucht nur ein Thema, das alle kennen.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Das Wetter geht immer: »Heute ist es wieder heiß.« oder »Jetzt regnet es schon wieder.« Auch das Wochenende ist ein gutes Thema: »Endlich Freitag! Was machen Sie am Wochenende?« Sport funktioniert auch, wenn man selbst keinen Sport macht: »Sehen Sie das Fußballspiel heute Abend?«\n"
+        },
+        {
+          "lang": "de",
+          "text": "Über Familie kann man auch sprechen, aber nicht zu persönlich. Fragen wie »Wie geht es Ihren Kindern?« sind freundlich; »Wie alt sind Ihre Kinder?« ist schon zu viel. Politik, Religion, Geld und Krankheiten sind keine guten Themen. Und über andere Kollegen spricht man besser nicht.\n"
+        },
+        {
+          "lang": "en",
+          "text": "The rule behind the list is simple: good small talk is about things everybody can say something about, and bad small talk is about things that are private, expensive or painful. One open question, then listen — that is the whole technique.\n"
+        }
+      ],
+      "vocabHighlight": [
+        {
+          "german": "Endlich Freitag!",
+          "english": "Finally Friday!"
+        },
+        {
+          "german": "Was machen Sie am Wochenende?",
+          "english": "What are you doing at the weekend?"
+        },
+        {
+          "german": "Wie geht es Ihren Kindern?",
+          "english": "How are your children?"
+        },
+        {
+          "german": "keine guten Themen",
+          "english": "not good topics"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p08_ex1",
+      "title": "Sätze für den Small Talk",
+      "items": [
+        {
+          "german": "Heute ist es wieder heiß.",
+          "english": "It's hot again today. (weather)"
+        },
+        {
+          "german": "Jetzt regnet es schon wieder.",
+          "english": "It's raining again already. (weather)"
+        },
+        {
+          "german": "Endlich Freitag! Was machen Sie am Wochenende?",
+          "english": "Finally Friday! What are you doing at the weekend? (weekend)"
+        },
+        {
+          "german": "Wie war Ihr Wochenende?",
+          "english": "How was your weekend? (weekend)"
+        },
+        {
+          "german": "Sehen Sie das Fußballspiel heute Abend?",
+          "english": "Are you watching the football tonight? (sport)"
+        },
+        {
+          "german": "Mögen Sie Sport?",
+          "english": "Do you like sport? (sport)"
+        },
+        {
+          "german": "Wie geht es Ihren Kindern?",
+          "english": "How are your children? (family)"
+        },
+        {
+          "german": "Das ist aber interessant.",
+          "english": "That's interesting. (reaction)"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p08_q1",
+      "points": 3,
+      "topic": "Small Talk",
+      "prompt": "Match each sentence with the topic it belongs to.",
+      "pairs": [
+        {
+          "german": "Heute ist es wieder heiß.",
+          "english": "topic: weather"
+        },
+        {
+          "german": "Endlich Freitag! Und was machen Sie am Wochenende?",
+          "english": "topic: weekend"
+        },
+        {
+          "german": "Sehen Sie das Fußballspiel heute Abend?",
+          "english": "topic: sport"
+        },
+        {
+          "german": "Wie geht es Ihren Eltern?",
+          "english": "topic: family"
+        },
+        {
+          "german": "Mein Akku ist schon wieder leer.",
+          "english": "topic: technology"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "p08_q2",
+      "points": 2,
+      "topic": "Small Talk",
+      "passage": "Sie stehen mit einer Kollegin im Aufzug und möchten ein Gespräch beginnen.",
+      "prompt": "Which topic should you avoid?",
+      "options": [
+        "Politik und Religion",
+        "Das Wetter",
+        "Das Wochenende"
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "Weather and weekend plans are neutral — anybody can answer them without revealing anything private. Politics and religion ask for an opinion that may divide the room, which is why they are left out of office small talk.\n",
+      "concept": {
+        "title": "Gute Themen, schlechte Themen",
+        "rule": "Weather, weekend, sport and family are safe small-talk topics. Politics, religion, money, illness and other colleagues are not. Ask one open question, then listen.\n",
+        "exampleGerman": "Endlich Freitag! Was machen Sie am Wochenende?",
+        "exampleEnglish": "Finally Friday! What are you doing at the weekend?"
+      }
+    }
+  ]
+}

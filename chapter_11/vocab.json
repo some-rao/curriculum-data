@@ -1,0 +1,1244 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_11",
+  "words": [
+    {
+      "id": "w_kleidung",
+      "word": "Kleidung",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "ipa": "/ˈklaɪ̯dʊŋ/",
+      "meaningsEnglish": [
+        "clothes",
+        "clothing"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Alles, was man auf der Haut und am Körper trägt.",
+      "exampleGerman": "Ich brauche neue Kleidung für die Party.",
+      "exampleEnglish": "I need new clothes for the party.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_jacke",
+      "word": "Jacke",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Jacken",
+      "ipa": "/ˈjakə/",
+      "meaningsEnglish": [
+        "jacket"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Ein Kleidungsstück für den Oberkörper. Es hat einen Reißverschluss oder Knöpfe.",
+      "exampleGerman": "Diese Jacke gefällt mir sehr.",
+      "exampleEnglish": "I really like this jacket.",
+      "sectionIds": [
+        "p01",
+        "p02",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_mantel",
+      "word": "Mantel",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Mäntel",
+      "ipa": "/ˈmantl̩/",
+      "meaningsEnglish": [
+        "coat"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Eine lange, warme Jacke für den Winter.",
+      "exampleGerman": "Der Mantel ist zu lang und zu teuer.",
+      "exampleEnglish": "The coat is too long and too expensive.",
+      "sectionIds": [
+        "p02",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_hemd",
+      "word": "Hemd",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Hemden",
+      "ipa": "/hɛmt/",
+      "meaningsEnglish": [
+        "shirt"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Ein Kleidungsstück mit Knöpfen und einem Kragen.",
+      "exampleGerman": "Das Hemd ist zu weit.",
+      "exampleEnglish": "The shirt is too loose.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_tshirt",
+      "word": "T-Shirt",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "T-Shirts",
+      "ipa": "/ˈtiːʃœʁt/",
+      "meaningsEnglish": [
+        "T-shirt"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Ein Hemd mit kurzen Ärmeln, oft aus Baumwolle.",
+      "exampleGerman": "Ich habe das T-Shirt gestern bestellt.",
+      "exampleEnglish": "I ordered the T-shirt yesterday.",
+      "sectionIds": [
+        "p02",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_hose",
+      "word": "Hose",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Hosen",
+      "ipa": "/ˈhoːzə/",
+      "meaningsEnglish": [
+        "trousers",
+        "pants"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Ein Kleidungsstück für die Beine.",
+      "exampleGerman": "Die Hose ist zu kurz.",
+      "exampleEnglish": "The trousers are too short.",
+      "sectionIds": [
+        "p01",
+        "p02",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_rock",
+      "word": "Rock",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Röcke",
+      "ipa": "/ʁɔk/",
+      "meaningsEnglish": [
+        "skirt"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Ein Kleidungsstück für die Beine. Es ist unten offen und nicht lang.",
+      "exampleGerman": "Der Rock ist zu kurz für die Arbeit.",
+      "exampleEnglish": "The skirt is too short for work.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_kleid",
+      "word": "Kleid",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Kleider",
+      "ipa": "/klaɪ̯t/",
+      "meaningsEnglish": [
+        "dress"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Ein Kleidungsstück für Frauen. Es bedeckt den Körper von den Schultern bis zu den Beinen.",
+      "exampleGerman": "Das Kleid steht dir sehr gut.",
+      "exampleEnglish": "The dress suits you very well.",
+      "sectionIds": [
+        "p02"
+      ]
+    },
+    {
+      "id": "w_pullover",
+      "word": "Pullover",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Pullover",
+      "ipa": "/pʊˈloːvɐ/",
+      "meaningsEnglish": [
+        "sweater",
+        "jumper"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Ein warmes Kleidungsstück für den Oberkörper, oft aus Wolle.",
+      "exampleGerman": "Wie gefällt Ihnen dieser Pullover?",
+      "exampleEnglish": "How do you like this sweater?",
+      "sectionIds": [
+        "p02",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_anzug",
+      "word": "Anzug",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Anzüge",
+      "ipa": "/ˈantsuːk/",
+      "meaningsEnglish": [
+        "suit"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Hose und Jacke aus demselben Stoff. Man trägt ihn bei der Arbeit oder auf Festen.",
+      "exampleGerman": "Bei der Arbeit trage ich einen Anzug.",
+      "exampleEnglish": "At work I wear a suit.",
+      "sectionIds": [
+        "p02",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_schuhe",
+      "word": "Schuhe",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Schuhe",
+      "ipa": "/ˈʃuːə/",
+      "meaningsEnglish": [
+        "shoes"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Kleidung für die Füße.",
+      "exampleGerman": "Die Schuhe passen mir nicht.",
+      "exampleEnglish": "The shoes do not fit me.",
+      "sectionIds": [
+        "p02",
+        "p06",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_muetze",
+      "word": "Mütze",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Mützen",
+      "ipa": "/ˈmʏtsə/",
+      "meaningsEnglish": [
+        "cap",
+        "beanie"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Kleidung für den Kopf. Man trägt sie im Winter.",
+      "exampleGerman": "Im Winter trage ich eine Mütze.",
+      "exampleEnglish": "In winter I wear a cap.",
+      "sectionIds": [
+        "p02",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_hut",
+      "word": "Hut",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Hüte",
+      "ipa": "/huːt/",
+      "meaningsEnglish": [
+        "hat"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Kleidung für den Kopf mit einer breiten Form.",
+      "exampleGerman": "Der Hut hat im Internet gut ausgesehen.",
+      "exampleEnglish": "The hat looked good on the internet.",
+      "sectionIds": [
+        "p02",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_tasche",
+      "word": "Tasche",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Taschen",
+      "ipa": "/ˈtaʃə/",
+      "meaningsEnglish": [
+        "bag"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Shopping"
+      ],
+      "definitionGerman": "Ein Gegenstand mit Griffen. Man trägt Dinge darin.",
+      "exampleGerman": "Die Tasche ist schön und nicht teuer.",
+      "exampleEnglish": "The bag is nice and not expensive.",
+      "sectionIds": [
+        "p07"
+      ]
+    },
+    {
+      "id": "w_groesse",
+      "word": "Größe",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Größen",
+      "ipa": "/ˈɡʁøːsə/",
+      "meaningsEnglish": [
+        "size"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Shopping"
+      ],
+      "definitionGerman": "Wie groß oder klein ein Kleidungsstück ist — zum Beispiel S, M, L oder XL.",
+      "exampleGerman": "Welche Größe brauchen Sie?",
+      "exampleEnglish": "What size do you need?",
+      "sectionIds": [
+        "p03",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_farbe",
+      "word": "Farbe",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Farben",
+      "ipa": "/ˈfaʁbə/",
+      "meaningsEnglish": [
+        "colour"
+      ],
+      "domainTags": [
+        "Clothes"
+      ],
+      "definitionGerman": "Rot, Blau, Grün und so weiter.",
+      "exampleGerman": "Die Farbe gefällt mir, aber die Größe ist falsch.",
+      "exampleEnglish": "I like the colour, but the size is wrong.",
+      "sectionIds": [
+        "p03",
+        "p05",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_geschaeft",
+      "word": "Geschäft",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Geschäfte",
+      "ipa": "/ɡəˈʃɛft/",
+      "meaningsEnglish": [
+        "shop",
+        "business"
+      ],
+      "domainTags": [
+        "Shopping"
+      ],
+      "definitionGerman": "Ein Ort, an dem man Dinge kauft.",
+      "exampleGerman": "Das Geschäft ist am Samstag bis 18 Uhr offen.",
+      "exampleEnglish": "The shop is open until 6 p.m. on Saturday.",
+      "sectionIds": [
+        "p03",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_kaufhaus",
+      "word": "Kaufhaus",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Kaufhäuser",
+      "ipa": "/ˈkaʊ̯fhaʊ̯s/",
+      "meaningsEnglish": [
+        "department store"
+      ],
+      "domainTags": [
+        "Shopping"
+      ],
+      "definitionGerman": "Ein großes Geschäft mit vielen Abteilungen und mehreren Stockwerken.",
+      "exampleGerman": "Ich gehe ins Kaufhaus und kaufe eine Jacke.",
+      "exampleEnglish": "I go to the department store and buy a jacket.",
+      "sectionIds": [
+        "p01",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_kasse",
+      "word": "Kasse",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "die",
+      "gender": "FEMININE",
+      "plural": "Kassen",
+      "ipa": "/ˈkasə/",
+      "meaningsEnglish": [
+        "checkout",
+        "till"
+      ],
+      "domainTags": [
+        "Shopping"
+      ],
+      "definitionGerman": "Der Ort im Geschäft, an dem man bezahlt.",
+      "exampleGerman": "Die Kasse ist im Erdgeschoss.",
+      "exampleEnglish": "The checkout is on the ground floor.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_erdgeschoss",
+      "word": "Erdgeschoss",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "das",
+      "gender": "NEUTER",
+      "plural": "Erdgeschosse",
+      "ipa": "/ˈeːɐ̯tɡəʃɔs/",
+      "meaningsEnglish": [
+        "ground floor"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Places"
+      ],
+      "definitionGerman": "Das Stockwerk, das auf der Straße liegt.",
+      "exampleGerman": "Parfüm finden Sie im Erdgeschoss.",
+      "exampleEnglish": "You will find perfume on the ground floor.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_stock",
+      "word": "Stock",
+      "partOfSpeech": "NOUN",
+      "level": "A1",
+      "article": "der",
+      "gender": "MASCULINE",
+      "plural": "Stockwerke",
+      "ipa": "/ʃtɔk/",
+      "meaningsEnglish": [
+        "floor",
+        "storey"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Places"
+      ],
+      "definitionGerman": "Ein Level in einem Gebäude. Das Erdgeschoss ist nicht der erste Stock.",
+      "exampleGerman": "Technik finden Sie im vierten Stock.",
+      "exampleEnglish": "You will find electronics on the fourth floor.",
+      "sectionIds": [
+        "p06"
+      ]
+    },
+    {
+      "id": "w_tragen",
+      "word": "tragen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈtʁaːɡn̩/",
+      "meaningsEnglish": [
+        "to wear",
+        "to carry"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Verbs"
+      ],
+      "definitionGerman": "Kleidung am Körper haben.",
+      "exampleGerman": "Bei der Arbeit trage ich einen Anzug.",
+      "exampleEnglish": "At work I wear a suit.",
+      "sectionIds": [
+        "p02",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_anziehen",
+      "word": "anziehen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈantsiːən/",
+      "meaningsEnglish": [
+        "to put on"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Verbs"
+      ],
+      "definitionGerman": "Kleidung an den Körper bringen.",
+      "exampleGerman": "Ich ziehe die Jacke an.",
+      "exampleEnglish": "I put on the jacket.",
+      "sectionIds": [
+        "p09"
+      ]
+    },
+    {
+      "id": "w_ausziehen",
+      "word": "ausziehen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈaʊ̯stsiːən/",
+      "meaningsEnglish": [
+        "to take off"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Verbs"
+      ],
+      "definitionGerman": "Kleidung vom Körper nehmen.",
+      "exampleGerman": "Er zieht die Schuhe aus.",
+      "exampleEnglish": "He takes off his shoes.",
+      "sectionIds": [
+        "p09"
+      ]
+    },
+    {
+      "id": "w_anprobieren",
+      "word": "anprobieren",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈanpʁoˌbiːʁən/",
+      "meaningsEnglish": [
+        "to try on"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Shopping",
+        "Verbs"
+      ],
+      "definitionGerman": "Kleidung kurz tragen, um zu sehen, ob sie passt.",
+      "exampleGerman": "Kann ich die Jacke anprobieren?",
+      "exampleEnglish": "Can I try on the jacket?",
+      "sectionIds": [
+        "p03",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_kaufen",
+      "word": "kaufen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈkaʊ̯fn̩/",
+      "meaningsEnglish": [
+        "to buy"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas mit Geld nehmen.",
+      "exampleGerman": "Ich kaufe das T-Shirt.",
+      "exampleEnglish": "I buy the T-shirt.",
+      "sectionIds": [
+        "p03",
+        "p04"
+      ]
+    },
+    {
+      "id": "w_einkaufen",
+      "word": "einkaufen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈaɪ̯nkaʊ̯fn̩/",
+      "meaningsEnglish": [
+        "to shop",
+        "to go shopping"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Verbs"
+      ],
+      "definitionGerman": "In ein Geschäft gehen und Dinge kaufen.",
+      "exampleGerman": "Ich muss heute einkaufen. Ich habe keine Kleidung.",
+      "exampleEnglish": "I have to go shopping today. I have no clothes.",
+      "sectionIds": [
+        "p01"
+      ]
+    },
+    {
+      "id": "w_bezahlen",
+      "word": "bezahlen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/bəˈtsaːlən/",
+      "meaningsEnglish": [
+        "to pay"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Verbs"
+      ],
+      "definitionGerman": "Geld für etwas geben.",
+      "exampleGerman": "Ich habe die Jacke schon bezahlt.",
+      "exampleEnglish": "I have already paid for the jacket.",
+      "sectionIds": [
+        "p03",
+        "p04",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_kosten",
+      "word": "kosten",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈkɔstn̩/",
+      "meaningsEnglish": [
+        "to cost"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Verbs"
+      ],
+      "definitionGerman": "Einen Preis haben.",
+      "exampleGerman": "Wie viel kostet der Mantel?",
+      "exampleEnglish": "How much does the coat cost?",
+      "sectionIds": [
+        "p01",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_passen",
+      "word": "passen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈpasn̩/",
+      "meaningsEnglish": [
+        "to fit"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Verbs"
+      ],
+      "definitionGerman": "Die richtige Größe haben.",
+      "exampleGerman": "Die Hose passt mir nicht.",
+      "exampleEnglish": "The trousers do not fit me.",
+      "sectionIds": [
+        "p03",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_stehen",
+      "word": "stehen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈʃteːən/",
+      "meaningsEnglish": [
+        "to suit"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Verbs"
+      ],
+      "definitionGerman": "Gut aussehen an einer Person.",
+      "exampleGerman": "Das Kleid steht dir sehr gut.",
+      "exampleEnglish": "The dress suits you very well.",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_gefallen",
+      "word": "gefallen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ɡəˈfalən/",
+      "meaningsEnglish": [
+        "to please",
+        "to like"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Verbs"
+      ],
+      "definitionGerman": "Schön finden. Die Sache ist das Subjekt, die Person steht im Dativ.",
+      "exampleGerman": "Die Jacke gefällt mir.",
+      "exampleEnglish": "I like the jacket.",
+      "sectionIds": [
+        "p01",
+        "p03",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_helfen",
+      "word": "helfen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈhɛlfn̩/",
+      "meaningsEnglish": [
+        "to help"
+      ],
+      "domainTags": [
+        "Verbs"
+      ],
+      "definitionGerman": "Für eine Person etwas tun, damit es einfacher wird.",
+      "exampleGerman": "Kann ich Ihnen helfen?",
+      "exampleEnglish": "Can I help you?",
+      "sectionIds": [
+        "p05",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_suchen",
+      "word": "suchen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈzuːxn̩/",
+      "meaningsEnglish": [
+        "to look for",
+        "to search"
+      ],
+      "domainTags": [
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas finden wollen.",
+      "exampleGerman": "Ich suche einen Pullover.",
+      "exampleEnglish": "I am looking for a sweater.",
+      "sectionIds": [
+        "p01",
+        "p06"
+      ]
+    },
+    {
+      "id": "w_finden",
+      "word": "finden",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈfɪndn̩/",
+      "meaningsEnglish": [
+        "to find"
+      ],
+      "domainTags": [
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas sehen, das man gesucht hat.",
+      "exampleGerman": "Wo finde ich Technik?",
+      "exampleEnglish": "Where do I find electronics?",
+      "sectionIds": [
+        "p06",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_bestellen",
+      "word": "bestellen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/bəˈʃtɛlən/",
+      "meaningsEnglish": [
+        "to order"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas im Geschäft oder im Internet kaufen und später bekommen.",
+      "exampleGerman": "Ich habe das T-Shirt im Internet bestellt.",
+      "exampleEnglish": "I ordered the T-shirt on the internet.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_empfehlen",
+      "word": "empfehlen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ɛmˈpfeːlən/",
+      "meaningsEnglish": [
+        "to recommend"
+      ],
+      "domainTags": [
+        "Verbs"
+      ],
+      "definitionGerman": "Sagen, dass etwas gut ist.",
+      "exampleGerman": "Jana hat mir das T-Shirt empfohlen.",
+      "exampleEnglish": "Jana recommended the T-shirt to me.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_erzaehlen",
+      "word": "erzählen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ɛɐ̯ˈtsɛːlən/",
+      "meaningsEnglish": [
+        "to tell",
+        "to narrate"
+      ],
+      "domainTags": [
+        "Verbs"
+      ],
+      "definitionGerman": "Eine Geschichte oder eine Information mit Worten geben.",
+      "exampleGerman": "Erzähl mir von deinem Tag!",
+      "exampleEnglish": "Tell me about your day!",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_zurueckschicken",
+      "word": "zurückschicken",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/tsuˈʁʏkʃɪkn̩/",
+      "meaningsEnglish": [
+        "to send back"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas wieder zum Geschäft schicken.",
+      "exampleGerman": "Die Hose hat nicht gepasst, ich habe sie zurückgeschickt.",
+      "exampleEnglish": "The trousers did not fit, I sent them back.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_umtauschen",
+      "word": "umtauschen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ˈʊmtaʊ̯ʃn̩/",
+      "meaningsEnglish": [
+        "to exchange"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas zurückgeben und etwas anderes dafür nehmen.",
+      "exampleGerman": "Ich habe die Jacke umgetauscht.",
+      "exampleEnglish": "I exchanged the jacket.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_ankommen",
+      "word": "ankommen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈankɔmən/",
+      "meaningsEnglish": [
+        "to arrive"
+      ],
+      "domainTags": [
+        "Verbs"
+      ],
+      "definitionGerman": "An einen Ort kommen.",
+      "exampleGerman": "Das Paket ist heute angekommen.",
+      "exampleEnglish": "The parcel arrived today.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_aussehen",
+      "word": "aussehen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈaʊ̯szeːən/",
+      "meaningsEnglish": [
+        "to look",
+        "to appear"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Verbs"
+      ],
+      "definitionGerman": "So wirken, wie man ist oder wie die Kleidung ist.",
+      "exampleGerman": "Du siehst toll aus!",
+      "exampleEnglish": "You look great!",
+      "sectionIds": [
+        "p04",
+        "p09"
+      ]
+    },
+    {
+      "id": "w_entdecken",
+      "word": "entdecken",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/ɛntˈdɛkn̩/",
+      "meaningsEnglish": [
+        "to discover"
+      ],
+      "domainTags": [
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas Neues sehen oder finden.",
+      "exampleGerman": "Wo hast du den Hut entdeckt?",
+      "exampleEnglish": "Where did you discover the hat?",
+      "sectionIds": [
+        "p04",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_bekommen",
+      "word": "bekommen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/bəˈkɔmən/",
+      "meaningsEnglish": [
+        "to get",
+        "to receive"
+      ],
+      "domainTags": [
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas von einer Person oder einem Geschäft erhalten.",
+      "exampleGerman": "Ich habe die Jacke gestern bekommen.",
+      "exampleEnglish": "I got the jacket yesterday.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_verkaufen",
+      "word": "verkaufen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": true,
+      "ipa": "/fɛɐ̯ˈkaʊ̯fn̩/",
+      "meaningsEnglish": [
+        "to sell"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas für Geld an eine Person geben.",
+      "exampleGerman": "Das Geschäft verkauft Kleidung für Kinder.",
+      "exampleEnglish": "The shop sells clothes for children.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_mitbringen",
+      "word": "mitbringen",
+      "partOfSpeech": "VERB",
+      "level": "A1",
+      "regular": false,
+      "ipa": "/ˈmɪtbʁɪŋən/",
+      "meaningsEnglish": [
+        "to bring along"
+      ],
+      "domainTags": [
+        "Verbs"
+      ],
+      "definitionGerman": "Etwas zu einer Person oder an einen Ort bringen.",
+      "exampleGerman": "Ich habe die Tasche mitgebracht.",
+      "exampleEnglish": "I brought the bag along.",
+      "sectionIds": [
+        "p04"
+      ]
+    },
+    {
+      "id": "w_eng",
+      "word": "eng",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ɛŋ/",
+      "meaningsEnglish": [
+        "tight",
+        "narrow"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Adjectives"
+      ],
+      "definitionGerman": "Nicht weit. Die Größe ist zu klein.",
+      "exampleGerman": "Die Hose ist zu eng.",
+      "exampleEnglish": "The trousers are too tight.",
+      "sectionIds": [
+        "p03",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_weit",
+      "word": "weit",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/vaɪ̯t/",
+      "meaningsEnglish": [
+        "loose",
+        "wide"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Adjectives"
+      ],
+      "definitionGerman": "Nicht eng. Die Größe ist zu groß.",
+      "exampleGerman": "Das Hemd ist zu weit.",
+      "exampleEnglish": "The shirt is too loose.",
+      "sectionIds": [
+        "p01",
+        "p05"
+      ]
+    },
+    {
+      "id": "w_kurz",
+      "word": "kurz",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/kʊʁts/",
+      "meaningsEnglish": [
+        "short"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Adjectives"
+      ],
+      "definitionGerman": "Nicht lang.",
+      "exampleGerman": "Der Rock ist zu kurz.",
+      "exampleEnglish": "The skirt is too short.",
+      "sectionIds": [
+        "p01",
+        "p02"
+      ]
+    },
+    {
+      "id": "w_lang",
+      "word": "lang",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/laŋ/",
+      "meaningsEnglish": [
+        "long"
+      ],
+      "domainTags": [
+        "Clothes",
+        "Adjectives"
+      ],
+      "definitionGerman": "Nicht kurz.",
+      "exampleGerman": "Der Mantel ist zu lang.",
+      "exampleEnglish": "The coat is too long.",
+      "sectionIds": [
+        "p01",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_teuer",
+      "word": "teuer",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈtɔʏ̯ɐ/",
+      "meaningsEnglish": [
+        "expensive"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Adjectives"
+      ],
+      "definitionGerman": "Es kostet viel Geld.",
+      "exampleGerman": "200 Euro für eine Jacke? Das ist zu teuer.",
+      "exampleEnglish": "200 euros for a jacket? That is too expensive.",
+      "sectionIds": [
+        "p01",
+        "p03"
+      ]
+    },
+    {
+      "id": "w_guenstig",
+      "word": "günstig",
+      "partOfSpeech": "ADJECTIVE",
+      "level": "A1",
+      "ipa": "/ˈɡʏnstɪç/",
+      "meaningsEnglish": [
+        "cheap",
+        "good value"
+      ],
+      "domainTags": [
+        "Shopping",
+        "Adjectives"
+      ],
+      "definitionGerman": "Nicht teuer. Man muss nicht viel Geld geben.",
+      "exampleGerman": "Der Pullover ist sehr günstig, nur 19 Euro.",
+      "exampleEnglish": "The sweater is very cheap, only 19 euros.",
+      "sectionIds": [
+        "p01",
+        "p03",
+        "p07"
+      ]
+    },
+    {
+      "id": "w_welcher",
+      "word": "welcher",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/ˈvɛlçɐ/",
+      "meaningsEnglish": [
+        "which"
+      ],
+      "domainTags": [
+        "Grammar"
+      ],
+      "definitionGerman": "Das Fragewort für eine Sache aus einer Gruppe.",
+      "exampleGerman": "Welche Jacke meinst du?",
+      "exampleEnglish": "Which jacket do you mean?",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_dieser",
+      "word": "dieser",
+      "partOfSpeech": "OTHER",
+      "level": "A1",
+      "ipa": "/ˈdiːzɐ/",
+      "meaningsEnglish": [
+        "this"
+      ],
+      "domainTags": [
+        "Grammar"
+      ],
+      "definitionGerman": "Das Wort für eine bestimmte Sache, die man zeigt.",
+      "exampleGerman": "Diese Jacke hier gefällt mir.",
+      "exampleEnglish": "I like this jacket here.",
+      "sectionIds": [
+        "p03"
+      ]
+    },
+    {
+      "id": "w_wie_gefaellt",
+      "word": "Wie gefällt Ihnen …?",
+      "partOfSpeech": "PHRASE",
+      "level": "A1",
+      "ipa": "/viː ɡəˈfɛlt ˈiːnən/",
+      "meaningsEnglish": [
+        "How do you like …?"
+      ],
+      "domainTags": [
+        "Phrases",
+        "Shopping"
+      ],
+      "definitionGerman": "Eine höfliche Frage nach der Meinung einer Person.",
+      "exampleGerman": "Wie gefällt Ihnen dieser Pullover?",
+      "exampleEnglish": "How do you like this sweater?",
+      "sectionIds": [
+        "p05"
+      ]
+    },
+    {
+      "id": "w_was_anziehen",
+      "word": "Was ziehe ich an?",
+      "partOfSpeech": "PHRASE",
+      "level": "A1",
+      "ipa": "/vas ˈtsiːə ɪç an/",
+      "meaningsEnglish": [
+        "What do I wear?"
+      ],
+      "domainTags": [
+        "Phrases",
+        "Clothes"
+      ],
+      "definitionGerman": "Die Frage, wenn man nicht weiß, welche Kleidung gut ist.",
+      "exampleGerman": "Was ziehe ich heute Abend an?",
+      "exampleEnglish": "What do I wear tonight?",
+      "sectionIds": [
+        "p01",
+        "p09"
+      ]
+    }
+  ]
+}

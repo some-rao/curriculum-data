@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_06",
+  "title": "Kapitel 6 — Zeit mit Freunden",
+  "timeLimitMin": 12,
+  "passPercent": 70,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "q0_intro",
+      "headline": "Ein Samstag mit Freunden",
+      "bodyGerman": "Am achtzehnten Juli hat Sofia Geburtstag. Ihre Freunde laden sie zu einem Ausflug ein. Der Tag fängt um zehn Uhr an, Treffpunkt ist am Bahnhof. Sie holen Sofia ab und fahren mit dem Fahrrad an den See. Am Abend essen sie zusammen im Restaurant. Das Essen war lecker und alle hatten viel Spaß.\n",
+      "bodyEnglish": "Read the short text, then answer the questions. Every question saves a concept you can look at again later.\n"
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q1",
+      "points": 2,
+      "topic": "Trennbare Verben",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Wir laden Sofia ein.",
+        "Wir einladen Sofia.",
+        "Wir laden ein Sofia."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "In a main clause the verb keeps position two and the prefix travels to the end, so the sentence closes with ein. The other two orders put the prefix where only a modal or an infinitive could stand.\n",
+      "concept": {
+        "title": "Trennbare Verben",
+        "rule": "In a main clause the prefix of a separable verb stands at the end of the sentence.",
+        "exampleGerman": "Wir laden Sofia ein.",
+        "exampleEnglish": "We are inviting Sofia."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q2",
+      "points": 3,
+      "topic": "Datum",
+      "prompt": "Write the date as a word.",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "The number in brackets tells you which day of the month it is. Change it into the ordinal form that follows am.\n"
+        }
+      ],
+      "items": [
+        {
+          "sentence": "Sofia hat am ___ Juli Geburtstag. (18)",
+          "answers": [
+            "achtzehnten"
+          ],
+          "hint": 18.0
+        },
+        {
+          "sentence": "Mein Geburtstag ist am ___ März. (3)",
+          "answers": [
+            "dritten"
+          ],
+          "hint": 3.0
+        },
+        {
+          "sentence": "Wir feiern am ___ Mai. (21)",
+          "answers": [
+            "einundzwanzigsten"
+          ],
+          "hint": 21.0
+        },
+        {
+          "sentence": "Der Kurs fängt am ___ September an. (1)",
+          "answers": [
+            "ersten"
+          ],
+          "hint": 1.0
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q3",
+      "points": 2,
+      "topic": "Personalpronomen im Akkusativ",
+      "passage": "Der Kellner bringt das Wasser. Es ist für ___.",
+      "prompt": "Which pronoun completes the sentence?",
+      "options": [
+        "ich",
+        "mich",
+        "mir"
+      ],
+      "correctIndex": 1,
+      "explanationEnglish": "After für the pronoun takes the accusative form, and the accusative of ich is mich. Mir is the dative form, which für does not take here, and ich is the form used as a subject.\n",
+      "concept": {
+        "title": "für + Akkusativ",
+        "rule": "After für the pronoun changes to the accusative form mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+        "exampleGerman": "Das Wasser ist für mich.",
+        "exampleEnglish": "The water is for me."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "q4",
+      "points": 3,
+      "topic": "Im Restaurant",
+      "prompt": "Match the German word with its English meaning.",
+      "pairs": [
+        {
+          "german": "die Speisekarte",
+          "english": "menu"
+        },
+        {
+          "german": "der Kellner",
+          "english": "waiter"
+        },
+        {
+          "german": "die Rechnung",
+          "english": "bill"
+        },
+        {
+          "german": "das Trinkgeld",
+          "english": "tip"
+        },
+        {
+          "german": "getrennt",
+          "english": "separately"
+        },
+        {
+          "german": "lecker",
+          "english": "tasty"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q5",
+      "points": 3,
+      "topic": "Präteritum",
+      "prompt": "Fill the gap with hatte or war in the right form.",
+      "items": [
+        {
+          "sentence": "Das Restaurant ___ klein, aber nett.",
+          "answers": [
+            "war"
+          ],
+          "hint": "sein — es"
+        },
+        {
+          "sentence": "Wir ___ viel Spaß.",
+          "answers": [
+            "hatten"
+          ],
+          "hint": "haben — wir"
+        },
+        {
+          "sentence": "Ich ___ keinen Hunger.",
+          "answers": [
+            "hatte"
+          ],
+          "hint": "haben — ich"
+        },
+        {
+          "sentence": "___ du auch im Kino?",
+          "answers": [
+            "Warst",
+            "warst"
+          ],
+          "hint": "sein — du"
+        }
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "q6",
+      "points": 4,
+      "topic": "Satzbau",
+      "prompt": "Put the sentence in order.",
+      "builder": {
+        "fixedPrefix": "Am Samstag",
+        "solutionWords": [
+          "holen",
+          "wir",
+          "dich",
+          "ab"
+        ],
+        "wordPool": [
+          "holen",
+          "wir",
+          "dich",
+          "ab",
+          "holst",
+          "ein",
+          "an"
+        ]
+      },
+      "explanationEnglish": "The time phrase opens the sentence, so the verb holen comes next, then the subject wir, then the object dich. The prefix ab belongs at the very end — the sentence is complete only when it arrives.\n",
+      "concept": {
+        "title": "Trennbare Verben im Hauptsatz",
+        "rule": "A time phrase can open the sentence, but the verb stays in position two and the prefix stays at the end.",
+        "exampleGerman": "Am Samstag holen wir dich ab.",
+        "exampleEnglish": "On Saturday we are picking you up."
+      }
+    }
+  ]
+}

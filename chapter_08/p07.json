@@ -1,0 +1,150 @@
+{
+  "id": "p07",
+  "title": "Unsere Hausmittel",
+  "version": 1,
+  "estimatedMin": 8,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "p07_r1",
+      "headline": "Das Forum: Was hilft?",
+      "paragraphs": [
+        {
+          "lang": "en",
+          "text": "Three people describe a problem and ask for a simple remedy. Read the problems first and decide what each person needs: sleep, a clearer nose, or something for a toothache.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Mira: Ich kann abends nicht einschlafen. Ich bin total müde, aber ich schlafe nicht. Hat jemand einen Tipp? · Jonas: Ich bin oft krank und habe Schnupfen. Tee hilft nicht mehr. Was kann ich tun? · Elif: Ich bin im Urlaub und habe Zahnschmerzen. Ich möchte keine Tabletten nehmen. Gibt es ein Hausmittel?\n"
+        },
+        {
+          "lang": "en",
+          "text": "Mira cannot fall asleep in the evening. She is totally tired but she does not sleep, and she asks for a tip. Jonas is often ill and has a runny nose; tea no longer helps him. Elif is on holiday and has toothache, but she does not want to take tablets, so she asks for a home remedy.\n"
+        },
+        {
+          "lang": "de",
+          "text": "Ruth: Versuch es mit heißer Milch und Honig. Und geh früher ins Bett. · Paul: Nimm eine Nelke in den Mund und lass sie zehn Minuten dort. Das hilft gegen Zahnschmerzen. · Anna: Koch eine Hühnersuppe mit Zwiebel und iss sie heiß. Meine Oma macht das immer.\n"
+        },
+        {
+          "lang": "en",
+          "text": "Ruth suggests hot milk with honey and an earlier bedtime. Paul says to put a clove in the mouth and leave it there for ten minutes, which helps against toothache. Anna recommends a chicken soup with onion, eaten hot, the way her grandmother always makes it.\n"
+        }
+      ]
+    },
+    {
+      "type": "EXAMPLES",
+      "variant": "PHRASE_LIST",
+      "id": "p07_ex1",
+      "title": "Tipps geben",
+      "items": [
+        {
+          "german": "Trink viel Tee mit Honig.",
+          "english": "Drink plenty of tea with honey."
+        },
+        {
+          "german": "Nimm eine Nelke in den Mund.",
+          "english": "Put a clove in your mouth."
+        },
+        {
+          "german": "Koch die Suppe mindestens eine Stunde.",
+          "english": "Cook the soup for at least an hour."
+        },
+        {
+          "german": "Iss die Suppe heiß.",
+          "english": "Eat the soup hot."
+        },
+        {
+          "german": "Geh früh ins Bett.",
+          "english": "Go to bed early."
+        },
+        {
+          "german": "Versuch es mit heißer Milch.",
+          "english": "Try hot milk."
+        },
+        {
+          "german": "Nimm nicht so viele Tabletten.",
+          "english": "Do not take so many tablets."
+        },
+        {
+          "german": "Frag deine Ärztin.",
+          "english": "Ask your doctor."
+        }
+      ]
+    },
+    {
+      "type": "VOCAB",
+      "variant": "CARD_SET",
+      "id": "p07_v1",
+      "title": "Hausmittel",
+      "wordIds": [
+        "w_hausmittel",
+        "w_honig",
+        "w_tee",
+        "w_zwiebel",
+        "w_tipp"
+      ]
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "p07_q1",
+      "points": 3,
+      "topic": "Hausmittel",
+      "prompt": "Match each problem with the right tip from the forum.",
+      "pairs": [
+        {
+          "german": "Ich kann nicht einschlafen.",
+          "english": "Drink hot milk with honey."
+        },
+        {
+          "german": "Ich habe Zahnschmerzen.",
+          "english": "Put a clove in your mouth."
+        },
+        {
+          "german": "Ich bin krank und habe Schnupfen.",
+          "english": "Cook a chicken soup with onion."
+        },
+        {
+          "german": "Ich habe Halsschmerzen.",
+          "english": "Drink plenty of tea."
+        },
+        {
+          "german": "Ich habe Kopfschmerzen.",
+          "english": "Go to bed early and drink water."
+        }
+      ]
+    },
+    {
+      "type": "WRITING",
+      "variant": "WORD_POOL",
+      "id": "p07_w1",
+      "promptEnglish": "Write a short tip for a friend who has a cold.",
+      "solutionWords": [
+        "Trink",
+        "viel",
+        "Tee",
+        "und",
+        "geh",
+        "früh",
+        "ins",
+        "Bett"
+      ],
+      "wordPool": [
+        "Trink",
+        "viel",
+        "Tee",
+        "und",
+        "geh",
+        "früh",
+        "ins",
+        "Bett",
+        "Honig",
+        "Koch",
+        "eine",
+        "Suppe"
+      ]
+    }
+  ],
+  "schemaVersion": 2
+}

@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_08",
+  "title": "Kapitel 8 — Fit und gesund",
+  "timeLimitMin": 12,
+  "passPercent": 70,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "q0_intro",
+      "headline": "Lenas Woche",
+      "bodyGerman": "Lena ist achtundzwanzig. Seit Montag hat sie neue Regeln: Sie trinkt viel Wasser, isst viel Obst und geht dreimal pro Woche joggen. Am Mittwoch hatte sie einen Unfall mit dem Fahrrad. Ihr Knie ist verletzt, und sie geht zum Arzt. Die Ärztin sagt: »Bewegen Sie das Bein nur wenig und kommen Sie am Freitag wieder.«\n",
+      "bodyEnglish": "Read the short text, then answer the questions. It describes Lena's healthy week and her visit to the doctor: she drinks water, eats fruit, jogs, falls off her bike and receives an instruction.\n"
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q1",
+      "points": 2,
+      "topic": "Anweisungen wiedergeben",
+      "passage": "Der Arzt sagt zu Frau Sommer: »Bleiben Sie drei Tage zu Hause!«",
+      "prompt": "Which sentence repeats the doctor's instruction?",
+      "options": [
+        "Ich soll drei Tage zu Hause bleiben.",
+        "Ich darf drei Tage zu Hause bleiben.",
+        "Ich muss nicht drei Tage zu Hause bleiben."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "sollen reports an instruction that came from somebody else. dürfen would turn it into a permission, and müssen nicht would say that staying at home is not necessary.\n",
+      "concept": {
+        "title": "Anweisungen mit sollen wiedergeben",
+        "rule": "Use sollen when you repeat what another person told you to do. The modal goes in position two and the main verb stays at the end in the infinitive.\n",
+        "exampleGerman": "Die Ärztin sagt, ich soll das Bein wenig bewegen.",
+        "exampleEnglish": "The doctor says I am supposed to move my leg only a little."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q2",
+      "points": 3,
+      "topic": "Imperativ",
+      "prompt": "Fill the gap with the imperative form in brackets.",
+      "explanationEnglish": "The du-imperative drops the -st and the pronoun, the ihr-imperative keeps the -t without the pronoun, and the Sie-imperative keeps Sie after the verb. A separable prefix such as auf- moves to the end.\n",
+      "items": [
+        {
+          "sentence": "___ bitte das Fenster auf!",
+          "answers": [
+            "Mach",
+            "mach"
+          ],
+          "hint": "aufmachen, du"
+        },
+        {
+          "sentence": "___ mir bitte ein Kissen!",
+          "answers": [
+            "Hol",
+            "hol"
+          ],
+          "hint": "holen, du"
+        },
+        {
+          "sentence": "___ viel Tee!",
+          "answers": [
+            "Trinkt",
+            "trinkt"
+          ],
+          "hint": "trinken, ihr"
+        },
+        {
+          "sentence": "___ Sie das Bein nur wenig!",
+          "answers": [
+            "Bewegen",
+            "bewegen"
+          ],
+          "hint": "bewegen, Sie"
+        },
+        {
+          "sentence": "___ aktiv!",
+          "answers": [
+            "Sei",
+            "sei"
+          ],
+          "hint": "sein, du"
+        }
+      ],
+      "concept": {
+        "title": "Den Imperativ bilden",
+        "rule": "For du, remove -st and the pronoun. For ihr, keep the -t and remove the pronoun. For Sie, put the pronoun after the verb. Separable prefixes go to the end of the sentence.\n",
+        "exampleGerman": "Mach das Fenster auf! — Macht mit! — Bewegen Sie das Bein nur wenig!",
+        "exampleEnglish": "Open the window! — Join in! — Only move your leg a little!"
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q3",
+      "points": 2,
+      "topic": "Verbote",
+      "passage": "Die Ärztin sagt zu Herrn Klein: »Sie dürfen nicht rauchen.«",
+      "prompt": "What does the doctor's sentence mean?",
+      "options": [
+        "Rauchen ist verboten.",
+        "Rauchen ist nicht nötig.",
+        "Rauchen ist erlaubt."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "nicht dürfen marks a prohibition. If the doctor only wanted to say that smoking is unnecessary, the sentence would use müssen nicht — and smoking would still be allowed.\n",
+      "concept": {
+        "title": "Verbote und Erlaubnisse",
+        "rule": "dürfen means to be allowed, nicht dürfen means to be forbidden, and müssen nicht means that something is not necessary. Keep the three apart when you read a doctor's instructions.\n",
+        "exampleGerman": "Sie dürfen nicht rauchen. — Sie müssen nicht rauchen.",
+        "exampleEnglish": "You are not allowed to smoke. — You do not have to smoke."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "q4",
+      "points": 3,
+      "topic": "Körper und Gesundheit",
+      "prompt": "Match the German words with their English meanings.",
+      "explanationEnglish": "These six words cover the body and the most common words of a visit to the doctor. The article belongs to the word: der Rücken, das Knie, der Bauch, der Hals, das Fieber, die Tablette.\n",
+      "pairs": [
+        {
+          "german": "der Rücken",
+          "english": "back"
+        },
+        {
+          "german": "das Knie",
+          "english": "knee"
+        },
+        {
+          "german": "der Bauch",
+          "english": "stomach"
+        },
+        {
+          "german": "der Hals",
+          "english": "throat"
+        },
+        {
+          "german": "das Fieber",
+          "english": "fever"
+        },
+        {
+          "german": "die Tablette",
+          "english": "tablet"
+        }
+      ],
+      "concept": {
+        "title": "Körper und Krankheit",
+        "rule": "Body parts are nouns with a gender you learn together with the word. Fieber is neuter, Tablette is feminine, and Rücken, Bauch and Hals are masculine.\n",
+        "exampleGerman": "Mein Rücken tut weh. Ich habe Fieber.",
+        "exampleEnglish": "My back hurts. I have a fever."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q5",
+      "points": 3,
+      "topic": "sollen",
+      "prompt": "Fill the gap with sollen in the right form.",
+      "explanationEnglish": "sollen reports an instruction from somebody else. Ich and er/sie/es take soll, du takes sollst, wir and sie/Sie take sollen, and ihr takes sollt. The main verb stays at the end in the infinitive.\n",
+      "items": [
+        {
+          "sentence": "Ich ___ viel Tee trinken.",
+          "answers": [
+            "soll",
+            "Soll"
+          ],
+          "hint": "ich"
+        },
+        {
+          "sentence": "Du ___ morgen zur Kontrolle kommen.",
+          "answers": [
+            "sollst",
+            "Sollst"
+          ],
+          "hint": "du"
+        },
+        {
+          "sentence": "Die Patienten ___ die Tabletten nehmen.",
+          "answers": [
+            "sollen",
+            "Sollen"
+          ],
+          "hint": "sie (Plural)"
+        },
+        {
+          "sentence": "Ihr ___ früh ins Bett gehen.",
+          "answers": [
+            "sollt",
+            "Sollt"
+          ],
+          "hint": "ihr"
+        }
+      ],
+      "concept": {
+        "title": "sollen konjugieren",
+        "rule": "sollen has the forms soll, sollst, soll, sollen, sollt, sollen. Use it to repeat what another person asked you to do.\n",
+        "exampleGerman": "Der Arzt sagt, ich soll viel Tee trinken.",
+        "exampleEnglish": "The doctor says I am supposed to drink plenty of tea."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "q6",
+      "points": 2,
+      "topic": "Imperativsatz",
+      "prompt": "Put the instruction in order.",
+      "explanationEnglish": "An imperative sentence opens with the verb, and a separable prefix such as zu- closes it. Bitte can stand before the verb, as it does here, or later in the sentence.\n",
+      "builder": {
+        "fixedPrefix": "Bitte",
+        "solutionWords": [
+          "mach",
+          "das",
+          "Fenster",
+          "zu"
+        ],
+        "wordPool": [
+          "mach",
+          "das",
+          "Fenster",
+          "zu",
+          "auf",
+          "machst",
+          "bitte"
+        ]
+      },
+      "concept": {
+        "title": "Der Imperativsatz",
+        "rule": "In an imperative sentence the verb comes first. A separable prefix goes to the end, and bitte can stand at the front or later.\n",
+        "exampleGerman": "Bitte mach das Fenster zu!",
+        "exampleEnglish": "Please close the window!"
+      }
+    }
+  ]
+}

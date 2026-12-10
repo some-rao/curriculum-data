@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_10",
+  "title": "Kapitel 10 — Test",
+  "timeLimitMin": 12,
+  "passPercent": 70,
+  "blocks": [
+    {
+      "type": "LESSON_PAGE",
+      "variant": "READING",
+      "id": "q0_intro",
+      "headline": "Maras erster Tag",
+      "bodyGerman": "Mara hat eine neue Stelle in einem Hotel. Am ersten Tag ist sie um sieben Uhr mit dem Bus gefahren. Sie hat acht Stunden gearbeitet und viele Gäste betreut. Um vier Uhr hat sie eine Pause gemacht. Der Chef war freundlich, aber die Arbeit war anstrengend. Am Abend ist sie nach Hause gefahren. Sie war sehr müde, aber glücklich.\n",
+      "bodyEnglish": "Read the short text about Mara's first day, then answer the questions. Every question saves a concept.\n"
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q1",
+      "points": 2,
+      "topic": "Perfekt mit sein",
+      "passage": "Mara ist am ersten Tag mit dem Bus zur Arbeit gefahren.",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Mara ist mit dem Bus gefahren.",
+        "Mara hat mit dem Bus gefahren.",
+        "Mara ist mit dem Bus gefahrt."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The verb for driving moves Mara from home to the hotel, so the helping verb is the one used for movement. The participle itself does not change: it ends in -en like an irregular verb, never in -t.\n",
+      "concept": {
+        "title": "Perfekt mit sein",
+        "rule": "Movement verbs take the helping verb for being, not the one for having. The participle does not change; only the helping verb differs.\n",
+        "exampleGerman": "Mara ist mit dem Bus gefahren.",
+        "exampleEnglish": "Mara went by bus."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "FILL_BLANK",
+      "id": "q2",
+      "points": 4,
+      "topic": "Partizip II",
+      "prompt": "Complete the sentences from the text with the right participle.",
+      "items": [
+        {
+          "sentence": "Sie hat acht Stunden ___.",
+          "answers": [
+            "gearbeitet"
+          ],
+          "hint": "arbeiten"
+        },
+        {
+          "sentence": "Sie hat viele Gäste ___.",
+          "answers": [
+            "betreut"
+          ],
+          "hint": "betreuen"
+        },
+        {
+          "sentence": "Sie hat eine Pause ___.",
+          "answers": [
+            "gemacht"
+          ],
+          "hint": "machen"
+        },
+        {
+          "sentence": "Am Abend ist sie nach Hause ___.",
+          "answers": [
+            "gefahren"
+          ],
+          "hint": "fahren"
+        }
+      ],
+      "explanationEnglish": "Three shapes appear here. The regular verb takes ge- and -t, the verb with be- takes no ge- at all, and the irregular verb takes ge- and -en.\n",
+      "concept": {
+        "title": "Partizip II",
+        "rule": "Regular verbs take ge- and -t, verbs with be- or ver- take no ge-, and irregular verbs take ge- and -en. The participle always closes the sentence.\n",
+        "exampleGerman": "Sie hat acht Stunden gearbeitet und eine Pause gemacht.",
+        "exampleEnglish": "She worked for eight hours and took a break."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q3",
+      "points": 2,
+      "topic": "haben oder sein",
+      "passage": "Wir ___ drei Jahre in Hamburg geblieben.",
+      "prompt": "Which helping verb completes the sentence?",
+      "options": [
+        "sind",
+        "haben",
+        "ist"
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The verb for staying belongs to the small group that takes the helping verb for movement, even though nobody moves anywhere. With we, the form is sind.\n",
+      "concept": {
+        "title": "bleiben mit sein",
+        "rule": "The verb for staying takes the helping verb for movement, even though nobody moves anywhere. It is one of the two exceptions to learn by heart.\n",
+        "exampleGerman": "Wir sind drei Jahre in Hamburg geblieben.",
+        "exampleEnglish": "We stayed in Hamburg for three years."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MATCH",
+      "id": "q4",
+      "points": 3,
+      "topic": "Berufe",
+      "prompt": "Match each job with its meaning.",
+      "pairs": [
+        {
+          "german": "der Kellner",
+          "english": "waiter"
+        },
+        {
+          "german": "der Koch",
+          "english": "cook"
+        },
+        {
+          "german": "der Architekt",
+          "english": "architect"
+        },
+        {
+          "german": "der Erzieher",
+          "english": "nursery teacher"
+        }
+      ],
+      "explanationEnglish": "Each job is a person noun with an article. The waiter serves, the cook cooks, the architect plans houses, and the nursery teacher looks after children.\n",
+      "concept": {
+        "title": "Berufe",
+        "rule": "Job titles are nouns with an article, and the feminine form adds the ending -in to the masculine form: der Kellner, die Kellnerin.\n",
+        "exampleGerman": "Der Kellner arbeitet im Restaurant.",
+        "exampleEnglish": "The waiter works in the restaurant."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "REORDER",
+      "id": "q5",
+      "points": 3,
+      "topic": "Satzstellung im Perfekt",
+      "prompt": "Put the sentence in the right order.",
+      "builder": {
+        "fixedPrefix": "Gestern",
+        "solutionWords": [
+          "hat",
+          "er",
+          "sechs",
+          "Stunden",
+          "gearbeitet"
+        ],
+        "wordPool": [
+          "hat",
+          "er",
+          "sechs",
+          "Stunden",
+          "gearbeitet",
+          "ist",
+          "geplant"
+        ]
+      },
+      "explanationEnglish": "After the time word at the front, the helping verb comes next, then the subject and the object, and the participle closes the sentence.\n",
+      "concept": {
+        "title": "Die Satzklammer",
+        "rule": "In the Perfekt the helping verb stands in position two and the participle stands at the very end. A time word at the front counts as position one.\n",
+        "exampleGerman": "Gestern hat er sechs Stunden gearbeitet.",
+        "exampleEnglish": "Yesterday he worked for six hours."
+      }
+    },
+    {
+      "type": "EXERCISE",
+      "variant": "MULTIPLE_CHOICE",
+      "id": "q6",
+      "points": 2,
+      "topic": "Am Telefon",
+      "passage": "Sie rufen eine Firma an und möchten mit Frau Ritter sprechen.",
+      "prompt": "Which sentence is right for this situation?",
+      "options": [
+        "Können Sie mich mit Frau Ritter verbinden?",
+        "Können Sie Frau Ritter buchstabieren?",
+        "Ich habe Frau Ritter nicht verstanden."
+      ],
+      "correctIndex": 0,
+      "explanationEnglish": "The verb for connecting gets you to the person you want. Spelling a name and saying that you did not understand are both useful, but neither asks to be put through.\n",
+      "concept": {
+        "title": "Am Telefon nach einer Person fragen",
+        "rule": "Ask the switchboard to connect you, or ask whether the person is in. Both questions are short and polite, and both name the person after the preposition.\n",
+        "exampleGerman": "Können Sie mich bitte mit Frau Ritter verbinden?",
+        "exampleEnglish": "Can you put me through to Ms Ritter, please?"
+      }
+    }
+  ]
+}

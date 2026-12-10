@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "chapterId": "chapter_07",
+  "number": 7,
+  "level": "A1",
+  "titleGerman": "Arbeitsalltag",
+  "titleEnglish": "Everyday Work",
+  "descriptionEnglish": "A working day, places and directions at work, describing processes, reading and answering letters, and small talk in the office.\n",
+  "vocabFile": "vocab.json",
+  "examFile": "exam.json",
+  "sections": [
+    {
+      "id": "p01",
+      "title": "Ein Morgen bei der Arbeit",
+      "file": "p01.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p02",
+      "title": "Guten Morgen, Laura",
+      "file": "p02.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p03",
+      "title": "Lauras Praktikum",
+      "file": "p03.json",
+      "version": 1,
+      "estimatedMin": 10
+    },
+    {
+      "id": "p04",
+      "title": "Mit wem muss ich sprechen?",
+      "file": "p04.json",
+      "version": 1,
+      "estimatedMin": 10
+    },
+    {
+      "id": "p05",
+      "title": "Wohin gehst du?",
+      "file": "p05.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p06",
+      "title": "Mein Arbeitstag — Übungen",
+      "file": "p06.json",
+      "version": 1,
+      "estimatedMin": 9
+    },
+    {
+      "id": "p07",
+      "title": "Ein Brief vom Sprachcafé",
+      "file": "p07.json",
+      "version": 1,
+      "estimatedMin": 10
+    },
+    {
+      "id": "p08",
+      "title": "Small Talk im Büro",
+      "file": "p08.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p09",
+      "title": "Die WG: Ein stressiger Samstag",
+      "file": "p09.json",
+      "version": 1,
+      "estimatedMin": 8
+    },
+    {
+      "id": "p10",
+      "title": "Kurz und klar: Arbeitsalltag",
+      "file": "p10.json",
+      "version": 1,
+      "estimatedMin": 10
+    }
+  ]
+}
